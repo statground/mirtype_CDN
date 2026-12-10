@@ -1,0 +1,2709 @@
+{
+  "schema": "mirtype.content-assets.v1",
+  "files": {
+    "assets/comics/1-cover-0334a3dae22e.webp": {
+      "bytes": 89272,
+      "sha256": "0334a3dae22e919eeeab57be615a9847799196ad3dcbdc2c854886249dd846ce",
+      "bundle": "comics-1"
+    },
+    "assets/comics/1-cover-ko-512b436d2416.webp": {
+      "bytes": 86176,
+      "sha256": "512b436d24168c0e759b503d7d850dcd39b1f1eee6b0f70833dc95305362dedf",
+      "bundle": "comics-1"
+    },
+    "assets/comics/1-ko-366713073222.webp": {
+      "bytes": 405362,
+      "sha256": "3667130732226bea399d41b577b13b48a0cdd0e21d391fab5af995ac6c4a5907",
+      "bundle": "comics-1"
+    },
+    "assets/comics/1-ru-4510cdb3a80e.webp": {
+      "bytes": 419824,
+      "sha256": "4510cdb3a80ed65ecf0a4a5f751958b32d8ff019f66470584ad05660ca7e2e3f",
+      "bundle": "comics-1"
+    },
+    "assets/comics/10-cover-4abf44f09ffb.webp": {
+      "bytes": 80304,
+      "sha256": "4abf44f09ffb1ebd974e519e1a05d2d8365843fbf9ff5aaa095e9eca8d53c5b7",
+      "bundle": "comics-1"
+    },
+    "assets/comics/10-cover-ko-5e09084bac62.webp": {
+      "bytes": 79296,
+      "sha256": "5e09084bac62833c855ad188deb630bf5c46f8874bd06610b43462b01d161f2f",
+      "bundle": "comics-1"
+    },
+    "assets/comics/10-ko-20a813d41e10.webp": {
+      "bytes": 387400,
+      "sha256": "20a813d41e10cd828d337502d65bb8377d653b450c257ca20433d0f9ae38d648",
+      "bundle": "comics-1"
+    },
+    "assets/comics/10-ru-a767e7f34a37.webp": {
+      "bytes": 397466,
+      "sha256": "a767e7f34a3790b279ff7e400bbf81a1c48d35791d8b54463ac26971b1c01c5d",
+      "bundle": "comics-1"
+    },
+    "assets/comics/11-cover-ca4c83bc6bd0.webp": {
+      "bytes": 91412,
+      "sha256": "ca4c83bc6bd06e8bf27bf133fa4f1a293f1692ef444793ce48ef811d3a8af7a6",
+      "bundle": "comics-1"
+    },
+    "assets/comics/11-cover-ko-5a94a8a4d059.webp": {
+      "bytes": 89816,
+      "sha256": "5a94a8a4d059106921192df62a437bf266c027f776c8ce393e93c8008e0201fb",
+      "bundle": "comics-1"
+    },
+    "assets/comics/11-ko-becd6939c08d.webp": {
+      "bytes": 438550,
+      "sha256": "becd6939c08dbed809c720c805b0627fcc82d75fa8d0ae413d89bcc96103734c",
+      "bundle": "comics-1"
+    },
+    "assets/comics/11-ru-cad542ff249d.webp": {
+      "bytes": 433312,
+      "sha256": "cad542ff249d52d211acb6acbbf620b33c4c0147c3dc6826e300d71653c47772",
+      "bundle": "comics-1"
+    },
+    "assets/comics/12-cover-893b78c25b06.webp": {
+      "bytes": 84240,
+      "sha256": "893b78c25b06f4f53ca67aa173b158003cda011b6963d63064dcbfe8221e930a",
+      "bundle": "comics-1"
+    },
+    "assets/comics/12-cover-ko-64e903fbc8f0.webp": {
+      "bytes": 81690,
+      "sha256": "64e903fbc8f0ecabde602a74d845186200ec648204c34be05f363e05c9f29e70",
+      "bundle": "comics-1"
+    },
+    "assets/comics/12-ko-c47bc12af100.webp": {
+      "bytes": 377968,
+      "sha256": "c47bc12af100c085d76a97687a3e377099faf46210e46c3adbe41acaee9d4f66",
+      "bundle": "comics-1"
+    },
+    "assets/comics/12-ru-95b4945e2df6.webp": {
+      "bytes": 392772,
+      "sha256": "95b4945e2df6d5c5d9f97e0c613d26e02b83879b9c397602f897a09f8014038e",
+      "bundle": "comics-1"
+    },
+    "assets/comics/13-cover-1e7c7832e321.webp": {
+      "bytes": 81344,
+      "sha256": "1e7c7832e3216d74ef6c2fa859cfffab37630d8439fabd0ff78a013d9e5a18cc",
+      "bundle": "comics-1"
+    },
+    "assets/comics/13-cover-ko-30856cec9324.webp": {
+      "bytes": 77242,
+      "sha256": "30856cec9324ff0ad18ed4728c76ab5a469a2f0a6b6439c92b5897fdb2988b1e",
+      "bundle": "comics-1"
+    },
+    "assets/comics/13-ko-fd428ab6ecca.webp": {
+      "bytes": 365170,
+      "sha256": "fd428ab6eccab10587dde7237de00ed2937171439305bfb50f278ac6c7ffb59b",
+      "bundle": "comics-1"
+    },
+    "assets/comics/13-ru-0f069b98da01.webp": {
+      "bytes": 381932,
+      "sha256": "0f069b98da01cdd1691b2c284037809b2acf3ce7ccef46105b706a31997a8588",
+      "bundle": "comics-1"
+    },
+    "assets/comics/14-cover-0f59fc46bad9.webp": {
+      "bytes": 82946,
+      "sha256": "0f59fc46bad95e7a065504244e184ef0b02407f65d68edd4c83e826e3b08f5c1",
+      "bundle": "comics-1"
+    },
+    "assets/comics/14-cover-ko-6540adc995be.webp": {
+      "bytes": 81806,
+      "sha256": "6540adc995be5acdbb69843542eef61a912f403621aeb2456ad6a82046a12168",
+      "bundle": "comics-1"
+    },
+    "assets/comics/14-ko-78efae3d6ebf.webp": {
+      "bytes": 399382,
+      "sha256": "78efae3d6ebf62812043176e390df738bb7bdd4cdd0d11aef0aa5033296c7c9b",
+      "bundle": "comics-1"
+    },
+    "assets/comics/14-ru-fd4e6a0428fa.webp": {
+      "bytes": 400740,
+      "sha256": "fd4e6a0428fa95a8fc05adcb52e822f00565a671a287471b6f62ad208d13a227",
+      "bundle": "comics-1"
+    },
+    "assets/comics/15-cover-0c45fd50692d.webp": {
+      "bytes": 75416,
+      "sha256": "0c45fd50692de5967f2b521475b1bf8fcc3b405e09ef36cd6068832e039344a1",
+      "bundle": "comics-1"
+    },
+    "assets/comics/15-cover-ko-26dfc826ba71.webp": {
+      "bytes": 75172,
+      "sha256": "26dfc826ba715fdcd9d3a93f62a74a221d020e1375059eb3871a6e59a32e5d57",
+      "bundle": "comics-1"
+    },
+    "assets/comics/15-ko-2410bb2ffcac.webp": {
+      "bytes": 356796,
+      "sha256": "2410bb2ffcac31cec2d194a45ace27e97916a939c638bb10368410515bb7688c",
+      "bundle": "comics-1"
+    },
+    "assets/comics/15-ru-c2be5fb45b81.webp": {
+      "bytes": 354580,
+      "sha256": "c2be5fb45b81b6310a8f81eeca022963fdb779a47a8332cbb3d1af9750a19f45",
+      "bundle": "comics-1"
+    },
+    "assets/comics/16-cover-ba8cac9e9367.webp": {
+      "bytes": 79492,
+      "sha256": "ba8cac9e93673c029e1d8f333f0349836efff09b58c5c56ba14aee4d6a87d02d",
+      "bundle": "comics-1"
+    },
+    "assets/comics/16-cover-ko-07dc16bff5b9.webp": {
+      "bytes": 79214,
+      "sha256": "07dc16bff5b9cdf6c2ff6c6613bae37ce11d38a6e72c2b312dc43f646fc17d31",
+      "bundle": "comics-1"
+    },
+    "assets/comics/16-ko-c4d64cc625cb.webp": {
+      "bytes": 388218,
+      "sha256": "c4d64cc625cb24ab027e26a3e47acab07f6534aae5122d014f70cea0935dbb53",
+      "bundle": "comics-1"
+    },
+    "assets/comics/16-ru-608328fc5316.webp": {
+      "bytes": 382936,
+      "sha256": "608328fc5316a99d6a472db4633614fa892f709762ba57cf55ba69099edb37d6",
+      "bundle": "comics-1"
+    },
+    "assets/comics/17-cover-c8856d39ace6.webp": {
+      "bytes": 83638,
+      "sha256": "c8856d39ace66353e80e587e34677f52687530d8cdde902c0dac238fad1e53da",
+      "bundle": "comics-1"
+    },
+    "assets/comics/17-cover-ko-2b6f68057757.webp": {
+      "bytes": 81818,
+      "sha256": "2b6f6805775782444597961d2753e4d969871d1c02ea05bf42c77b36f87dee6a",
+      "bundle": "comics-1"
+    },
+    "assets/comics/17-ko-378bc4493471.webp": {
+      "bytes": 401384,
+      "sha256": "378bc4493471f6bbf6cb0c7976f5722beda4d7bef9c3f144fc5cfa86f3b722b4",
+      "bundle": "comics-1"
+    },
+    "assets/comics/17-ru-b18c36b58a5d.webp": {
+      "bytes": 409584,
+      "sha256": "b18c36b58a5ddcb04b9bc5ecc660dc7f1c2a2434e55232805c31c92c853a59d1",
+      "bundle": "comics-1"
+    },
+    "assets/comics/18-cover-f2a29e9292df.webp": {
+      "bytes": 82764,
+      "sha256": "f2a29e9292dfefe468db912b44818e51cd0c878d26f2244098466101e2c0f7b2",
+      "bundle": "comics-1"
+    },
+    "assets/comics/18-cover-ko-fa1c945adf9b.webp": {
+      "bytes": 83908,
+      "sha256": "fa1c945adf9b924e081f967990d5a51c2547d5cfe7c908b4be6e15f2cc47353a",
+      "bundle": "comics-1"
+    },
+    "assets/comics/18-ko-214cf713d3c1.webp": {
+      "bytes": 420178,
+      "sha256": "214cf713d3c1db6794595cc88cd6d5ebbd342c90b7bc38d3f7d4d806d96dd0a3",
+      "bundle": "comics-1"
+    },
+    "assets/comics/18-ru-e09daa868f50.webp": {
+      "bytes": 411468,
+      "sha256": "e09daa868f502bb2f996ad72feb0c289c70f154be1743c7094c114a39a13de62",
+      "bundle": "comics-1"
+    },
+    "assets/comics/19-cover-07e750d8e129.webp": {
+      "bytes": 79556,
+      "sha256": "07e750d8e1292524d1b791330f368f0c170696ae516653a501298c84e196eef4",
+      "bundle": "comics-1"
+    },
+    "assets/comics/19-cover-ko-505c1374f18b.webp": {
+      "bytes": 77812,
+      "sha256": "505c1374f18bdfbaab9ff6cae8d36e280d528bd3e1ea241f88fd30c7fd4fbd72",
+      "bundle": "comics-1"
+    },
+    "assets/comics/19-ko-b29d9277e914.webp": {
+      "bytes": 377914,
+      "sha256": "b29d9277e914f3ca3f4b01b24d9889b86141478c4eccc29ac5c67605d3edbb48",
+      "bundle": "comics-1"
+    },
+    "assets/comics/19-ru-788f98822f53.webp": {
+      "bytes": 377364,
+      "sha256": "788f98822f538153efa9e92aab992a7963a29cd414378aee088c9b25f4be0118",
+      "bundle": "comics-1"
+    },
+    "assets/comics/2-cover-40a183017222.webp": {
+      "bytes": 86372,
+      "sha256": "40a18301722267c3c34f6daf78ed3d608900ebb99de89267d87c0808f90b2466",
+      "bundle": "comics-1"
+    },
+    "assets/comics/2-cover-ko-c2e277eb4699.webp": {
+      "bytes": 84112,
+      "sha256": "c2e277eb46994c60f13477d41a14b4c0af5b25dfa69bdc3cb928c9bad392998f",
+      "bundle": "comics-1"
+    },
+    "assets/comics/2-ko-00e54c46a53b.webp": {
+      "bytes": 423830,
+      "sha256": "00e54c46a53bbc54ceb8d7a349890ae3c6907b20f69a5be37dd1a4c27e1a9c65",
+      "bundle": "comics-1"
+    },
+    "assets/comics/2-ru-28c1ba190bdc.webp": {
+      "bytes": 431608,
+      "sha256": "28c1ba190bdce923df4bd66024cb9c31cd87f09b8043753d74df3231b4be6598",
+      "bundle": "comics-1"
+    },
+    "assets/comics/20-cover-9e335b9fee48.webp": {
+      "bytes": 81242,
+      "sha256": "9e335b9fee48bdaa89ee62a05b99ec9ed8d2e21cd5e830ccfd1980bf18c1876d",
+      "bundle": "comics-1"
+    },
+    "assets/comics/20-cover-ko-e79629a246fd.webp": {
+      "bytes": 82324,
+      "sha256": "e79629a246fdf4d69a055ca89e44607cd55d33e68b2a8f096a98c067c080df3b",
+      "bundle": "comics-1"
+    },
+    "assets/comics/20-ko-2de9bab9b50c.webp": {
+      "bytes": 404190,
+      "sha256": "2de9bab9b50c135149767fea3e660a5d27b316fda711acdd3449eba49571563f",
+      "bundle": "comics-1"
+    },
+    "assets/comics/20-ru-4b81ba6c2314.webp": {
+      "bytes": 395678,
+      "sha256": "4b81ba6c2314cd783544f32e1819398a751b48a22d4a9dac6fee05192eaa44b0",
+      "bundle": "comics-1"
+    },
+    "assets/comics/21-cover-b7fe58db0db5.webp": {
+      "bytes": 85048,
+      "sha256": "b7fe58db0db525bad18fb15a16f6a5283537ee9ecade26cf20b5076592ddb658",
+      "bundle": "comics-1"
+    },
+    "assets/comics/21-cover-ko-891f0331a312.webp": {
+      "bytes": 80368,
+      "sha256": "891f0331a312be2425d6e4726043f1b7083ea68f93527c9b3c5dda7108baa75b",
+      "bundle": "comics-1"
+    },
+    "assets/comics/21-ko-e46a89e94ff6.webp": {
+      "bytes": 381298,
+      "sha256": "e46a89e94ff6ddf7a1ff4bd73908ee8a862a508a8f66293eb5b15e44ab489f2f",
+      "bundle": "comics-1"
+    },
+    "assets/comics/21-ru-079a296c0335.webp": {
+      "bytes": 405262,
+      "sha256": "079a296c033517f9fe6b1305df33bba77e87e0fa989a3c76c612fd81d4e2b50e",
+      "bundle": "comics-1"
+    },
+    "assets/comics/22-cover-7b459406055d.webp": {
+      "bytes": 89178,
+      "sha256": "7b459406055db5c95e0df7b05f74c2c4b16733dd831974afe2be5d4aba6851e1",
+      "bundle": "comics-1"
+    },
+    "assets/comics/22-cover-ko-4ff44af9b808.webp": {
+      "bytes": 86514,
+      "sha256": "4ff44af9b808cc09c1976698fd62cf08c3e7b27dc688d40e2e99c162adc81eb7",
+      "bundle": "comics-1"
+    },
+    "assets/comics/22-ko-d9f17c39e86b.webp": {
+      "bytes": 421658,
+      "sha256": "d9f17c39e86bf344a6f8d9f66152f3ea559f2e126db93420ef56c38c4788e082",
+      "bundle": "comics-1"
+    },
+    "assets/comics/22-ru-eeddf32c7701.webp": {
+      "bytes": 430288,
+      "sha256": "eeddf32c7701857b46c93d75e9fdf2e024e748c6f87d86df4f54cb8e29e75e09",
+      "bundle": "comics-1"
+    },
+    "assets/comics/23-cover-bb7739f879e8.webp": {
+      "bytes": 80910,
+      "sha256": "bb7739f879e81e16f6518041c2f78c027347e8c25065b6b6f8df1b7ac0581fcb",
+      "bundle": "comics-1"
+    },
+    "assets/comics/23-cover-ko-734a719a40d0.webp": {
+      "bytes": 80682,
+      "sha256": "734a719a40d02c52c5385cb5c4e630b377652dd4fa1a89b7e9b818e3d9ce9459",
+      "bundle": "comics-1"
+    },
+    "assets/comics/23-ko-bcda9995a40a.webp": {
+      "bytes": 407802,
+      "sha256": "bcda9995a40a38ef78b153c0330f0123cae59ee526ad33a37ba240231dadaa17",
+      "bundle": "comics-1"
+    },
+    "assets/comics/23-ru-487e91217d7d.webp": {
+      "bytes": 401622,
+      "sha256": "487e91217d7dcedb0378721ab43023d998a48fbd85fe7d7aa5102ba213279f19",
+      "bundle": "comics-1"
+    },
+    "assets/comics/24-cover-f18b1ed4d7d8.webp": {
+      "bytes": 91094,
+      "sha256": "f18b1ed4d7d8f06c29942d5aac1247323c53e540b76f471a29349a0b62c03e44",
+      "bundle": "comics-1"
+    },
+    "assets/comics/24-cover-ko-b2595af8b71f.webp": {
+      "bytes": 88020,
+      "sha256": "b2595af8b71fd4130e8adbfdf66119bcf46df2107b524dcb24dc70da52d0099d",
+      "bundle": "comics-1"
+    },
+    "assets/comics/24-ko-becb94eb646e.webp": {
+      "bytes": 423098,
+      "sha256": "becb94eb646e3eb9500f3311d57a93be76ed4fc21bd95129fe687253e963cd7a",
+      "bundle": "comics-1"
+    },
+    "assets/comics/24-ru-59dd75cd922a.webp": {
+      "bytes": 431984,
+      "sha256": "59dd75cd922a29235b4f01205e524a420675f9e30f903fd078cd46a8e9878dac",
+      "bundle": "comics-1"
+    },
+    "assets/comics/25-cover-a7ee90ca275c.webp": {
+      "bytes": 86624,
+      "sha256": "a7ee90ca275c197f56d1c6cf8b3a468ac474d725d2bcb34294d1bbb5370ee79e",
+      "bundle": "comics-1"
+    },
+    "assets/comics/25-cover-ko-cee7c486e929.webp": {
+      "bytes": 84174,
+      "sha256": "cee7c486e9298fb03550868e9e2d65eb1984eb80feebdcf4d74ec2fb018f562b",
+      "bundle": "comics-1"
+    },
+    "assets/comics/25-ko-85f196f24051.webp": {
+      "bytes": 397460,
+      "sha256": "85f196f24051a9d26d5399ceba3149accb33b65d6ad6f1aee54586d5012fcb96",
+      "bundle": "comics-1"
+    },
+    "assets/comics/25-ru-9a84d8d1b574.webp": {
+      "bytes": 408272,
+      "sha256": "9a84d8d1b5742b773ea2f16500728dd1a9c779c8ebd86827a1b921a4f1225d7d",
+      "bundle": "comics-1"
+    },
+    "assets/comics/26-cover-454cd5f69981.webp": {
+      "bytes": 90766,
+      "sha256": "454cd5f69981cbb8412f7f7d3abf4169269ce664b16ee46d8ea6123f219dbaa0",
+      "bundle": "comics-1"
+    },
+    "assets/comics/26-cover-ko-370a83afc9c0.webp": {
+      "bytes": 86548,
+      "sha256": "370a83afc9c01aa257f42d0fc98328add38736462d7a8e9205092d8cc6d1490a",
+      "bundle": "comics-1"
+    },
+    "assets/comics/26-ko-bdccac2c4ec0.webp": {
+      "bytes": 409394,
+      "sha256": "bdccac2c4ec0d39e0a63ebb6b57e0bbd31fbbe5a1f6dcbc9ff2e78e8df14bef6",
+      "bundle": "comics-1"
+    },
+    "assets/comics/26-ru-734df1d0e6fe.webp": {
+      "bytes": 434182,
+      "sha256": "734df1d0e6fe6b6d8d0d89707b6b2d6a6bd5be84344fce3d0fd2b00606c743fd",
+      "bundle": "comics-1"
+    },
+    "assets/comics/27-cover-68ebe6739b1a.webp": {
+      "bytes": 78354,
+      "sha256": "68ebe6739b1a5349ab92d23466a5598ee283b88867146915859a6542a791722b",
+      "bundle": "comics-1"
+    },
+    "assets/comics/27-cover-ko-7305d5044357.webp": {
+      "bytes": 79100,
+      "sha256": "7305d5044357c33037aec6c9c37c404e82b28083a2395e2705d1f4e664a665f4",
+      "bundle": "comics-1"
+    },
+    "assets/comics/27-ko-9d9838ff0957.webp": {
+      "bytes": 361902,
+      "sha256": "9d9838ff0957543946769ddb85e47ae097b8850b5d90c15b18fd579724f7589a",
+      "bundle": "comics-1"
+    },
+    "assets/comics/27-ru-7d9ca33fe569.webp": {
+      "bytes": 371970,
+      "sha256": "7d9ca33fe56979b68b62b73d63de111a3b94bad47469ef911f2cfaa933a7c521",
+      "bundle": "comics-1"
+    },
+    "assets/comics/28-cover-8788ff920ad9.webp": {
+      "bytes": 87376,
+      "sha256": "8788ff920ad938cd4d61fc4c3e654d6e5265824b3082d5f30c105fadbfe0f25b",
+      "bundle": "comics-1"
+    },
+    "assets/comics/28-cover-ko-a769f628ab7a.webp": {
+      "bytes": 85480,
+      "sha256": "a769f628ab7a08607994717ca73ce97539e289ef7c2712b4a4cb8ad0cc5c7bc0",
+      "bundle": "comics-1"
+    },
+    "assets/comics/28-ko-59ee809ba3a3.webp": {
+      "bytes": 403642,
+      "sha256": "59ee809ba3a3d75aabf33c2492205e6bf3ac28f603bdddc3e0b10c509527f070",
+      "bundle": "comics-1"
+    },
+    "assets/comics/28-ru-c02eddf83b5f.webp": {
+      "bytes": 408298,
+      "sha256": "c02eddf83b5fcff277099c1a96dae5f742655c0048fd4c39269f18999f76b437",
+      "bundle": "comics-1"
+    },
+    "assets/comics/29-cover-aac1b7177499.webp": {
+      "bytes": 86270,
+      "sha256": "aac1b71774998eced0ef56cf8971a1943c924074927a36ee5c9db725c21db45a",
+      "bundle": "comics-1"
+    },
+    "assets/comics/29-cover-ko-0692383d585a.webp": {
+      "bytes": 83852,
+      "sha256": "0692383d585abdde7c68ca105e7a8bd5e2d3fa3dae5a52d943d49b2e234e3528",
+      "bundle": "comics-1"
+    },
+    "assets/comics/29-ko-324bb4d82bea.webp": {
+      "bytes": 412118,
+      "sha256": "324bb4d82bea6b1d73b9dc50e354db29ae28493c71bbb08b4725dc13e6d12756",
+      "bundle": "comics-1"
+    },
+    "assets/comics/29-ru-649adc812355.webp": {
+      "bytes": 414436,
+      "sha256": "649adc8123553f30d37d754406b455e82d1ee4945504772da087fac7efe3b211",
+      "bundle": "comics-1"
+    },
+    "assets/comics/3-cover-167ac42e4398.webp": {
+      "bytes": 81524,
+      "sha256": "167ac42e43987f8502708aff0bbaa3103b0c3384ae4f8171459205f9ad807ac8",
+      "bundle": "comics-1"
+    },
+    "assets/comics/3-cover-ko-dc8405c4bdea.webp": {
+      "bytes": 80456,
+      "sha256": "dc8405c4bdea53957372aaae4842709d1e29e73216fdacd176ab4934e2f299ac",
+      "bundle": "comics-1"
+    },
+    "assets/comics/3-ko-6717442bf9cb.webp": {
+      "bytes": 388874,
+      "sha256": "6717442bf9cb10e2ecfec2cefed2407ad9646be1a01df658113858eb5cbcb54c",
+      "bundle": "comics-1"
+    },
+    "assets/comics/3-ru-83c14164334b.webp": {
+      "bytes": 393524,
+      "sha256": "83c14164334bffcca1d84ac4b607069e9c17e4e1c26b0a384b30a260eea4956e",
+      "bundle": "comics-1"
+    },
+    "assets/comics/30-cover-ca358d63d39b.webp": {
+      "bytes": 93492,
+      "sha256": "ca358d63d39b1b7112c469cc22986a8efa3ccabc8fde94223940a924768e19cf",
+      "bundle": "comics-1"
+    },
+    "assets/comics/30-cover-ko-4c7f928ad76a.webp": {
+      "bytes": 91790,
+      "sha256": "4c7f928ad76a15ef6d93bfbb98379e9eb9491ee75063a9cd69dfc8f23db94249",
+      "bundle": "comics-1"
+    },
+    "assets/comics/30-ko-84827deddcc7.webp": {
+      "bytes": 441610,
+      "sha256": "84827deddcc788933f446844aba11a10f6e1128dc269315bf8fa5ab42e738013",
+      "bundle": "comics-1"
+    },
+    "assets/comics/30-ru-e9b6bba8215b.webp": {
+      "bytes": 444768,
+      "sha256": "e9b6bba8215b432a4f2945af85ec1f1e6fef9010561daf90da0a25fc72cf5b46",
+      "bundle": "comics-1"
+    },
+    "assets/comics/31-cover-8b1fef53d9f1.webp": {
+      "bytes": 96756,
+      "sha256": "8b1fef53d9f1e5b06624af3e6408cb75ee1106037776dbc085adb6daaee64a80",
+      "bundle": "comics-1"
+    },
+    "assets/comics/31-cover-ko-811f9dce6b3a.webp": {
+      "bytes": 97348,
+      "sha256": "811f9dce6b3af13e11ca4a15dc1da3c88ee33af036f0b2d80bf4e70f39809b93",
+      "bundle": "comics-1"
+    },
+    "assets/comics/31-ko-61f44a0fb2b8.webp": {
+      "bytes": 484870,
+      "sha256": "61f44a0fb2b8da64c3839ece7b9016ef3f0cad9fa540f7c8ad6a3b2545ead55e",
+      "bundle": "comics-1"
+    },
+    "assets/comics/31-ru-6898209adf82.webp": {
+      "bytes": 483572,
+      "sha256": "6898209adf8284a321d733854f79bdd2bf59c50ab6105daf95c48200e5349209",
+      "bundle": "comics-1"
+    },
+    "assets/comics/32-cover-46cb6598d126.webp": {
+      "bytes": 100824,
+      "sha256": "46cb6598d126609f62e4e34a4129bba16707f310868805fb6c915f04fb39aa4e",
+      "bundle": "comics-1"
+    },
+    "assets/comics/32-cover-ko-d6a7c8f190af.webp": {
+      "bytes": 98586,
+      "sha256": "d6a7c8f190af0f8e0a771ff9bd930798739960e7c18de44f3755767fa90f167f",
+      "bundle": "comics-1"
+    },
+    "assets/comics/32-ko-a7c894edc872.webp": {
+      "bytes": 493384,
+      "sha256": "a7c894edc872160d49a8bedbfdbe895bc8fcac16ffed261e80b509393d716ebc",
+      "bundle": "comics-1"
+    },
+    "assets/comics/32-ru-f92f82911c9d.webp": {
+      "bytes": 499286,
+      "sha256": "f92f82911c9d68651bdbec39bbe2b80acb0a905436c47dea566c2c791373f4db",
+      "bundle": "comics-1"
+    },
+    "assets/comics/33-cover-106e1862caae.webp": {
+      "bytes": 92748,
+      "sha256": "106e1862caaea966da51ceaea708cfdf1d1adfacd3f4cb15e1424102a9615954",
+      "bundle": "comics-1"
+    },
+    "assets/comics/33-cover-ko-2ad58a74c14a.webp": {
+      "bytes": 88536,
+      "sha256": "2ad58a74c14a6afbfc6d049f75ec5b3a24133bcb2a9c22c95bd002f1f7801cc8",
+      "bundle": "comics-1"
+    },
+    "assets/comics/33-ko-4ddd691f33e3.webp": {
+      "bytes": 446912,
+      "sha256": "4ddd691f33e3c5f27797b1034e4c6d4b37a98ead741361518457d325c1a9380c",
+      "bundle": "comics-1"
+    },
+    "assets/comics/33-ru-4f2f62b91e31.webp": {
+      "bytes": 458330,
+      "sha256": "4f2f62b91e31aecaaa590726f0819c8a3410b21689b49b55844f123720546d3b",
+      "bundle": "comics-1"
+    },
+    "assets/comics/34-cover-fb704ad1e00b.webp": {
+      "bytes": 91474,
+      "sha256": "fb704ad1e00bf874d5656fa3be372819318abc58d0147de52be5a91ee4feca7e",
+      "bundle": "comics-2"
+    },
+    "assets/comics/34-cover-ko-3e8995d2d89c.webp": {
+      "bytes": 89238,
+      "sha256": "3e8995d2d89c5dfa959f227c4344950fe7e520d58f7ae0304e97ed97746b64ae",
+      "bundle": "comics-2"
+    },
+    "assets/comics/34-ko-bbfffe98f565.webp": {
+      "bytes": 412164,
+      "sha256": "bbfffe98f565c2b5462f20621bf8c8078164dadeef3d45846a13273ac2198ef4",
+      "bundle": "comics-2"
+    },
+    "assets/comics/34-ru-17bb9008428a.webp": {
+      "bytes": 429462,
+      "sha256": "17bb9008428af6b28888f099e732c38906b8e96670ea052df0cdda262a25d681",
+      "bundle": "comics-2"
+    },
+    "assets/comics/35-cover-b3cd38381c34.webp": {
+      "bytes": 77704,
+      "sha256": "b3cd38381c343740cb2986836f14096adab9dcca578a6aed9a2674420a869bbc",
+      "bundle": "comics-2"
+    },
+    "assets/comics/35-cover-ko-a2c896d21c7f.webp": {
+      "bytes": 75264,
+      "sha256": "a2c896d21c7f68343bcde3f3450dadf1c125d86de5603d28cd6b18fea81bc9b2",
+      "bundle": "comics-2"
+    },
+    "assets/comics/35-ko-e60f77e4cefa.webp": {
+      "bytes": 365932,
+      "sha256": "e60f77e4cefaab96ce7ecd7fc6eedd219c913b8714136827b6b1ae237a505162",
+      "bundle": "comics-2"
+    },
+    "assets/comics/35-ru-53c6adfe3c2a.webp": {
+      "bytes": 368958,
+      "sha256": "53c6adfe3c2a659f2d72c66c194f5dee017ff51f277692d004eee57ad83654c7",
+      "bundle": "comics-2"
+    },
+    "assets/comics/36-cover-0ea681969709.webp": {
+      "bytes": 83760,
+      "sha256": "0ea6819697094fb3e8a4256a6de50e5103b70ecd7cb919b38c768106397060bd",
+      "bundle": "comics-2"
+    },
+    "assets/comics/36-cover-ko-94c7255faabc.webp": {
+      "bytes": 83844,
+      "sha256": "94c7255faabccc859ff8cce58cfae3766f32d4d5cbda7ce6552e956961fe50b6",
+      "bundle": "comics-2"
+    },
+    "assets/comics/36-ko-9b7ad83177f5.webp": {
+      "bytes": 395752,
+      "sha256": "9b7ad83177f5fcc138830008fdf692372e55a011dbef603375aa31c21d04876e",
+      "bundle": "comics-2"
+    },
+    "assets/comics/36-ru-cfbfb958c625.webp": {
+      "bytes": 396434,
+      "sha256": "cfbfb958c625543419b355c31adafe4de7413d03f6b7d7ceeec928694318e689",
+      "bundle": "comics-2"
+    },
+    "assets/comics/37-cover-721d8e1ba178.webp": {
+      "bytes": 89386,
+      "sha256": "721d8e1ba178152b82ca817a456e692699eeb707d6cc4beebf002a4a967fe5cd",
+      "bundle": "comics-2"
+    },
+    "assets/comics/37-cover-ko-12f2edbaf390.webp": {
+      "bytes": 86500,
+      "sha256": "12f2edbaf390efab634cc346c33c0f065dbdf4c2981c7a032aa8131289d95bf0",
+      "bundle": "comics-2"
+    },
+    "assets/comics/37-ko-07513ce91f32.webp": {
+      "bytes": 415076,
+      "sha256": "07513ce91f328062618cbfeb0d3fd37d0dc4baf2472c4413781522ebde140728",
+      "bundle": "comics-2"
+    },
+    "assets/comics/37-ru-64927a005cff.webp": {
+      "bytes": 423866,
+      "sha256": "64927a005cfff4807617a4c04e07b04e4fd1f9b6d8fb5214869b8f78813c9c8c",
+      "bundle": "comics-2"
+    },
+    "assets/comics/38-cover-1cf936ac1a44.webp": {
+      "bytes": 87138,
+      "sha256": "1cf936ac1a442879d7e4a87fdb8bb13552a80b03459bf421b54ea9ee0c448dec",
+      "bundle": "comics-2"
+    },
+    "assets/comics/38-cover-ko-bf200853c470.webp": {
+      "bytes": 84308,
+      "sha256": "bf200853c470a95f485f9c4b33441fe4dfd81354580bab8a16e308f9ff9cec67",
+      "bundle": "comics-2"
+    },
+    "assets/comics/38-ko-88fa7a61b07d.webp": {
+      "bytes": 416316,
+      "sha256": "88fa7a61b07d2d43c6f5b79b0cdb2acb83ba69e1636ffc2a56bb93946f376b2f",
+      "bundle": "comics-2"
+    },
+    "assets/comics/38-ru-f29ca41987ea.webp": {
+      "bytes": 430482,
+      "sha256": "f29ca41987ea5f5cbaca994cfd07529c16f31d960f9cea5f4fc00b417201be32",
+      "bundle": "comics-2"
+    },
+    "assets/comics/39-cover-d49b99211dd9.webp": {
+      "bytes": 80484,
+      "sha256": "d49b99211dd92f10094948aab258ec7287ec891d58d07c2c4623c3c2422ebba4",
+      "bundle": "comics-2"
+    },
+    "assets/comics/39-cover-ko-02777c5a29c8.webp": {
+      "bytes": 82104,
+      "sha256": "02777c5a29c8ccd28438c767e70135f6356b36cdd525ab668858d7eefb08cfc1",
+      "bundle": "comics-2"
+    },
+    "assets/comics/39-ko-315fc8b7766a.webp": {
+      "bytes": 392864,
+      "sha256": "315fc8b7766a64a54e535e660a4ac3c4a4f4352068fe83c59935ef0421baab0a",
+      "bundle": "comics-2"
+    },
+    "assets/comics/39-ru-1bfe200a1dbe.webp": {
+      "bytes": 390046,
+      "sha256": "1bfe200a1dbe11bd1e27f1f4b65ed8c95f203a5d3299fc9b4131f269f0ceb2ed",
+      "bundle": "comics-2"
+    },
+    "assets/comics/4-cover-c24156a2cb6b.webp": {
+      "bytes": 81486,
+      "sha256": "c24156a2cb6b082425aec518955d1f7b8871c4ac143739636c2584283b868127",
+      "bundle": "comics-1"
+    },
+    "assets/comics/4-cover-ko-b08b4988e5b6.webp": {
+      "bytes": 78788,
+      "sha256": "b08b4988e5b6995cfb6bd75cfacc0abc2f02822ca9f291b8d467494d9341f503",
+      "bundle": "comics-1"
+    },
+    "assets/comics/4-ko-6d3a3c8e1bfe.webp": {
+      "bytes": 366524,
+      "sha256": "6d3a3c8e1bfea50f06b118db1beb0ef46554a90ed687f5cf86377c9aa8058bce",
+      "bundle": "comics-1"
+    },
+    "assets/comics/4-ru-b525a456a1d6.webp": {
+      "bytes": 382462,
+      "sha256": "b525a456a1d6a9399cccb7e52502b73e4a52b15b510830ed211c0dc6eff886d6",
+      "bundle": "comics-1"
+    },
+    "assets/comics/40-cover-d046937fc6c3.webp": {
+      "bytes": 101800,
+      "sha256": "d046937fc6c36aadb84ef8e8844d88b4b0c64e67ac69ad21f5d3d0e48528044d",
+      "bundle": "comics-2"
+    },
+    "assets/comics/40-cover-ko-5a54fefabdb3.webp": {
+      "bytes": 98930,
+      "sha256": "5a54fefabdb3779bdb83787e8d4f68fad2933cd1d5d053b8e8039c44ed8b6894",
+      "bundle": "comics-2"
+    },
+    "assets/comics/40-ko-18b91e433e50.webp": {
+      "bytes": 498256,
+      "sha256": "18b91e433e50badeffaf64ca5d7a3bc544133895db6d37e6267ed43f9cf5424e",
+      "bundle": "comics-2"
+    },
+    "assets/comics/40-ru-04704ea6014a.webp": {
+      "bytes": 507256,
+      "sha256": "04704ea6014afe2e42304b1d2181b8f0d81a67ff21a6693e1f03c4cd2873db1f",
+      "bundle": "comics-2"
+    },
+    "assets/comics/41-cover-8649f8175ecd.webp": {
+      "bytes": 88590,
+      "sha256": "8649f8175ecdb4e27c3376e9ab98c271498f54f79e117d46a02d0af0a236cfbc",
+      "bundle": "comics-2"
+    },
+    "assets/comics/41-cover-ko-a5c3b1941854.webp": {
+      "bytes": 86858,
+      "sha256": "a5c3b1941854fedbd6fd7bf0540813b8093837834ef0b6ab3873365acc7d7115",
+      "bundle": "comics-2"
+    },
+    "assets/comics/41-ko-b7b5f43b20ef.webp": {
+      "bytes": 410998,
+      "sha256": "b7b5f43b20ef57634ac26a7918f57332ff1afa5b3c5836077505babffd7f951d",
+      "bundle": "comics-2"
+    },
+    "assets/comics/41-ru-a762d2af4214.webp": {
+      "bytes": 418046,
+      "sha256": "a762d2af42148bd68480c1b73242c26fefda48dbf948f868b28e9c1cda5ed9d3",
+      "bundle": "comics-2"
+    },
+    "assets/comics/42-cover-7064348221bf.webp": {
+      "bytes": 90872,
+      "sha256": "7064348221bf63c94f574ab0d2e465a941ce25ead8246dac4eb3ad3f6fb99de9",
+      "bundle": "comics-2"
+    },
+    "assets/comics/42-cover-ko-cd7457902436.webp": {
+      "bytes": 89926,
+      "sha256": "cd7457902436063d490e929a78bd5ceedc202e701353cc54a2b5622f260e2e39",
+      "bundle": "comics-2"
+    },
+    "assets/comics/42-ko-7be2c4141ebe.webp": {
+      "bytes": 423916,
+      "sha256": "7be2c4141ebed696f39b1976808b908504491e88083cc8754b300c134b1a4490",
+      "bundle": "comics-2"
+    },
+    "assets/comics/42-ru-72729df97a0c.webp": {
+      "bytes": 439294,
+      "sha256": "72729df97a0c4c29a31f13a6707c837f4f33bee04bf3de6c8d6fd75379629fa0",
+      "bundle": "comics-2"
+    },
+    "assets/comics/43-cover-84c7c6acd482.webp": {
+      "bytes": 97040,
+      "sha256": "84c7c6acd482fc21943a7ecfbc95e1d1d223120457d487d967477af413b649c5",
+      "bundle": "comics-2"
+    },
+    "assets/comics/43-cover-ko-2b6cf3c41156.webp": {
+      "bytes": 95690,
+      "sha256": "2b6cf3c411563501a826f95557d3bb7f893645cfd902bfb97ab8194b713e28cc",
+      "bundle": "comics-2"
+    },
+    "assets/comics/43-ko-78e5c4a4dec7.webp": {
+      "bytes": 474954,
+      "sha256": "78e5c4a4dec7b754c36ef3e78b01cb81a6fcc43e8b415229acf255481ffefbc5",
+      "bundle": "comics-2"
+    },
+    "assets/comics/43-ru-da4f129eb5a1.webp": {
+      "bytes": 485478,
+      "sha256": "da4f129eb5a12b395fcfb1af9a5792638184ecf2fd96f678c4f572c8dbeee45a",
+      "bundle": "comics-2"
+    },
+    "assets/comics/44-cover-06891e9a8927.webp": {
+      "bytes": 83510,
+      "sha256": "06891e9a892707cbc02cf59dcf792c337df27f47fbd192d9d72b15fee21a6c32",
+      "bundle": "comics-2"
+    },
+    "assets/comics/44-cover-ko-6b924225d442.webp": {
+      "bytes": 82792,
+      "sha256": "6b924225d44228d5d3199911d7f7f2730e345034c867718f7e1e536f750464c7",
+      "bundle": "comics-2"
+    },
+    "assets/comics/44-ko-5d4f85294df1.webp": {
+      "bytes": 396976,
+      "sha256": "5d4f85294df1805984cbd51f1db8c77dd0d50f89b4f25f9e7aa0db40170059dc",
+      "bundle": "comics-2"
+    },
+    "assets/comics/44-ru-59dcb4c6174f.webp": {
+      "bytes": 405742,
+      "sha256": "59dcb4c6174f3ade5ba72b863785405948c6f3e3961b36dfdf669729e327747b",
+      "bundle": "comics-2"
+    },
+    "assets/comics/45-cover-a73c81c33b2f.webp": {
+      "bytes": 86054,
+      "sha256": "a73c81c33b2fbc8cae7321d47a309306b59217716b3686e1b008f28c24685187",
+      "bundle": "comics-2"
+    },
+    "assets/comics/45-cover-ko-2068d0b93ff3.webp": {
+      "bytes": 84580,
+      "sha256": "2068d0b93ff371f345f315c6b570b795fa795235cca02c80aff776fb8b69e58f",
+      "bundle": "comics-2"
+    },
+    "assets/comics/45-ko-37c6d2e956fe.webp": {
+      "bytes": 412560,
+      "sha256": "37c6d2e956fed6e5b4108edf1fc71bede1507f5d2adeef27decd162e648d696e",
+      "bundle": "comics-2"
+    },
+    "assets/comics/45-ru-486780327f00.webp": {
+      "bytes": 409422,
+      "sha256": "486780327f0095c93a8b60298b99c9e4142ce58a05c0997ca3cebfead1bcca2c",
+      "bundle": "comics-2"
+    },
+    "assets/comics/46-cover-f54ade9349be.webp": {
+      "bytes": 91532,
+      "sha256": "f54ade9349bee2a98cf7f74290315c8ad54df576fa6384829687553dfdde91fb",
+      "bundle": "comics-2"
+    },
+    "assets/comics/46-cover-ko-c253a08d6c02.webp": {
+      "bytes": 88936,
+      "sha256": "c253a08d6c022eb981d0fe9d140946a4f8e4f48d3e84e01864acb2983aa784b9",
+      "bundle": "comics-2"
+    },
+    "assets/comics/46-ko-5873a6c3407d.webp": {
+      "bytes": 421838,
+      "sha256": "5873a6c3407df9039b3c0aeecc3a58101631efa96208d24514ea1a237dfd207d",
+      "bundle": "comics-2"
+    },
+    "assets/comics/46-ru-aff61a63ac3f.webp": {
+      "bytes": 434154,
+      "sha256": "aff61a63ac3f262c5fa49750225feba477c60bd89b0c06603ca1f728285e7896",
+      "bundle": "comics-2"
+    },
+    "assets/comics/47-cover-e3175297d1a1.webp": {
+      "bytes": 86474,
+      "sha256": "e3175297d1a1d79a169a62b3260d77f992743c75651f127f774c8cfa7f40f29c",
+      "bundle": "comics-2"
+    },
+    "assets/comics/47-cover-ko-3d0a49c4cc63.webp": {
+      "bytes": 86226,
+      "sha256": "3d0a49c4cc6393e2154522d222d4a01cb64fb866f2ef6f58ca639aff605dd56c",
+      "bundle": "comics-2"
+    },
+    "assets/comics/47-ko-b6ad719abcfa.webp": {
+      "bytes": 396312,
+      "sha256": "b6ad719abcfa425948f55ec46bc9fab7f533a5440bda4d36f21e0b56ce4e38cb",
+      "bundle": "comics-2"
+    },
+    "assets/comics/47-ru-86be6afffdc1.webp": {
+      "bytes": 390348,
+      "sha256": "86be6afffdc1aa08cfd97f1f8c4580b134271d99be1fbdb428bacc4956553d56",
+      "bundle": "comics-2"
+    },
+    "assets/comics/48-cover-6a5c68e82df9.webp": {
+      "bytes": 95158,
+      "sha256": "6a5c68e82df9da6aa326b6c2cb0352ff8ee1c655089885e14bf6d61de9c6b0ca",
+      "bundle": "comics-2"
+    },
+    "assets/comics/48-cover-ko-b4356191f652.webp": {
+      "bytes": 93350,
+      "sha256": "b4356191f652cb910f5e882ab591df4b12c8ab1dcc2e2a3d32ef0e11c44ec82d",
+      "bundle": "comics-2"
+    },
+    "assets/comics/48-ko-c54dc8f4c64a.webp": {
+      "bytes": 456418,
+      "sha256": "c54dc8f4c64a9777fb2c47e9cb31bf89cc5b7343a7df266d35cc9c98b215b9d8",
+      "bundle": "comics-2"
+    },
+    "assets/comics/48-ru-4a01efddcf35.webp": {
+      "bytes": 458622,
+      "sha256": "4a01efddcf35fba046220238adc0ea1a862ed401552333efae71a17faf496f3f",
+      "bundle": "comics-2"
+    },
+    "assets/comics/49-cover-71067fd5144d.webp": {
+      "bytes": 83796,
+      "sha256": "71067fd5144d73d4645787ed892c3f8ce58cd69deb730cf5134d17f8af50b925",
+      "bundle": "comics-2"
+    },
+    "assets/comics/49-cover-ko-ee4139b8f762.webp": {
+      "bytes": 82160,
+      "sha256": "ee4139b8f762b2900df31fe442e369ac9fa157ef22a79c1534459d637b08ccee",
+      "bundle": "comics-2"
+    },
+    "assets/comics/49-ko-e73a02fe5194.webp": {
+      "bytes": 374330,
+      "sha256": "e73a02fe519405ec6082acd2012c8c0e397d4c7a76d528edf73540122d508bae",
+      "bundle": "comics-2"
+    },
+    "assets/comics/49-ru-27aac8f127ba.webp": {
+      "bytes": 384712,
+      "sha256": "27aac8f127ba1449224ec5bb4f75ee04b3969387653e0488ad327b611f3aab86",
+      "bundle": "comics-2"
+    },
+    "assets/comics/5-cover-a3df8a1a2f7f.webp": {
+      "bytes": 83950,
+      "sha256": "a3df8a1a2f7f57d8f4cdc5b9aa52096e3bcb97135da2fdbea72ceebcb3f79481",
+      "bundle": "comics-1"
+    },
+    "assets/comics/5-cover-ko-5e1229be9b78.webp": {
+      "bytes": 82950,
+      "sha256": "5e1229be9b78678f703c80ed5e584ccbf9d93df0105ab81d5916bf7cc160bbfe",
+      "bundle": "comics-1"
+    },
+    "assets/comics/5-ko-b38c6c366cfc.webp": {
+      "bytes": 401260,
+      "sha256": "b38c6c366cfcedc750072b6ffaed92fc23ce1a104bfd0f6f684cdf60a2a1e6c2",
+      "bundle": "comics-1"
+    },
+    "assets/comics/5-ru-2044503b8cbb.webp": {
+      "bytes": 397880,
+      "sha256": "2044503b8cbb292d2d1d291e6043d3e0581bbe2d0ec4715ca9829dcc6f74f1d2",
+      "bundle": "comics-1"
+    },
+    "assets/comics/50-cover-6b7fff8da4ca.webp": {
+      "bytes": 101934,
+      "sha256": "6b7fff8da4ca285ab44bd5faf41ffe0a06375ead2f4b17e435eb2e7b7dd4d193",
+      "bundle": "comics-2"
+    },
+    "assets/comics/50-cover-ko-095c3ff59e5c.webp": {
+      "bytes": 99902,
+      "sha256": "095c3ff59e5c726ff16f2def1e0fa5ec38c7d299e698833452a2e96ed765f9d2",
+      "bundle": "comics-2"
+    },
+    "assets/comics/50-ko-8affb6f1ec08.webp": {
+      "bytes": 512694,
+      "sha256": "8affb6f1ec08a00bf0480f1ec0bede60712be76d1fda809a79163711b8fecf5c",
+      "bundle": "comics-2"
+    },
+    "assets/comics/50-ru-8852b7159fe7.webp": {
+      "bytes": 502768,
+      "sha256": "8852b7159fe7a888c9ca9502f6e3607beb9c2d965f442f623bee2d4a9ead773d",
+      "bundle": "comics-2"
+    },
+    "assets/comics/51-cover-be2db16a6c56.webp": {
+      "bytes": 91020,
+      "sha256": "be2db16a6c56f1481b77a6bfc1c30f5f2ceb90e5e95230ce78c3af010e832839",
+      "bundle": "comics-2"
+    },
+    "assets/comics/51-cover-ko-444324d39a2f.webp": {
+      "bytes": 89482,
+      "sha256": "444324d39a2f64d175cabc14f78c3410e98e3d70ebc5d557c3b4779b092a4f3b",
+      "bundle": "comics-2"
+    },
+    "assets/comics/51-ko-13103ff9cbe7.webp": {
+      "bytes": 408202,
+      "sha256": "13103ff9cbe78ac40f02d43cc8a22c0cfab3feb26fc8b15e35bb61d799d18fe2",
+      "bundle": "comics-2"
+    },
+    "assets/comics/51-ru-a7bf8036bcc9.webp": {
+      "bytes": 418518,
+      "sha256": "a7bf8036bcc956046c0a774f13d5d63cd642af650d517441b1417d45e1b8e3c3",
+      "bundle": "comics-2"
+    },
+    "assets/comics/52-cover-bb2fd2211ec4.webp": {
+      "bytes": 90380,
+      "sha256": "bb2fd2211ec477ee44d195efb66658b2f1161f12dc3c1b9f344edc25ee14c492",
+      "bundle": "comics-2"
+    },
+    "assets/comics/52-cover-ko-3ff1f1279794.webp": {
+      "bytes": 87444,
+      "sha256": "3ff1f1279794ed3c3ec6ec66810c95da28537f04f2b809b46d002aac73d8ca1a",
+      "bundle": "comics-2"
+    },
+    "assets/comics/52-ko-15efd1427dfb.webp": {
+      "bytes": 432970,
+      "sha256": "15efd1427dfb5f78068924677ea1cf89b5a0cf991e1ec7dfc096f434f383ce09",
+      "bundle": "comics-2"
+    },
+    "assets/comics/52-ru-08654a4c5169.webp": {
+      "bytes": 433812,
+      "sha256": "08654a4c51690aac893c8b0d706c72703cac138ce809a8a712afe071598d242b",
+      "bundle": "comics-2"
+    },
+    "assets/comics/53-cover-0b241614e0a1.webp": {
+      "bytes": 120422,
+      "sha256": "0b241614e0a1f80cfe2306fbfceefb85b3ee8363221440befee02221ed5ccf0c",
+      "bundle": "comics-2"
+    },
+    "assets/comics/53-cover-ko-8db09173dcaa.webp": {
+      "bytes": 119000,
+      "sha256": "8db09173dcaa4bdef4c68764d3e7f596fcdab4001d0c36b11ccb9e4a91593083",
+      "bundle": "comics-2"
+    },
+    "assets/comics/53-ko-774f7e297c19.webp": {
+      "bytes": 512890,
+      "sha256": "774f7e297c19e0efa3f8f8f357b233d5b02006f40bfd12b9bae0bad7199d11e4",
+      "bundle": "comics-2"
+    },
+    "assets/comics/53-ru-2f9a3513bb0b.webp": {
+      "bytes": 491698,
+      "sha256": "2f9a3513bb0ba303776bfc7f375fc6234acb261aea4ce8b944981a0f4e1501de",
+      "bundle": "comics-2"
+    },
+    "assets/comics/54-cover-200d264d2eac.webp": {
+      "bytes": 118472,
+      "sha256": "200d264d2eac3a635cd11377b9e4990e9b3391a17d3d762ef0ac0389eaf65290",
+      "bundle": "comics-2"
+    },
+    "assets/comics/54-cover-ko-702738625e7d.webp": {
+      "bytes": 116182,
+      "sha256": "702738625e7dde8e86aa30b7d0f90cd6d9b52ef2d31a705a285042d38208520f",
+      "bundle": "comics-2"
+    },
+    "assets/comics/54-ko-9b5254b3f78f.webp": {
+      "bytes": 532828,
+      "sha256": "9b5254b3f78f87103ee4ae81e448f221378e936f27d4246f8a771c7ab7e6e433",
+      "bundle": "comics-2"
+    },
+    "assets/comics/54-ru-a6f030f251e6.webp": {
+      "bytes": 535942,
+      "sha256": "a6f030f251e6751567dbbb513ac751538676ccb16b942b21a47990de5d5cd11d",
+      "bundle": "comics-2"
+    },
+    "assets/comics/55-cover-a15b5df8074c.webp": {
+      "bytes": 92516,
+      "sha256": "a15b5df8074c6967c84932eacb7c1781fa9607a7880defa1412e14fa6abe6028",
+      "bundle": "comics-2"
+    },
+    "assets/comics/55-cover-ko-65ff3174a555.webp": {
+      "bytes": 89638,
+      "sha256": "65ff3174a555794c2ebb73ef221601d88a42b05d8a9a133b0f3eaccb52fdf499",
+      "bundle": "comics-2"
+    },
+    "assets/comics/55-ko-eecfb0ad0248.webp": {
+      "bytes": 429082,
+      "sha256": "eecfb0ad02489883f39044eaa75ffa1523329ec43d11437a69f603431170f6ae",
+      "bundle": "comics-2"
+    },
+    "assets/comics/55-ru-777b3ffc44aa.webp": {
+      "bytes": 448320,
+      "sha256": "777b3ffc44aad0b356cdf76234f016fce81a4f4d9f39ffef7a3a8002f05f78b6",
+      "bundle": "comics-2"
+    },
+    "assets/comics/56-cover-dcde2324531d.webp": {
+      "bytes": 100160,
+      "sha256": "dcde2324531d7e5735e61c6558f1b74274a0fb493c857782f928b475cfb6b7de",
+      "bundle": "comics-2"
+    },
+    "assets/comics/56-cover-ko-bbfa2e7b7f06.webp": {
+      "bytes": 97364,
+      "sha256": "bbfa2e7b7f06e7eabe3aa4868754cfd3a9ee6d225dc94a286933613621faf97d",
+      "bundle": "comics-2"
+    },
+    "assets/comics/56-ko-aaac31099a97.webp": {
+      "bytes": 474154,
+      "sha256": "aaac31099a9709cb18bbe9bdb5a7451899893bff0b290dc0dac6ef96fb1681b8",
+      "bundle": "comics-2"
+    },
+    "assets/comics/56-ru-542446a0446e.webp": {
+      "bytes": 484258,
+      "sha256": "542446a0446e2330546f980776f7d282132a1e684abe01c6c7739a9f43166b5a",
+      "bundle": "comics-2"
+    },
+    "assets/comics/57-cover-0432706917b3.webp": {
+      "bytes": 94134,
+      "sha256": "0432706917b365212429a22985dd9931b8ed1c868ccadbac183191a08a5c7309",
+      "bundle": "comics-2"
+    },
+    "assets/comics/57-cover-ko-6949b4adc5ea.webp": {
+      "bytes": 94652,
+      "sha256": "6949b4adc5eaad9ca25a4c91ecb44933bdaf10168f94831ea2b83d7382c51f6d",
+      "bundle": "comics-2"
+    },
+    "assets/comics/57-ko-e217649578f6.webp": {
+      "bytes": 467476,
+      "sha256": "e217649578f6ca8feaeb76cb969c78b26c9b67e3aa9ead5da13192eca801bf92",
+      "bundle": "comics-2"
+    },
+    "assets/comics/57-ru-5cef19172185.webp": {
+      "bytes": 458764,
+      "sha256": "5cef19172185a7dc87110e2c6ad160a25d419e09ad3b6843702d911a90c6ae43",
+      "bundle": "comics-2"
+    },
+    "assets/comics/58-cover-39a2f8538f3d.webp": {
+      "bytes": 86492,
+      "sha256": "39a2f8538f3de285eb03bbc70a1b103bed662818d7313497da1317ca9098c996",
+      "bundle": "comics-2"
+    },
+    "assets/comics/58-cover-ko-9472341551a9.webp": {
+      "bytes": 84890,
+      "sha256": "9472341551a94f4f03042c4cbcdfcedfb30fa11e3d6213f27fa3b06c6a03b27c",
+      "bundle": "comics-2"
+    },
+    "assets/comics/58-ko-06102aca8c3e.webp": {
+      "bytes": 395376,
+      "sha256": "06102aca8c3e3032982d274f4022ec6746772e4fceeededb29162d9cc851ea01",
+      "bundle": "comics-2"
+    },
+    "assets/comics/58-ru-99a1617f655d.webp": {
+      "bytes": 396452,
+      "sha256": "99a1617f655d5ed81ad7df4af26a361cb485b47b900a847ed1b6bd5e3c03c77b",
+      "bundle": "comics-2"
+    },
+    "assets/comics/59-cover-e9835ae40fb4.webp": {
+      "bytes": 92944,
+      "sha256": "e9835ae40fb4a85888fb097fa574535eda5282cc4107aa995fb1364fcd98e72e",
+      "bundle": "comics-2"
+    },
+    "assets/comics/59-cover-ko-b9d5c078db4a.webp": {
+      "bytes": 91106,
+      "sha256": "b9d5c078db4ad50c1f12dc9a2ea764c1960a360325ec08119eb7f20ec760916a",
+      "bundle": "comics-2"
+    },
+    "assets/comics/59-ko-5d72ac7b7bbc.webp": {
+      "bytes": 423222,
+      "sha256": "5d72ac7b7bbce7f9c45ae71e34464a8e357515bbc61f242d1fca62653198d020",
+      "bundle": "comics-2"
+    },
+    "assets/comics/59-ru-2c8c9db48031.webp": {
+      "bytes": 448744,
+      "sha256": "2c8c9db48031d762730fdaa517ab1f1de0d2abc3954f8e227bb3281976604bfc",
+      "bundle": "comics-2"
+    },
+    "assets/comics/6-cover-a2a17130212b.webp": {
+      "bytes": 84086,
+      "sha256": "a2a17130212bfa054f15265fd96846a737fe70e8c1bf76ec2106f1bb9ad5b527",
+      "bundle": "comics-1"
+    },
+    "assets/comics/6-cover-ko-540a2618816b.webp": {
+      "bytes": 83146,
+      "sha256": "540a2618816ba96480a0964881635b7ed9b0ee94cdebc10deab06e566dd2f481",
+      "bundle": "comics-1"
+    },
+    "assets/comics/6-ko-448eab3454a8.webp": {
+      "bytes": 396836,
+      "sha256": "448eab3454a86d76ec76d4bbe9fec305ace938572d979e76d40acd2017ee561d",
+      "bundle": "comics-1"
+    },
+    "assets/comics/6-ru-0032bed7ffc2.webp": {
+      "bytes": 403016,
+      "sha256": "0032bed7ffc29c9cd8f4b87521a65b2d16efbec2145f3b6b42e41a049cb034c1",
+      "bundle": "comics-1"
+    },
+    "assets/comics/60-cover-fd2a2e4e2103.webp": {
+      "bytes": 88718,
+      "sha256": "fd2a2e4e2103c92a6948e5d69970b45b5d947e6cb115b136c48bb49210e753f1",
+      "bundle": "comics-2"
+    },
+    "assets/comics/60-cover-ko-cf629e559f48.webp": {
+      "bytes": 86644,
+      "sha256": "cf629e559f4883215406b128f3de6b760f3d232b2a43aaaf1027b945c6943faa",
+      "bundle": "comics-2"
+    },
+    "assets/comics/60-ko-d3f41675ac6b.webp": {
+      "bytes": 386034,
+      "sha256": "d3f41675ac6b6af896cdb2bde014aabb6fb6cc80f619e6fe1f86f197550020bd",
+      "bundle": "comics-2"
+    },
+    "assets/comics/60-ru-d5d4702cf8a2.webp": {
+      "bytes": 399680,
+      "sha256": "d5d4702cf8a2e7d5b80ca4ea498cd30cc25dbccdf66495579babfb25b17c94cd",
+      "bundle": "comics-2"
+    },
+    "assets/comics/61-cover-e1f235e56f8e.webp": {
+      "bytes": 82558,
+      "sha256": "e1f235e56f8ec57f3618ba53696f83dd67b48f91e9d3c7111ec71e89b186783d",
+      "bundle": "comics-2"
+    },
+    "assets/comics/61-cover-ko-554925e9d27d.webp": {
+      "bytes": 82078,
+      "sha256": "554925e9d27dc64a859a2d58a9a8a33639bcd2681e83d13e12aea3663dc8d528",
+      "bundle": "comics-2"
+    },
+    "assets/comics/61-ko-6b40c5a15f7a.webp": {
+      "bytes": 393752,
+      "sha256": "6b40c5a15f7ac7f755cd4505717f2aa5a4173824ae0a46fbaf1cf51018591c0f",
+      "bundle": "comics-2"
+    },
+    "assets/comics/61-ru-dc606750ba01.webp": {
+      "bytes": 389946,
+      "sha256": "dc606750ba01f178976aefd961e8a861333a57a31094742769b910523697c530",
+      "bundle": "comics-2"
+    },
+    "assets/comics/62-cover-b853df4a400b.webp": {
+      "bytes": 82556,
+      "sha256": "b853df4a400b1bbcba19eb482a55b730e35f822a02426ab2ada3dc3414aa02a0",
+      "bundle": "comics-2"
+    },
+    "assets/comics/62-cover-ko-9b3068575841.webp": {
+      "bytes": 81210,
+      "sha256": "9b30685758412e59da108a7bfa1de41b69f2d7ccd9d244278ec79ae6c7769a69",
+      "bundle": "comics-2"
+    },
+    "assets/comics/62-ko-f4f13135c67e.webp": {
+      "bytes": 392478,
+      "sha256": "f4f13135c67efe0111cb020d8fc06c854fc645faa47e398358cc90a0871ea875",
+      "bundle": "comics-2"
+    },
+    "assets/comics/62-ru-df36a302daa2.webp": {
+      "bytes": 391832,
+      "sha256": "df36a302daa2abeefe384894635c10307458285c9a7521373e5007d947bb43a0",
+      "bundle": "comics-2"
+    },
+    "assets/comics/63-cover-7bde89246d84.webp": {
+      "bytes": 75378,
+      "sha256": "7bde89246d84bce3ab87cbe4a8f821fdae24588ec5be3a9142fb73c0b7795276",
+      "bundle": "comics-2"
+    },
+    "assets/comics/63-cover-ko-1c3fdcc06b57.webp": {
+      "bytes": 76374,
+      "sha256": "1c3fdcc06b57caaddd39253e17b4d141063e17f7c98a9681d98cb85be2e08c1b",
+      "bundle": "comics-2"
+    },
+    "assets/comics/63-ko-a3dbd409e696.webp": {
+      "bytes": 352650,
+      "sha256": "a3dbd409e696b3a19a36908951e14109d9edbc833ec2f4b72f45caef6bc40dd7",
+      "bundle": "comics-2"
+    },
+    "assets/comics/63-ru-a9beae50c12b.webp": {
+      "bytes": 336684,
+      "sha256": "a9beae50c12b7985150bc111451222034c4fb8f9d56bbf1cca74874139153404",
+      "bundle": "comics-2"
+    },
+    "assets/comics/64-cover-ff8a6d717259.webp": {
+      "bytes": 89024,
+      "sha256": "ff8a6d7172595e8c62bdd81853fd0e3ff5add5dc9ca6040c52f7444e2dcbe4ed",
+      "bundle": "comics-2"
+    },
+    "assets/comics/64-cover-ko-0a547496dcb7.webp": {
+      "bytes": 87474,
+      "sha256": "0a547496dcb769bb2bca51da7226c21ffe8bff3cb2a5a1608f43ebfb8b7a269c",
+      "bundle": "comics-2"
+    },
+    "assets/comics/64-ko-1c7e2ac624d1.webp": {
+      "bytes": 414722,
+      "sha256": "1c7e2ac624d1e0e0f45a80e6d2d60af1979d143abf6a5a427559c0db0e0da88b",
+      "bundle": "comics-2"
+    },
+    "assets/comics/64-ru-aaed5d2e2eb0.webp": {
+      "bytes": 407570,
+      "sha256": "aaed5d2e2eb06c289209f214417ea94ba05bdd3fbd88f31a0bd0a00922b06d74",
+      "bundle": "comics-2"
+    },
+    "assets/comics/65-cover-fab7654f9aec.webp": {
+      "bytes": 89600,
+      "sha256": "fab7654f9aec931f23379a8c527a9f8d1e1b691f28ca53a207fcf0bee15d9f52",
+      "bundle": "comics-2"
+    },
+    "assets/comics/65-cover-ko-8ff0a618f1ed.webp": {
+      "bytes": 91600,
+      "sha256": "8ff0a618f1ed57b3c7f33e2e09c767798345f7c345ca48825e1252d286e11f3a",
+      "bundle": "comics-2"
+    },
+    "assets/comics/65-ko-acffd4ad020e.webp": {
+      "bytes": 426344,
+      "sha256": "acffd4ad020edf0e649d32b619a96564560ccbb19cf4adec78894bce8c7dc57f",
+      "bundle": "comics-2"
+    },
+    "assets/comics/65-ru-d803320c55a3.webp": {
+      "bytes": 415026,
+      "sha256": "d803320c55a3d6fa6c9a1bc0465b05dd6984b672b098509077cad552ba3e28ad",
+      "bundle": "comics-2"
+    },
+    "assets/comics/66-cover-bb170834569d.webp": {
+      "bytes": 82866,
+      "sha256": "bb170834569d0d4bdc903521efa84702ef8a74b0b33592a82c37802e5a284b4a",
+      "bundle": "comics-2"
+    },
+    "assets/comics/66-cover-ko-ec615d41a444.webp": {
+      "bytes": 80646,
+      "sha256": "ec615d41a44465066a87e0973feac087a5c8b83098305d5fb5ab83f994febf6a",
+      "bundle": "comics-2"
+    },
+    "assets/comics/66-ko-07c0d82bd24b.webp": {
+      "bytes": 391568,
+      "sha256": "07c0d82bd24bdc80806d426dcc51ca2a1b4d62a2d8cf001b0e6ca04a446e7a46",
+      "bundle": "comics-2"
+    },
+    "assets/comics/66-ru-94d6193e5ab5.webp": {
+      "bytes": 390644,
+      "sha256": "94d6193e5ab5c37f45281e6d72c456209847e1e620ab6f11e51b807edfad6b4f",
+      "bundle": "comics-2"
+    },
+    "assets/comics/67-cover-0088ccd32665.webp": {
+      "bytes": 70618,
+      "sha256": "0088ccd3266501f4c6b9913ff8e881f4ad41a8bdc526d3230dcc4f9f98c91f0c",
+      "bundle": "comics-3"
+    },
+    "assets/comics/67-cover-ko-553755d51b38.webp": {
+      "bytes": 71160,
+      "sha256": "553755d51b38b180dbbf44785f949ec02d6244c4790e28c6a2be1070035baf8f",
+      "bundle": "comics-3"
+    },
+    "assets/comics/67-ko-03475284ab72.webp": {
+      "bytes": 358130,
+      "sha256": "03475284ab720496038fbcfea08c24df457de8216d8e8959a3c4b2564ae35e9f",
+      "bundle": "comics-3"
+    },
+    "assets/comics/67-ru-b989e08d4aa1.webp": {
+      "bytes": 349232,
+      "sha256": "b989e08d4aa1b6e36089166d810c245d111f3a51ac897a1ff85640c40660f7ae",
+      "bundle": "comics-3"
+    },
+    "assets/comics/68-cover-14be3a713f4b.webp": {
+      "bytes": 79948,
+      "sha256": "14be3a713f4b935275d926712c2b984daea40690d549ee6e931f8bec97f7eaa7",
+      "bundle": "comics-3"
+    },
+    "assets/comics/68-cover-ko-6d543cb3a799.webp": {
+      "bytes": 78546,
+      "sha256": "6d543cb3a7990237a6cb11c0d7993eb7a7d9f5657613ebaf8c2cd6a741ea07bd",
+      "bundle": "comics-3"
+    },
+    "assets/comics/68-ko-a91a21671bd1.webp": {
+      "bytes": 381618,
+      "sha256": "a91a21671bd1ba7527588bba98ae52aa96c4c85fb15730c93ff48054ed56bfea",
+      "bundle": "comics-3"
+    },
+    "assets/comics/68-ru-1106d1c38716.webp": {
+      "bytes": 382612,
+      "sha256": "1106d1c38716703dc1967719a255033d1d6192afe65a845abe213d703c1945fd",
+      "bundle": "comics-3"
+    },
+    "assets/comics/69-cover-7d1685ab8865.webp": {
+      "bytes": 73004,
+      "sha256": "7d1685ab88650e2f5aab58476235e189d7d7f61d6a2f15d7014b5ea20f7ead74",
+      "bundle": "comics-3"
+    },
+    "assets/comics/69-cover-ko-bf9fa02e3866.webp": {
+      "bytes": 71506,
+      "sha256": "bf9fa02e3866b66d3912ab7207a7e33815b6385b8a0741af9a59e01bb5ac05bd",
+      "bundle": "comics-3"
+    },
+    "assets/comics/69-ko-9394b74f06e3.webp": {
+      "bytes": 355770,
+      "sha256": "9394b74f06e3a1348e38dbee4380ad25e0349547a326f9f0e55e605e5c8d5dd1",
+      "bundle": "comics-3"
+    },
+    "assets/comics/69-ru-c848b049ad93.webp": {
+      "bytes": 351086,
+      "sha256": "c848b049ad93ffc65b7672b6b0a3ca4dcd824cced63b245b02d719846d4ad16f",
+      "bundle": "comics-3"
+    },
+    "assets/comics/7-cover-17e536ffd715.webp": {
+      "bytes": 86540,
+      "sha256": "17e536ffd7150f395a29e9d6723af13d40d2e56fd4ebc5d7adc53187c2d26338",
+      "bundle": "comics-1"
+    },
+    "assets/comics/7-cover-ko-b154c28517e4.webp": {
+      "bytes": 85498,
+      "sha256": "b154c28517e4b05f0d43e5dbc8881609253884357742b7bf373e1acca6b98132",
+      "bundle": "comics-1"
+    },
+    "assets/comics/7-ko-7323b55a517b.webp": {
+      "bytes": 416378,
+      "sha256": "7323b55a517b87c22bc1c2d059e09e69f1385ac8f4f7fc7d75320fdc85ec7807",
+      "bundle": "comics-1"
+    },
+    "assets/comics/7-ru-d49fa42d7328.webp": {
+      "bytes": 411834,
+      "sha256": "d49fa42d732837420da110fb1cbbc826f35be62557aa231956b030f36fc85a35",
+      "bundle": "comics-1"
+    },
+    "assets/comics/70-cover-730bd6b2e4ff.webp": {
+      "bytes": 79764,
+      "sha256": "730bd6b2e4ff9e855f48f393188d2694cb6e3c1dae42653d3c660401f00b3a8c",
+      "bundle": "comics-3"
+    },
+    "assets/comics/70-cover-ko-6084ad446299.webp": {
+      "bytes": 76164,
+      "sha256": "6084ad4462997995641db4ddf311a758ce9463c8b287d5d79ae7c34a0f7065b1",
+      "bundle": "comics-3"
+    },
+    "assets/comics/70-ko-7e82cb5e491c.webp": {
+      "bytes": 370646,
+      "sha256": "7e82cb5e491c5e42af304da35b24f53ae4bca0d41adf2bac2f84e82577e9a454",
+      "bundle": "comics-3"
+    },
+    "assets/comics/70-ru-19a91531bf7d.webp": {
+      "bytes": 387386,
+      "sha256": "19a91531bf7d38a679c4fb25bbaa17ab1d78554b50824f66af2fa467e3369b42",
+      "bundle": "comics-3"
+    },
+    "assets/comics/71-cover-7af1a9580bc0.webp": {
+      "bytes": 82380,
+      "sha256": "7af1a9580bc0de98ba9ca23c0fee9fcc0ccc965992e15f68f557683eb65ab5e4",
+      "bundle": "comics-3"
+    },
+    "assets/comics/71-cover-ko-fba65286d10b.webp": {
+      "bytes": 79990,
+      "sha256": "fba65286d10b4ae105b5e1f68bfbea61d76b38a917880a96588c1cd96c154ecb",
+      "bundle": "comics-3"
+    },
+    "assets/comics/71-ko-eb909327a84c.webp": {
+      "bytes": 377070,
+      "sha256": "eb909327a84ca5b45c8b05f39ac148b6038762cbef523dc623693d41a8073166",
+      "bundle": "comics-3"
+    },
+    "assets/comics/71-ru-16d3e9d28d4a.webp": {
+      "bytes": 388870,
+      "sha256": "16d3e9d28d4ac022ca78af89c81302750a4896c0e18f468f9ad9ea8cde4a6a01",
+      "bundle": "comics-3"
+    },
+    "assets/comics/72-cover-86860a49a2b6.webp": {
+      "bytes": 81776,
+      "sha256": "86860a49a2b6f45c816ea918bfe715eca45baff1e7ed9c0e99fd02e11218d124",
+      "bundle": "comics-3"
+    },
+    "assets/comics/72-cover-ko-f994576400af.webp": {
+      "bytes": 80936,
+      "sha256": "f994576400afdcf26945faea075e57389cba22b00e47ab90252881bdc9d68f45",
+      "bundle": "comics-3"
+    },
+    "assets/comics/72-ko-be196c01f658.webp": {
+      "bytes": 398632,
+      "sha256": "be196c01f6584ffcd64c04ce9e5f5373ddedb69b78ad7f27c668615b7bead0a8",
+      "bundle": "comics-3"
+    },
+    "assets/comics/72-ru-64ee043a6032.webp": {
+      "bytes": 398252,
+      "sha256": "64ee043a6032fbdfd8c5f5217db90cd3e0a7c5019e716c848ef43df346cc7fa9",
+      "bundle": "comics-3"
+    },
+    "assets/comics/73-cover-399fb912e72f.webp": {
+      "bytes": 88516,
+      "sha256": "399fb912e72f0618cf7defd2c620e6da9eeb65628021b7f6f44238b99ecc6d82",
+      "bundle": "comics-3"
+    },
+    "assets/comics/73-cover-ko-70574c630177.webp": {
+      "bytes": 85392,
+      "sha256": "70574c630177ab5238e643ae320f46d58ea48c582e671dcf5b58ab4e3a3057ea",
+      "bundle": "comics-3"
+    },
+    "assets/comics/73-ko-1e7318389f37.webp": {
+      "bytes": 409626,
+      "sha256": "1e7318389f378c1e61e45be30c78c7dc9b59d78af51df40f0817781dd84b4125",
+      "bundle": "comics-3"
+    },
+    "assets/comics/73-ru-aa37729f91f9.webp": {
+      "bytes": 415596,
+      "sha256": "aa37729f91f98bb1e801c9770764008a69fee8949ef9295326b3dcd2ab1fac52",
+      "bundle": "comics-3"
+    },
+    "assets/comics/74-cover-f34c2644f7bb.webp": {
+      "bytes": 118546,
+      "sha256": "f34c2644f7bb6056f755d414aa5d67f2b1346a9ea38519e98fd4f156a1c0a71d",
+      "bundle": "comics-3"
+    },
+    "assets/comics/74-cover-ko-17cfc41191ac.webp": {
+      "bytes": 118416,
+      "sha256": "17cfc41191ac1b7425d6052c02889e9b35517dda36536c04a3bdbc802caa4513",
+      "bundle": "comics-3"
+    },
+    "assets/comics/74-ko-055f06b0bbf8.webp": {
+      "bytes": 508238,
+      "sha256": "055f06b0bbf818857bf7959904cc053d91d90b85ce6b89a104f310cf0ec1bd9b",
+      "bundle": "comics-3"
+    },
+    "assets/comics/74-ru-1c80c38cd208.webp": {
+      "bytes": 499600,
+      "sha256": "1c80c38cd208ded566166ee5922f895b5e8334f1d64444399da6186dce12e468",
+      "bundle": "comics-3"
+    },
+    "assets/comics/75-cover-1f674823122b.webp": {
+      "bytes": 81872,
+      "sha256": "1f674823122b08c6aa772c335b280c7a9e8bec8d4266fd75f1db0f57355b57d6",
+      "bundle": "comics-3"
+    },
+    "assets/comics/75-cover-ko-c3fa4ff96be0.webp": {
+      "bytes": 78578,
+      "sha256": "c3fa4ff96be070ed8aa11a32d0582932c9aa1cace855c04c1f12a5554cc186d2",
+      "bundle": "comics-3"
+    },
+    "assets/comics/75-ko-d0f2288dfcca.webp": {
+      "bytes": 372774,
+      "sha256": "d0f2288dfcca12ee8d3f9b6950fc9e3502ea05f3a72b37235e9ac58ee56321a5",
+      "bundle": "comics-3"
+    },
+    "assets/comics/75-ru-1e0a5fe532f1.webp": {
+      "bytes": 383094,
+      "sha256": "1e0a5fe532f1531384dffbf8dd61cf94ea764642fbeafcaf61b7c195590fede7",
+      "bundle": "comics-3"
+    },
+    "assets/comics/76-cover-67be801c68cf.webp": {
+      "bytes": 92508,
+      "sha256": "67be801c68cf13e914129d92ceb4e701a8d20ffa717360ee8589ee8f89a7754e",
+      "bundle": "comics-3"
+    },
+    "assets/comics/76-cover-ko-11ef41b48b71.webp": {
+      "bytes": 91980,
+      "sha256": "11ef41b48b7136f485b3578f7c7bfeed68c69b4a990d06907bf0d3a38e77ae56",
+      "bundle": "comics-3"
+    },
+    "assets/comics/76-ko-51cec6464f38.webp": {
+      "bytes": 432722,
+      "sha256": "51cec6464f38f1d1f02a5b660b5b14dbc3ebe937be317a589b073bc0cde57b3f",
+      "bundle": "comics-3"
+    },
+    "assets/comics/76-ru-ba5b6fec7094.webp": {
+      "bytes": 435110,
+      "sha256": "ba5b6fec70941e7256f973c84dc624b9c12f189d232690b8a5c01e849ab3fc64",
+      "bundle": "comics-3"
+    },
+    "assets/comics/77-cover-0acd1673235d.webp": {
+      "bytes": 84836,
+      "sha256": "0acd1673235db14675af92bae94a3b8e28a32135de03fc67c8600cb06ce09b04",
+      "bundle": "comics-3"
+    },
+    "assets/comics/77-cover-ko-6de30ab7eff2.webp": {
+      "bytes": 84840,
+      "sha256": "6de30ab7eff245ae563915038826c41dcdb610f7f3bb0a3a3bd8fb16e67b21f2",
+      "bundle": "comics-3"
+    },
+    "assets/comics/77-ko-15229b7f9ff6.webp": {
+      "bytes": 402150,
+      "sha256": "15229b7f9ff61bdea96a746758eb6803fa991ad0696a23dcb504cc9730a3a5ab",
+      "bundle": "comics-3"
+    },
+    "assets/comics/77-ru-4043ef69710f.webp": {
+      "bytes": 400424,
+      "sha256": "4043ef69710fde442cd7c4ddafe8a2d8e76cf91fe707955df97309ec36cf6b7d",
+      "bundle": "comics-3"
+    },
+    "assets/comics/78-cover-a97a83075151.webp": {
+      "bytes": 82708,
+      "sha256": "a97a83075151decf1f9f6c8b5da8a15758d928daf38613d2aaa513134c908ea7",
+      "bundle": "comics-3"
+    },
+    "assets/comics/78-cover-ko-e613265a3b7b.webp": {
+      "bytes": 80954,
+      "sha256": "e613265a3b7bce8af73a7ad4e1ae6037b74045eab6563494b4e673145eb83791",
+      "bundle": "comics-3"
+    },
+    "assets/comics/78-ko-90ed5f63743d.webp": {
+      "bytes": 383440,
+      "sha256": "90ed5f63743dd1705d91b194240be77761c6ff442d805f5b597d750abc18a086",
+      "bundle": "comics-3"
+    },
+    "assets/comics/78-ru-89f980655c9f.webp": {
+      "bytes": 394064,
+      "sha256": "89f980655c9f2c61ea01aa9de87e80c6a4915eb89fd0d3980b3a487aabc61432",
+      "bundle": "comics-3"
+    },
+    "assets/comics/79-cover-95e89f903db4.webp": {
+      "bytes": 88528,
+      "sha256": "95e89f903db40cc115bbc277ee9dc706d870761960e7a7da170b4ed2b9d4e84d",
+      "bundle": "comics-3"
+    },
+    "assets/comics/79-cover-ko-601200760b91.webp": {
+      "bytes": 85458,
+      "sha256": "601200760b911da5a77bb4ce99c94a093d86c6ad4ab1b3b6987333ce9cb32354",
+      "bundle": "comics-3"
+    },
+    "assets/comics/79-ko-942c749072ca.webp": {
+      "bytes": 409434,
+      "sha256": "942c749072ca4dccdab9596e63bf65f00771aa3fdd4dd10b90fdf8ddaef03c27",
+      "bundle": "comics-3"
+    },
+    "assets/comics/79-ru-acf77c86250d.webp": {
+      "bytes": 427572,
+      "sha256": "acf77c86250d8a8537e83ceed462cd85818e3c069d4ca74dbcc83a9a208e91ed",
+      "bundle": "comics-3"
+    },
+    "assets/comics/8-cover-8ec6aebf3d88.webp": {
+      "bytes": 79324,
+      "sha256": "8ec6aebf3d88d55d3fd778e397542e6dc41cbab8781878a3854c860f340953fb",
+      "bundle": "comics-1"
+    },
+    "assets/comics/8-cover-ko-122e0e47bf6e.webp": {
+      "bytes": 79486,
+      "sha256": "122e0e47bf6e0a89bb35eaebb8d2aa65a73af13b661c17c8ba47090ff91d47dd",
+      "bundle": "comics-1"
+    },
+    "assets/comics/8-ko-2908176eb581.webp": {
+      "bytes": 375160,
+      "sha256": "2908176eb581a6bac60534a7e4a5e1f6e60843c5628cdbe0e8f014f7507e2656",
+      "bundle": "comics-1"
+    },
+    "assets/comics/8-ru-04cefb52b582.webp": {
+      "bytes": 377436,
+      "sha256": "04cefb52b582e3339e6c3dce65386eb00ff18e2308e51eecf3c5cec6eed83be5",
+      "bundle": "comics-1"
+    },
+    "assets/comics/80-cover-d99bd672bc3c.webp": {
+      "bytes": 90906,
+      "sha256": "d99bd672bc3c9e15ed0e2a5055685147007218a191aaacabdbbc37ae5d91e9fa",
+      "bundle": "comics-3"
+    },
+    "assets/comics/80-cover-ko-0f9f98ff6a53.webp": {
+      "bytes": 89632,
+      "sha256": "0f9f98ff6a53e4c8c34c6c0bbf4937e0cf8776cf78a570be4b7cebb8b467bd37",
+      "bundle": "comics-3"
+    },
+    "assets/comics/80-ko-ce171dd1c981.webp": {
+      "bytes": 480560,
+      "sha256": "ce171dd1c981635d739b62290213a019ea0ceba8ed5a63cab4cd01c4f206e6c4",
+      "bundle": "comics-3"
+    },
+    "assets/comics/80-ru-02c8b5aecb46.webp": {
+      "bytes": 477422,
+      "sha256": "02c8b5aecb46fa656df4d1429a71789fff6f4b62c7e04770bf53c447b6561dec",
+      "bundle": "comics-3"
+    },
+    "assets/comics/81-cover-1d4c9a265d35.webp": {
+      "bytes": 90692,
+      "sha256": "1d4c9a265d357aab6071c8568212ecf3f00c34d446b16601b23cd1b7ed62b678",
+      "bundle": "comics-3"
+    },
+    "assets/comics/81-cover-ko-54194ce31b68.webp": {
+      "bytes": 90472,
+      "sha256": "54194ce31b68116b37486ad0f332d6a343da412f6319c5728da7c79da29bf9e2",
+      "bundle": "comics-3"
+    },
+    "assets/comics/81-ko-19719c36928d.webp": {
+      "bytes": 429688,
+      "sha256": "19719c36928d712bc97d393d389a025aa45accc9750a6349a9058b35220775fd",
+      "bundle": "comics-3"
+    },
+    "assets/comics/81-ru-c52a9bc7ac60.webp": {
+      "bytes": 423828,
+      "sha256": "c52a9bc7ac60f35892c99301ec04896c3fa72acbf68f6b4299225af7815dcc11",
+      "bundle": "comics-3"
+    },
+    "assets/comics/82-cover-147e7242694e.webp": {
+      "bytes": 88530,
+      "sha256": "147e7242694eafb44746ec90a44aab43a752279978ede9050151b57755fb9659",
+      "bundle": "comics-3"
+    },
+    "assets/comics/82-cover-ko-ae598a628bae.webp": {
+      "bytes": 86642,
+      "sha256": "ae598a628bae39fa2b3d35a84745b66a3872a92a48a57a283c89c1cf3c28d608",
+      "bundle": "comics-3"
+    },
+    "assets/comics/82-ko-977a2ec81cfa.webp": {
+      "bytes": 413512,
+      "sha256": "977a2ec81cfa40eb05c11217e0597c3e16810d410ef725cf291e7dad1b492723",
+      "bundle": "comics-3"
+    },
+    "assets/comics/82-ru-bcfc1da71303.webp": {
+      "bytes": 427728,
+      "sha256": "bcfc1da71303a286939c3dbe5693dcc49ad6944ca4a8b642f5677f5b0446c5b6",
+      "bundle": "comics-3"
+    },
+    "assets/comics/83-cover-1267b070f70a.webp": {
+      "bytes": 118070,
+      "sha256": "1267b070f70ab67c43ea498b5cd4008b221c1341f8380ec95e2df914f0f50729",
+      "bundle": "comics-3"
+    },
+    "assets/comics/83-cover-ko-bbe58bc956ab.webp": {
+      "bytes": 114996,
+      "sha256": "bbe58bc956ab0d05fde7fe5923aef6f20725e5622dbb923504b59c7102da599b",
+      "bundle": "comics-3"
+    },
+    "assets/comics/83-ko-2ce3e323e410.webp": {
+      "bytes": 572574,
+      "sha256": "2ce3e323e4101e7dfa77400ac530f382eaf7dc8b5194497dd75263b7119a581f",
+      "bundle": "comics-3"
+    },
+    "assets/comics/83-ru-8b3b4076e98d.webp": {
+      "bytes": 544526,
+      "sha256": "8b3b4076e98d70db58443c905e913678fb278524c8daf82bb5db0735c7ba20a4",
+      "bundle": "comics-3"
+    },
+    "assets/comics/84-cover-204fc5e59478.webp": {
+      "bytes": 100284,
+      "sha256": "204fc5e594787efb9a09502daaafecd01d6fd73bcc312ef72ddf121e8f9ab212",
+      "bundle": "comics-3"
+    },
+    "assets/comics/84-cover-ko-9e12758808db.webp": {
+      "bytes": 97932,
+      "sha256": "9e12758808db9e316174b82753a8800181960e05caf353527404dda317af52e7",
+      "bundle": "comics-3"
+    },
+    "assets/comics/84-ko-89e046f9e2c5.webp": {
+      "bytes": 388570,
+      "sha256": "89e046f9e2c57aefa10e9fe2e5a3dbfd8257dcf0ce9f6139ce0c4f80e2ea3cb0",
+      "bundle": "comics-3"
+    },
+    "assets/comics/84-ru-997518262927.webp": {
+      "bytes": 399182,
+      "sha256": "9975182629279cd4d8ef39beb399131c9c9be77bc5884ad738ae82e2bff52ed2",
+      "bundle": "comics-3"
+    },
+    "assets/comics/85-cover-1864e4396159.webp": {
+      "bytes": 72706,
+      "sha256": "1864e439615964e64c14a36a4e1dfc4ded1d7389ee74cf7776d6873552713286",
+      "bundle": "comics-3"
+    },
+    "assets/comics/85-cover-ko-7454ff024bc4.webp": {
+      "bytes": 72994,
+      "sha256": "7454ff024bc4382f1193fcfcf4ba6dcd9dd93e1147ea5f73d2f5172f1ac579d8",
+      "bundle": "comics-3"
+    },
+    "assets/comics/85-ko-a8d432854dce.webp": {
+      "bytes": 336368,
+      "sha256": "a8d432854dcebec73d5e31ab5b4bcda2c3b572e35781cd3ecabea02330435627",
+      "bundle": "comics-3"
+    },
+    "assets/comics/85-ru-3d7e7f9ae0a8.webp": {
+      "bytes": 334222,
+      "sha256": "3d7e7f9ae0a8c22ca8695271406d336394bde8dfa5d7bcda5fbb5c5fdea4e41e",
+      "bundle": "comics-3"
+    },
+    "assets/comics/86-cover-8e43eb0273d8.webp": {
+      "bytes": 82056,
+      "sha256": "8e43eb0273d8f722080b9dfc690f8441a6244a6d835af3ff3d85e69f49b331b1",
+      "bundle": "comics-3"
+    },
+    "assets/comics/86-cover-ko-d433efa77ace.webp": {
+      "bytes": 82672,
+      "sha256": "d433efa77acefd1a236c9cce88a18fdc1f4757158c5ccf61d64d54ee4ee07a37",
+      "bundle": "comics-3"
+    },
+    "assets/comics/86-ko-ba1a226002f8.webp": {
+      "bytes": 398998,
+      "sha256": "ba1a226002f8ab864970c8c032399542809f8fd516235181bc276aae3d0d22d4",
+      "bundle": "comics-3"
+    },
+    "assets/comics/86-ru-522d298f7a9c.webp": {
+      "bytes": 392526,
+      "sha256": "522d298f7a9c848128931a7aafe529c94f224f2f70839dc34decbd0b20c7d3b1",
+      "bundle": "comics-3"
+    },
+    "assets/comics/87-cover-9b89340b1f48.webp": {
+      "bytes": 83044,
+      "sha256": "9b89340b1f48cd2f90bbfa222f5b7bcf2d002abc037f6aa91326bd5d4d43d591",
+      "bundle": "comics-3"
+    },
+    "assets/comics/87-cover-ko-4602bb1ba274.webp": {
+      "bytes": 87528,
+      "sha256": "4602bb1ba27418074a999746ea58aa48dfe22507b0f0ec7b2149a4efbbf427ea",
+      "bundle": "comics-3"
+    },
+    "assets/comics/87-ko-e11ea7630dea.webp": {
+      "bytes": 416316,
+      "sha256": "e11ea7630deafb5a9adb707339597ba4454204953e799b4c024e2d2f260a3ab0",
+      "bundle": "comics-3"
+    },
+    "assets/comics/87-ru-64eebe6752a9.webp": {
+      "bytes": 396474,
+      "sha256": "64eebe6752a99a970c8ba05ad9b7c0953d7067d23482bd4b5371b7b4e31d322a",
+      "bundle": "comics-3"
+    },
+    "assets/comics/88-cover-f1df6d6fd4f3.webp": {
+      "bytes": 88610,
+      "sha256": "f1df6d6fd4f3088e008438210f6bff1ea00ff241fbc7326ad29507b2e98f63f2",
+      "bundle": "comics-3"
+    },
+    "assets/comics/88-cover-ko-fc1bd884e855.webp": {
+      "bytes": 88020,
+      "sha256": "fc1bd884e855238b06e7227b744518281fc006f5ea974626878d3ad530d2c9b4",
+      "bundle": "comics-3"
+    },
+    "assets/comics/88-ko-3e9ff8418e41.webp": {
+      "bytes": 401342,
+      "sha256": "3e9ff8418e41dcd0017bec755a6a50d8e079496dde39c60d0736a1acb33a8744",
+      "bundle": "comics-3"
+    },
+    "assets/comics/88-ru-640aa259e4fa.webp": {
+      "bytes": 408514,
+      "sha256": "640aa259e4faea14915bc94b3abc864b1bc61658e6dfcef13650744a725e7979",
+      "bundle": "comics-3"
+    },
+    "assets/comics/89-cover-e334ab3b9663.webp": {
+      "bytes": 101772,
+      "sha256": "e334ab3b96632479073e3a3afeef372795064d2697fedcb4de0a7a053c000396",
+      "bundle": "comics-3"
+    },
+    "assets/comics/89-cover-ko-f4aff97959f1.webp": {
+      "bytes": 99716,
+      "sha256": "f4aff97959f11b29a01b144d0e11dedc9bf610cef0380cc9b15450fe701c1093",
+      "bundle": "comics-3"
+    },
+    "assets/comics/89-ko-7d51812fc026.webp": {
+      "bytes": 397380,
+      "sha256": "7d51812fc026014f68ad104a761b21b3a11b8164e6ba09115ff66ee21f55f8fc",
+      "bundle": "comics-3"
+    },
+    "assets/comics/89-ru-92623b501c39.webp": {
+      "bytes": 413640,
+      "sha256": "92623b501c39dab9144ae6c9dcbd653d3a3391f1a71adb47c288edf166e98f3e",
+      "bundle": "comics-3"
+    },
+    "assets/comics/9-cover-cef4ab49a62c.webp": {
+      "bytes": 84474,
+      "sha256": "cef4ab49a62cec5e4a900ab8419339cc12d1877d675a0687135146e58119a57e",
+      "bundle": "comics-1"
+    },
+    "assets/comics/9-cover-ko-4e883e96b886.webp": {
+      "bytes": 81792,
+      "sha256": "4e883e96b8868aa5eaa61c21fdffd56f95ac15bb8e54211888a0dcda0a6c39ac",
+      "bundle": "comics-1"
+    },
+    "assets/comics/9-ko-5c8325137748.webp": {
+      "bytes": 403710,
+      "sha256": "5c832513774803480fbb7a9e4c34bfb4daab177b7858ebeb2d7cb66db24690d7",
+      "bundle": "comics-1"
+    },
+    "assets/comics/9-ru-9b24f38b2f89.webp": {
+      "bytes": 415506,
+      "sha256": "9b24f38b2f8909058042b8f69df0c68f69cce9ac783bb001f4a972d8ac86d84f",
+      "bundle": "comics-1"
+    },
+    "assets/comics/90-cover-4f28fae4a51c.webp": {
+      "bytes": 99718,
+      "sha256": "4f28fae4a51ccd91af0c18a113a59380399e5954e6bed8d5c9a3ea181fab7ac4",
+      "bundle": "comics-3"
+    },
+    "assets/comics/90-cover-ko-a0bd0e58785d.webp": {
+      "bytes": 101724,
+      "sha256": "a0bd0e58785dbbf39d28ccf8c9c795c75966b278452de9fc39f6bb0cd1186287",
+      "bundle": "comics-3"
+    },
+    "assets/comics/90-ko-32c2e4544dce.webp": {
+      "bytes": 399912,
+      "sha256": "32c2e4544dceb6fa6d744c2f85a130b020b17d73eb9602ceaa6545e1bbc912ea",
+      "bundle": "comics-3"
+    },
+    "assets/comics/90-ru-6cc04bdf64a6.webp": {
+      "bytes": 390832,
+      "sha256": "6cc04bdf64a6b50c9c1164f25d34bf5a1f732605dfca7e21a7b0201ecd3c692f",
+      "bundle": "comics-3"
+    },
+    "assets/comics/91-cover-cf67bcf641f1.webp": {
+      "bytes": 110558,
+      "sha256": "cf67bcf641f129022730159c64b21429fcb67a5126627f0f5d6e895ffbdd9a2d",
+      "bundle": "comics-3"
+    },
+    "assets/comics/91-cover-ko-dba9759e24bb.webp": {
+      "bytes": 111012,
+      "sha256": "dba9759e24bb20d2f39edbcd65eb0ac8b2388993c237f219130c7553846085d7",
+      "bundle": "comics-3"
+    },
+    "assets/comics/91-ko-50ba0618766f.webp": {
+      "bytes": 342866,
+      "sha256": "50ba0618766fef0ec54ebd25a1b65a26c05b68bad6c8c796da2d06b45ec66e3c",
+      "bundle": "comics-3"
+    },
+    "assets/comics/91-ru-33a3bd87433b.webp": {
+      "bytes": 344020,
+      "sha256": "33a3bd87433bebe0519e0514fa44f75030c0dfebb963db2bc18b95ddb85651f3",
+      "bundle": "comics-3"
+    },
+    "assets/comics/92-cover-e55e6d867bf9.webp": {
+      "bytes": 109442,
+      "sha256": "e55e6d867bf9644cd9e71d8ef9b8a267b5b171c1ccefcacc21fbcc246943aacb",
+      "bundle": "comics-3"
+    },
+    "assets/comics/92-cover-ko-c24563536299.webp": {
+      "bytes": 110408,
+      "sha256": "c245635362991c52d02870f9598ee87202865861f468dbfa63f576dec137bb43",
+      "bundle": "comics-3"
+    },
+    "assets/comics/92-ko-456b16dcc48a.webp": {
+      "bytes": 338980,
+      "sha256": "456b16dcc48ad9786bba388a56d53635b18253e090baa3c67c5c169d7ebe280d",
+      "bundle": "comics-3"
+    },
+    "assets/comics/92-ru-30d07a465161.webp": {
+      "bytes": 344702,
+      "sha256": "30d07a46516116a2ba7c1a99d2aff392e56761ec9ce6926c4e206531f7265ca1",
+      "bundle": "comics-3"
+    },
+    "assets/comics/93-cover-2a05155f9195.webp": {
+      "bytes": 136452,
+      "sha256": "2a05155f91954ebba45ab427d823c5978d9bf2187e32ce3797193545eebae3e3",
+      "bundle": "comics-3"
+    },
+    "assets/comics/93-cover-ko-2d898c5b0b2f.webp": {
+      "bytes": 136652,
+      "sha256": "2d898c5b0b2f79c301bf6ae23c146fd178610cd5a831370db3040f452fc6cdf4",
+      "bundle": "comics-3"
+    },
+    "assets/comics/93-ko-04fde0158494.webp": {
+      "bytes": 648430,
+      "sha256": "04fde015849409987f381baf729ee67703d5c3852d414c35c0dd42b57bcb33b8",
+      "bundle": "comics-3"
+    },
+    "assets/comics/93-ru-45a4295119ba.webp": {
+      "bytes": 621608,
+      "sha256": "45a4295119baf549f12c224a152253601bcb03bbb6c1b83adb66c53a51cf70df",
+      "bundle": "comics-3"
+    },
+    "assets/comics/94-cover-bb1265ec33dd.webp": {
+      "bytes": 77412,
+      "sha256": "bb1265ec33dd6062e4019caa043d41a2fc95ba53d513105efc903643e03a762d",
+      "bundle": "comics-3"
+    },
+    "assets/comics/94-cover-ko-a2e4d1d59a16.webp": {
+      "bytes": 78060,
+      "sha256": "a2e4d1d59a16adcbfe3e20d27bf09f6e89e80be1add32b3e28e4ae701459d60f",
+      "bundle": "comics-3"
+    },
+    "assets/comics/94-ko-1b5f930059f7.webp": {
+      "bytes": 383288,
+      "sha256": "1b5f930059f71f6aa5a5d5f5a2d34c61ef5379957e3a90375d7252f11d8530ea",
+      "bundle": "comics-3"
+    },
+    "assets/comics/94-ru-b4b5e00c746e.webp": {
+      "bytes": 374744,
+      "sha256": "b4b5e00c746ebdee2965d8d06f3ed0fede16282211ec54dcff209aa8e910d819",
+      "bundle": "comics-3"
+    },
+    "assets/comics/95-cover-036af3206cae.webp": {
+      "bytes": 119542,
+      "sha256": "036af3206cae67d06d8345a46bb0b528ef142ed9ca3bdb01984ff2e840903fa2",
+      "bundle": "comics-3"
+    },
+    "assets/comics/95-cover-ko-a239baa37cce.webp": {
+      "bytes": 115154,
+      "sha256": "a239baa37cce2cee75182bc66f389727c790087fff0413bdfb601b9ac5b57835",
+      "bundle": "comics-3"
+    },
+    "assets/comics/95-ko-cd9fd166d556.webp": {
+      "bytes": 497134,
+      "sha256": "cd9fd166d556a41cbd842329f41f6feb4d16e1cc294297e08aa6da422c125189",
+      "bundle": "comics-3"
+    },
+    "assets/comics/95-ru-31b231aee876.webp": {
+      "bytes": 534008,
+      "sha256": "31b231aee876a396538468e657a404c6b3b7e48e7536f9d7eda8ea3124d3ad63",
+      "bundle": "comics-3"
+    },
+    "assets/comics/96-cover-5dbe7303ab5f.webp": {
+      "bytes": 93852,
+      "sha256": "5dbe7303ab5f7991220c2db12da67a19e79a8c51dab3f80e675a01f951f479fa",
+      "bundle": "comics-3"
+    },
+    "assets/comics/96-cover-ko-a17c6d04d156.webp": {
+      "bytes": 94276,
+      "sha256": "a17c6d04d1563f7ccf3f7dcb02ebc17ffc902824b4f443560a6f47733461fb74",
+      "bundle": "comics-3"
+    },
+    "assets/comics/96-ko-6c0da84a51b4.webp": {
+      "bytes": 470394,
+      "sha256": "6c0da84a51b43290d87847928aae3cfa4f1e4ac3d78c3dfbe49c54cca960adb7",
+      "bundle": "comics-3"
+    },
+    "assets/comics/96-ru-796b80a5623f.webp": {
+      "bytes": 464044,
+      "sha256": "796b80a5623fedc7dfcc33c7bc135bf22ce69e555d21a7762d05c3c3ca820a8e",
+      "bundle": "comics-3"
+    },
+    "assets/comics/97-cover-29c912a37cf3.webp": {
+      "bytes": 82232,
+      "sha256": "29c912a37cf34e9b846d9f6334c1f8a3517841b69f7002027e8e240d053a03d3",
+      "bundle": "comics-3"
+    },
+    "assets/comics/97-cover-ko-4129cb6dbb32.webp": {
+      "bytes": 78548,
+      "sha256": "4129cb6dbb32ac6db0be795bfd3b5f775947651d2d5eb7206f5065d064a1a347",
+      "bundle": "comics-3"
+    },
+    "assets/comics/97-ko-85a4e6d55dbd.webp": {
+      "bytes": 418514,
+      "sha256": "85a4e6d55dbd7515306fc534a4c66f581ba501b1f17ffba2577bc32ef9c25ade",
+      "bundle": "comics-3"
+    },
+    "assets/comics/97-ru-570b79877fa8.webp": {
+      "bytes": 431022,
+      "sha256": "570b79877fa8d6046d15d4a8339aaca53c5245a4582a702456caf625c0ba6672",
+      "bundle": "comics-3"
+    },
+    "assets/comics/comics.css": {
+      "bytes": 7397,
+      "sha256": "5677b6046e31a6925f87d765a618784cd1e27596442ecc3691d85f935c53d857",
+      "bundle": "library"
+    },
+    "assets/comics/content.js": {
+      "bytes": 8536,
+      "sha256": "7e715c3f6674406711ec91ce7ad277fd17197a6d47e1920e4b93e339b05cd912",
+      "bundle": "library"
+    },
+    "assets/library/bukhara-1911.jpg": {
+      "bytes": 654608,
+      "sha256": "047e24d97e138d1364cea129825f4d2f6aa2b6298961b233270a54632a254ba4",
+      "bundle": "library"
+    },
+    "assets/library/russian/a-review.mp3": {
+      "bytes": 55512,
+      "sha256": "635923fc913a8206a0d9a4b10762f1fadc200d60958b1722858cb9553f0fea11",
+      "bundle": "library"
+    },
+    "assets/library/russian/a01.mp3": {
+      "bytes": 33264,
+      "sha256": "01675dfc8f06b4a9e2552ce67729e391bce2adb1186afbffaa361329f3f25329",
+      "bundle": "library"
+    },
+    "assets/library/russian/a02.mp3": {
+      "bytes": 28080,
+      "sha256": "783e338b7b9296b5c1c424188099b29168e22a8e06b93f0127ca48fc44c5a5c2",
+      "bundle": "library"
+    },
+    "assets/library/russian/a03.mp3": {
+      "bytes": 29808,
+      "sha256": "9775cecd9e5d6c3d8b828ed9ba808268a91cfd19de5ceab8a89c7992b35f5e7e",
+      "bundle": "library"
+    },
+    "assets/library/russian/a04.mp3": {
+      "bytes": 22788,
+      "sha256": "d10c9e52e23a19ddccd1ac741d0bff716384e048cb6ede8838532bf484a50948",
+      "bundle": "library"
+    },
+    "assets/library/russian/a05.mp3": {
+      "bytes": 35208,
+      "sha256": "ecf092d91a343bd41f3a318d4c04e576d0b41bb69dad25a86bde92cfd4925da4",
+      "bundle": "library"
+    },
+    "assets/library/russian/a06.mp3": {
+      "bytes": 32508,
+      "sha256": "fe10ebdf93be0f8ec5719c16fdefd35dac4243f45fdae95eba7f4a55e204b076",
+      "bundle": "library"
+    },
+    "assets/library/russian/e-review.mp3": {
+      "bytes": 67716,
+      "sha256": "165f0f5bee02d162a5a18949a1247d94f4f0b532b0e3356ac7c6b77c1569706d",
+      "bundle": "library"
+    },
+    "assets/library/russian/e01.mp3": {
+      "bytes": 33264,
+      "sha256": "3391853e327d9f8997bce1ddaa41a787366e3a9b812d5036c1445d4164318a9a",
+      "bundle": "library"
+    },
+    "assets/library/russian/e02.mp3": {
+      "bytes": 29268,
+      "sha256": "ca1e4712f251603df4ae8738a8fd08b66f6580c74de09941e1cc7358a1c20987",
+      "bundle": "library"
+    },
+    "assets/library/russian/e03.mp3": {
+      "bytes": 30024,
+      "sha256": "865693876bdaa188ce4adda0a500e7473bfb121b8abd37af741c4351ab94d17d",
+      "bundle": "library"
+    },
+    "assets/library/russian/e04.mp3": {
+      "bytes": 31860,
+      "sha256": "38e4988e7c75f4f0781eab5c4cc4726b8c915436e7ccb73c098c3f40676a4e03",
+      "bundle": "library"
+    },
+    "assets/library/russian/e05.mp3": {
+      "bytes": 35100,
+      "sha256": "126ee6361ebdbdac6b631743f211cef199242ea2c7a4e4302d35bc97ae9b71a8",
+      "bundle": "library"
+    },
+    "assets/library/russian/e06.mp3": {
+      "bytes": 37584,
+      "sha256": "43d4bbd3d31a7f9d496fc0223c89d10281b2ece50884500e62a5b20650e39593",
+      "bundle": "library"
+    },
+    "assets/library/russian/h-review.mp3": {
+      "bytes": 188892,
+      "sha256": "e8af3a321f92f8b6ad7b1436944c86954ba7f86dd794186d5d7641183d333c22",
+      "bundle": "library"
+    },
+    "assets/library/russian/h01.mp3": {
+      "bytes": 79812,
+      "sha256": "a515d0c92b91cc6f7ecc148a5f0f32b367052819a71caba5ff45c0670d667bfa",
+      "bundle": "library"
+    },
+    "assets/library/russian/h02.mp3": {
+      "bytes": 79380,
+      "sha256": "d182f6a6ed3be5d92f6d8baa9f7af5021f6f6cb43b1ff715e24f55e9e2484882",
+      "bundle": "library"
+    },
+    "assets/library/russian/h03.mp3": {
+      "bytes": 81756,
+      "sha256": "6e0f8c09cb2952bdb5bceb517bfeaa8caa39f20b83a09781c002d320605ff26d",
+      "bundle": "library"
+    },
+    "assets/library/russian/h04.mp3": {
+      "bytes": 82296,
+      "sha256": "5cfc0e034466b2a0db9c3c29ca7bcc99fba77f852053a8d62da9383bbb300b73",
+      "bundle": "library"
+    },
+    "assets/library/russian/h05.mp3": {
+      "bytes": 93852,
+      "sha256": "af05ca34c6cd20bfad542e4d02e73973c689592fe985c2040c7e79058ae78681",
+      "bundle": "library"
+    },
+    "assets/library/russian/h06.mp3": {
+      "bytes": 91368,
+      "sha256": "be175eb78e4796c8d60f8e87e9d094748cfe77628ee6e8a142d7983b0ad1864a",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-a-name.mp3": {
+      "bytes": 5172,
+      "sha256": "ccc5c5e8621b6aeb6113018af23e2d0ec88f9561c3d5d49819300e8c3c70da27",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-a-practice.mp3": {
+      "bytes": 5799,
+      "sha256": "0f545599c96dd2bc818034e2500fa4703839f46220b6fa54c8fe2a62723bd251",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-a-word.mp3": {
+      "bytes": 7053,
+      "sha256": "f688c478a1c637b3fe13b43ce4f608e512eb3251248f004dc3252ec5d08acfd1",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-be-name.mp3": {
+      "bytes": 5956,
+      "sha256": "78abe9edfd1bceedc21ef6a8d01c97b3fb474217d34fafab060546c268a3a9e4",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-be-practice.mp3": {
+      "bytes": 5799,
+      "sha256": "87bcb22e2b908a67cd9aae1f717c2dee99a7bc66d95057f8be456e053ad04817",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-be-word.mp3": {
+      "bytes": 7366,
+      "sha256": "52f75465ff0e425bf19e7b9b878dfdd62c0724925a3c00ce0ef72a17536997e4",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-che-name.mp3": {
+      "bytes": 6426,
+      "sha256": "d71a747001c22ca706365ded7a3e8ce87d34d9e8b6830f00fb21bb6268d4e090",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-che-practice.mp3": {
+      "bytes": 6739,
+      "sha256": "3b0a5c7f58de08e931b800dd861bb20514a55aa5344c7386c3d1e0225f3a1dd6",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-che-word.mp3": {
+      "bytes": 6739,
+      "sha256": "d6e7bd441468425e845fd19dff6c58ae43450feda3353594735bf3c9c7fc3cf1",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-de-name.mp3": {
+      "bytes": 5799,
+      "sha256": "658dfdbb828cbc06ee3d2d0c0aec97d4d0f6de788da487075418221f4820fe05",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-de-practice.mp3": {
+      "bytes": 5485,
+      "sha256": "1747a1b65e3c37007d5109a547a69abe70e43ab9f42920a74e10976a04bca6a8",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-de-word.mp3": {
+      "bytes": 6583,
+      "sha256": "eca4e7390bc3c78ba6c9e90ab220534c690423646ac03bfff969ff52dfd2d145",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-e-name.mp3": {
+      "bytes": 5015,
+      "sha256": "b93d3e02cd9dbfa9277609998d81dcfc325bbfd9a9d852d4b056fed7e9e1e2d2",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-e-practice.mp3": {
+      "bytes": 6112,
+      "sha256": "d8ab88741f3816920469a4665a7bb543ce62bbcc86e6eb9cdee1834c921a7aff",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-e-word.mp3": {
+      "bytes": 6426,
+      "sha256": "2e8481236b15434e70e9cb9b68415fb129c0ee56c36991ab0bb1c8519bc3714b",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ef-name.mp3": {
+      "bytes": 6269,
+      "sha256": "48d5bff428a36615e394181adee4247b9a2e79264165ef75b2aa82f614248c4d",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ef-practice.mp3": {
+      "bytes": 5799,
+      "sha256": "f1a5e06cbc8b6b733951f9d709d5722536043562d32f07d9190ba9033393f406",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ef-word.mp3": {
+      "bytes": 7523,
+      "sha256": "ca4e4615abe1f918c6f8d3d4fb20ec0c188d5936946b496b1827e2f7ee616b9e",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-el-name.mp3": {
+      "bytes": 6739,
+      "sha256": "6c784aa32e6fd8138fa74bc885f786da5ab09945017484672fd267ff87b87eff",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-el-practice.mp3": {
+      "bytes": 5799,
+      "sha256": "8926ff8c7df0a2c7b61e99044b138b8649f46a9d743ee6d8e4d2a4b155d64a33",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-el-word.mp3": {
+      "bytes": 6583,
+      "sha256": "ab044231cb6a54aeff76e850f82b3459f1993654aacc65c9dd7f6a78cb9083d4",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-em-name.mp3": {
+      "bytes": 6426,
+      "sha256": "10d167dac29009707b6ba29592191078160a2a78b9c7e840d7bc282592327e14",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-em-practice.mp3": {
+      "bytes": 5956,
+      "sha256": "af739f0688e19a0c699fe0140556867a4d06e16fc0bf5382ce9df2187f444a9d",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-em-word.mp3": {
+      "bytes": 6739,
+      "sha256": "1f6699b912cffdf32f95d93efe402242a9db3ade3dd21734e1079b15fba4b3f8",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-en-name.mp3": {
+      "bytes": 6426,
+      "sha256": "ca0bc41f67492f9146accf39b746bbe91a9f35da0247040895f5b230886feb00",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-en-practice.mp3": {
+      "bytes": 5642,
+      "sha256": "6f8c0d2b9b31f3356c2b518784388a4991b5285bf5897236adf8e423fae35020",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-en-word.mp3": {
+      "bytes": 6583,
+      "sha256": "0f80c71e8c21b56954da20d3c4d02def4ffb36a351083658ee736302800c6f57",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-er-name.mp3": {
+      "bytes": 5799,
+      "sha256": "bebb9fb145357a7c106ab5e506e416406f31d203b30e79c7df0141e7ec67bc8a",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-er-practice.mp3": {
+      "bytes": 5485,
+      "sha256": "f0be5fd66062fc815b7e7f46480a87c979617689f1df4f4af9a15b85ceea25d5",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-er-word.mp3": {
+      "bytes": 6426,
+      "sha256": "1a780da596b49b025421be642d4b402875c9b3d581caff9f6e6b15d173d948d8",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-es-name.mp3": {
+      "bytes": 5956,
+      "sha256": "c6d5c2b1f4e949a31e8795a35c15ff247d75c92b07c9ba8660b447792f443c79",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-es-practice.mp3": {
+      "bytes": 5956,
+      "sha256": "de019e76e26949062a3948803de2ae5ec1bdf75ec064a5c13a8157a97871056f",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-es-word.mp3": {
+      "bytes": 6269,
+      "sha256": "c19b0fbd6a5ed7a11e2ca1f22ccab49d6e4abf5868e9cab09e186e497fadacd9",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ge-name.mp3": {
+      "bytes": 5799,
+      "sha256": "6f2a8d051d346def7083496203a66a65b0f2e81346ba33069e8bd08dbedba2d5",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ge-practice.mp3": {
+      "bytes": 5799,
+      "sha256": "fe8ee34691fe248d3d05ebdf5315f3ef6ea962ccb7be03c074ce40407f8cd1e4",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ge-word.mp3": {
+      "bytes": 7210,
+      "sha256": "2e0a07a17d17a4eb208664b76d0ae48eba9d71967ff4e61023cd7366013d172e",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-hard-sign-name.mp3": {
+      "bytes": 9874,
+      "sha256": "e31838e96828d4de9719b92d1eb66bef41440956b9bfad6fd136fea7926e598d",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-hard-sign-word.mp3": {
+      "bytes": 7836,
+      "sha256": "bc85ac7af6ef8698601675287a4d19f59dbb64c524392b536481ab3bcfbb33ef",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-i-name.mp3": {
+      "bytes": 5172,
+      "sha256": "2c0720eeed3f5e1d90e01d1bc43f15c45042559f2b753b9d0ae2e57bfe432df4",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-i-practice.mp3": {
+      "bytes": 6426,
+      "sha256": "ea30170ae73e5dd38b9bd9c2b0457504c2e93a3cce3041543b37496c1755b9b5",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-i-word.mp3": {
+      "bytes": 6739,
+      "sha256": "3449be9ee0230b27bf1a0424aa3f39642731adcb682d6562ad57fb7a455b97b4",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ka-name.mp3": {
+      "bytes": 5485,
+      "sha256": "5022880faf2135dc001257606ca1c8dc51f95b74745091658bb4729fa683baea",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ka-practice.mp3": {
+      "bytes": 5642,
+      "sha256": "cb3fe87003fdee15924b3fee69dc4ac9d32540b7f6e32823690aa4c065b26d60",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ka-word.mp3": {
+      "bytes": 6269,
+      "sha256": "549060be462eb127fe6b89974c7ce0d81dce09f7a959b044d61458ce60a5921f",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-kha-name.mp3": {
+      "bytes": 5799,
+      "sha256": "a58ed602e41e909d67fe673a9cdf40c4dd7e37dc8e06d0cee78ae5b908061484",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-kha-practice.mp3": {
+      "bytes": 6112,
+      "sha256": "af2d438388f0f25537c432a881b0c3e55678559f85809a65072daa8d499f00b5",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-kha-word.mp3": {
+      "bytes": 7053,
+      "sha256": "5f8212a8188a23459bc4c79a27943f2aeacaeeb8075cad69023d469de20631d4",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-o-name.mp3": {
+      "bytes": 5172,
+      "sha256": "fac6d78c50c7ba54f6b8552acfd1cc9f38e0db2786248be562d5216610a250b1",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-o-practice.mp3": {
+      "bytes": 6112,
+      "sha256": "f729f331d29d9dca29a23f671e1f2d279a7589633b8fa1b554cba23c93da8646",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-o-word.mp3": {
+      "bytes": 6269,
+      "sha256": "ff969cbf69552d74f5faea20978bd5f7623ff8c715f0feb505dedb53dc49b6e3",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-pe-name.mp3": {
+      "bytes": 5485,
+      "sha256": "b3ea9814e977f567d1e8585a1c48ee0b28ee8bbca8b7a5e63ed0b292c500274a",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-pe-practice.mp3": {
+      "bytes": 5485,
+      "sha256": "823f086be8961f16c82eea657cbfff94b3bfd7a566de32ffbf1c4a7797bc73da",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-pe-word.mp3": {
+      "bytes": 6583,
+      "sha256": "4a98a53246c89d94ac0b9edc8dce1812ebb7d982175cef16e152e9b9e16f4454",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-sha-name.mp3": {
+      "bytes": 6112,
+      "sha256": "efd5c9205094aeaf8eca52178dbf2152baca5bb64871b10fe52c74e3ce673398",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-sha-practice.mp3": {
+      "bytes": 6269,
+      "sha256": "51fd681f0dcc9adaecb28577c9168fc5deaf70920c82d82ad05aedfc079e88dc",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-sha-word.mp3": {
+      "bytes": 6112,
+      "sha256": "07fd9434c637573823f9ae986a0ca59e69b47007de57088c138b3d9f82ccfea6",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-shcha-name.mp3": {
+      "bytes": 5956,
+      "sha256": "2612e37a9653df67dcb5969aee9e34c2ea8f5bc7ca93cb947ac9c56acbea8a42",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-shcha-practice.mp3": {
+      "bytes": 6426,
+      "sha256": "92fde55d626863d35010b80ba597aec4ebb7661394c72ce71c8a6ffcab1fca15",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-shcha-word.mp3": {
+      "bytes": 5642,
+      "sha256": "2efc73369f263679133f93fc554c45605c6cc0970dbf1dca2cab211f6d81d167",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-short-i-name.mp3": {
+      "bytes": 10344,
+      "sha256": "7123cccf342a06bfac619a4ac8932f906657eff65acb6a61e4f68ca2ac0fbb4d",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-short-i-practice.mp3": {
+      "bytes": 5799,
+      "sha256": "8b32858589618fda2b6ae013f00ddc3f2e88d68211725cdee5e0ae1b52290c20",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-short-i-word.mp3": {
+      "bytes": 6426,
+      "sha256": "5615085f3230574aedc1fd5d79761a609fb9a6a3157659ee349a7e046ce427c9",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-soft-sign-name.mp3": {
+      "bytes": 9874,
+      "sha256": "b460865f1045132cd8bc4789a36133cf3674c73905841d265a46586f6ed54fd0",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-soft-sign-word.mp3": {
+      "bytes": 14733,
+      "sha256": "d2b254bf0207642f30e7f61b0c960bf4984bc35a63567e6d7dd27691adf4da65",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-te-name.mp3": {
+      "bytes": 5485,
+      "sha256": "7fad43b99602210ccb529ed6cc3eaec730367316cf588019dd0e9e9f4f6961ea",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-te-practice.mp3": {
+      "bytes": 5172,
+      "sha256": "b7028851af404dcec5ea83ec4c7f56fd917bb1d7e27de7d2aaaf093ddd745436",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-te-word.mp3": {
+      "bytes": 6112,
+      "sha256": "4583062e77b797c63a00c14c2cab5cf57597c384217c9fe97c655a5297c18a68",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-tse-name.mp3": {
+      "bytes": 6426,
+      "sha256": "fe61c04ad3115b155c90546dd9c923e62ebfb66e491db0cf3f0d5288a2570fea",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-tse-practice.mp3": {
+      "bytes": 5642,
+      "sha256": "b2f4d6bcbbaec37c72e56bd5d85fd087d2d8a819943464d05eb42b08820440ca",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-tse-word.mp3": {
+      "bytes": 7366,
+      "sha256": "528f3aba61dd26dc2be384dbe6080a3e7d0ef47b87d7383ba33d946b591f1b5f",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-u-name.mp3": {
+      "bytes": 5642,
+      "sha256": "5ce82a8b632aff1aeb4fedd3a98e8a152477eb3210af351e738c502c4f0e22e8",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-u-practice.mp3": {
+      "bytes": 6112,
+      "sha256": "55fecc34d87e9d3cc9b7ab99d9aacb37369ed41cf99bb5a6b96d64fb5b7c0f40",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-u-word.mp3": {
+      "bytes": 6112,
+      "sha256": "bf627f63ff594efda30d78ad2776ead6631d05ca185ef0a9c60dc344e4303dc2",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ve-name.mp3": {
+      "bytes": 5799,
+      "sha256": "ce5a12e3b690ba9cec389571156da0b47e607d80b1db0b8bb580ff27f0f70bb4",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ve-practice.mp3": {
+      "bytes": 5956,
+      "sha256": "96af054e686236a9c23e35cabbb974d75397b4f71e7048969cb6bcf0e45b22db",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ve-word.mp3": {
+      "bytes": 6583,
+      "sha256": "354e61a484981389d9d8ba3394bd64d869b48f48f5b984bf54769655574c21e6",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-y-name.mp3": {
+      "bytes": 5172,
+      "sha256": "fc7f902220c2c053b236a227b423d63bf8694545844e4742f0f57042b98cb167",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-y-practice.mp3": {
+      "bytes": 5485,
+      "sha256": "8d6e93d323642dd89b3af9b24d46b32768c6ff28b0c7f3445febac2da914ff89",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-y-word.mp3": {
+      "bytes": 6112,
+      "sha256": "bc74bcb4ae273c618e4919d91fdbac3e43043e685aa0845fde8e4db50d9f5eeb",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ya-name.mp3": {
+      "bytes": 5956,
+      "sha256": "786a00ef1cd881841998cb0f9863e4037a89d071d5b528adf13eb70238cf6b02",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ya-practice.mp3": {
+      "bytes": 6269,
+      "sha256": "4fc774c9569362f204fe21454713713677031ff1ec11f8a0596adf5805e5acc2",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ya-word.mp3": {
+      "bytes": 13792,
+      "sha256": "46fc6a5eaaa3f20b376b5b4eb2aea5701b41140b877e815e6a01346012db3314",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ye-name.mp3": {
+      "bytes": 5642,
+      "sha256": "d801a2448eefa28ca737953c3de953d699bcac3fce550706016d5179c1e99624",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ye-practice.mp3": {
+      "bytes": 6426,
+      "sha256": "e1c0d3a2a295ceacc42bc7ebc599b71e6e54bb386d8c94d6259641c65dbf409e",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ye-word.mp3": {
+      "bytes": 14263,
+      "sha256": "889ac0f22629567a01af728f9edfbb747a67391478ba42061443cf46fea93cb2",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-yo-name.mp3": {
+      "bytes": 6112,
+      "sha256": "d32c212a3a03a25b5c84ba39efc5cdc12eb88b84b3dba620cce1dde5fe5f76a6",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-yo-practice.mp3": {
+      "bytes": 6112,
+      "sha256": "5b69cfeeda03f539e7f9256b3b41143bacd0c3d277e3918f4d2f7f38db0796f4",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-yo-word.mp3": {
+      "bytes": 15046,
+      "sha256": "2b584e7225487ad35d0897209d390bada142b6d95da99e73d3885aa9ff6a36d6",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-yu-name.mp3": {
+      "bytes": 6112,
+      "sha256": "2112359c74dcfe0222aa68362cbe6761fae827adcb54d9807e85a49f75e01d1e",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-yu-practice.mp3": {
+      "bytes": 7680,
+      "sha256": "525227375f206e0105f0e928834842017ad686925ed91019c9c98f6d9394049d",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-yu-word.mp3": {
+      "bytes": 14576,
+      "sha256": "021c35a3839a173f70f2e2a3d9e1b084c8eaaa6bf3aa44199ba11bcff6194197",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ze-name.mp3": {
+      "bytes": 5799,
+      "sha256": "e8c6ca27700b2894fabf1b314106f77dd34eb43cc24c7c8623faa46ed5d93f72",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ze-practice.mp3": {
+      "bytes": 5642,
+      "sha256": "a27136b779f56ada2323f5af31bedf0ef40c835ea4be438d1166333010152291",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-ze-word.mp3": {
+      "bytes": 6896,
+      "sha256": "8e256865ed9f0c836924f4806bdecae4fe593cb4662e75986476940c905e0972",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-zhe-name.mp3": {
+      "bytes": 5799,
+      "sha256": "96fe9cda08af32fdcffe2f2df42f89cf9200bfad4198e01445d7a116640a3e8b",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-zhe-practice.mp3": {
+      "bytes": 5642,
+      "sha256": "61fe14dd272d898e2ebda313b49560f767844821068ef50b88bc672d81d91dbb",
+      "bundle": "library"
+    },
+    "assets/library/russian/letter-zhe-word.mp3": {
+      "bytes": 6426,
+      "sha256": "cd8498e921fd4c1eda2ffb029f5af19238d5dac8f2ef49b98838d02017d68645",
+      "bundle": "library"
+    },
+    "assets/library/russian/m-review.mp3": {
+      "bytes": 70416,
+      "sha256": "96872b238a7270c906de0c25b81298fcdc4a12bbdf574df4be2f0dfa02059f7a",
+      "bundle": "library"
+    },
+    "assets/library/russian/m01.mp3": {
+      "bytes": 33264,
+      "sha256": "307f991765b6bb058949251e3b09624a5453d9f2827d89a5b9113270b20840c0",
+      "bundle": "library"
+    },
+    "assets/library/russian/m02.mp3": {
+      "bytes": 34344,
+      "sha256": "af60bd12fd8f3813e201aa8fd1af558a48256fcddcb0fe3746c5bfe25f4bdb57",
+      "bundle": "library"
+    },
+    "assets/library/russian/m03.mp3": {
+      "bytes": 40608,
+      "sha256": "174b754455f372984cb2c53bc07a7f7227bc90119def295b20fdd39841fd8e77",
+      "bundle": "library"
+    },
+    "assets/library/russian/m04.mp3": {
+      "bytes": 38340,
+      "sha256": "2b1ad0b26a7a6cfd1deadad5c2997e1fba9ef0f2d115f0ef2518e69bf45e18a7",
+      "bundle": "library"
+    },
+    "assets/library/russian/m05.mp3": {
+      "bytes": 32400,
+      "sha256": "24cf1b09f039024b42f4282a810f64530123dea6fc9e4947fcbe661109f1e7a4",
+      "bundle": "library"
+    },
+    "assets/library/russian/m06.mp3": {
+      "bytes": 31212,
+      "sha256": "b39cd17626b62d8eefe31dee9eb05d16d27ce65b62a7aa117ad53474176cb4cb",
+      "bundle": "library"
+    },
+    "assets/library/russian/p-review.mp3": {
+      "bytes": 51408,
+      "sha256": "bff2a360655308878f3af820c5c41bda7988f9943e231190afc63e0c85be11ce",
+      "bundle": "library"
+    },
+    "assets/library/russian/p01.mp3": {
+      "bytes": 18468,
+      "sha256": "32ab8ea26a196ae83df4a150f0d1bc8ce2c1acd79f79b5cc5a53c041f800cc2a",
+      "bundle": "library"
+    },
+    "assets/library/russian/p02.mp3": {
+      "bytes": 22356,
+      "sha256": "b055063a34843106a39b0669e50d8f763038c078a48dab51e7f8e089799b8a80",
+      "bundle": "library"
+    },
+    "assets/library/russian/p03.mp3": {
+      "bytes": 32184,
+      "sha256": "419419425bf3e64fb3cd65b883ff355bbc83ab93252a410bfb6009ee42a5db89",
+      "bundle": "library"
+    },
+    "assets/library/russian/p04.mp3": {
+      "bytes": 30564,
+      "sha256": "a10ae462a2a289e64a509e382e455e70a928be6b60e4ce9cf86c55a5c140449f",
+      "bundle": "library"
+    },
+    "assets/library/russian/p05.mp3": {
+      "bytes": 21060,
+      "sha256": "b83e5a43c6ec0d611cc361fbc0ca7dc1876cf625561a8b7bb546ea3c92c3c754",
+      "bundle": "library"
+    },
+    "assets/library/russian/p06.mp3": {
+      "bytes": 40176,
+      "sha256": "1f00bbed5ba47e7a4ea1ea6383191e3b924771e420707cd1e28fd2d3b3bc1bd4",
+      "bundle": "library"
+    },
+    "assets/library/russian/u-review.mp3": {
+      "bytes": 96336,
+      "sha256": "f712a74d43eb2ae9d85b40070bb4162f1f671dbcd5053b48287b1d800e3a87fd",
+      "bundle": "library"
+    },
+    "assets/library/russian/u01.mp3": {
+      "bytes": 62640,
+      "sha256": "8ae6419669c7d7247bdcfe8d2860f095d4ea1744410bdacd4893c48dea046e6d",
+      "bundle": "library"
+    },
+    "assets/library/russian/u02.mp3": {
+      "bytes": 52488,
+      "sha256": "9415dd5d6442f5d22ac87fe2139118e0eaab955c3dd67d71759759cd3e5c142f",
+      "bundle": "library"
+    },
+    "assets/library/russian/u03.mp3": {
+      "bytes": 53676,
+      "sha256": "d85f5648c53503c895f4d68e4036fdcb71b0da27fdbb9cea2543ad9c6aeb59fc",
+      "bundle": "library"
+    },
+    "assets/library/russian/u04.mp3": {
+      "bytes": 79056,
+      "sha256": "66891f7e18563edfd19072bd02e25fdc298600941d50ff8e5ce6fc558bbb0438",
+      "bundle": "library"
+    },
+    "assets/library/russian/u05.mp3": {
+      "bytes": 69444,
+      "sha256": "f31b02cd8749efb61fb7a7a7f16678e25fc1a66c59e7a0c446fca7f980201be1",
+      "bundle": "library"
+    },
+    "assets/library/russian/u06.mp3": {
+      "bytes": 68904,
+      "sha256": "f256194a8053d00f12cbafa97857dc6572b3956152b493902a9926ea7ec99179",
+      "bundle": "library"
+    },
+    "data/comics/catalog.json": {
+      "bytes": 124748,
+      "sha256": "c1aff36c177c34ce6f1042bdb7b165def03acdb396185086f2557309ebd3297f",
+      "bundle": "library"
+    },
+    "data/library/01-russian.json": {
+      "bytes": 343816,
+      "sha256": "ea76b7f762a00d852460acd44bfc39c95dbcb2db964a31d127c3509be51945ce",
+      "bundle": "library"
+    },
+    "data/library/02-korean.json": {
+      "bytes": 26765,
+      "sha256": "8442108a37896682c7d1a1557246032a666b570c5a0f6ffe6e28f0ef4fc731c8",
+      "bundle": "library"
+    },
+    "data/library/indexes/ru-literature.json": {
+      "bytes": 25460,
+      "sha256": "86cdf6fe998d5314e81602010aab7bc6c328875c26517c7c48f3feeec2fd7b0f",
+      "bundle": "library"
+    },
+    "data/library/indexes/ru-reading-labels.json": {
+      "bytes": 37932,
+      "sha256": "ead22d54c4a7ed5bd803af2a9a040f9f7fb0ed4126e093c0bd7c016bbbfc341d",
+      "bundle": "library"
+    },
+    "data/library/krdict.jsonl.gz": {
+      "bytes": 5124929,
+      "sha256": "974e3c7788d9aa1ca665c5bd69fab554ea59e6721f90076826a2d0778571cb84",
+      "bundle": "library"
+    },
+    "ru/literature/classics.json.gz": {
+      "bytes": 3387539,
+      "sha256": "5348979594b424263515fcca51d255a094630bf6283262d01365979f0a2cbc53",
+      "bundle": "library"
+    }
+  },
+  "credits": {
+    "data/library/krdict.jsonl.gz": {
+      "creator": "National Institute of Korean Language",
+      "source": "https://krdict.korean.go.kr/",
+      "snapshot": "2026-11-19",
+      "adaptation": "Selected headword, part of speech, level, definition and Russian equivalent fields, reorganized as JSON Lines.",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/kr/"
+    },
+    "assets/library/bukhara-1911.jpg": {
+      "creator": "Sergei Mikhailovich Prokudin-Gorskii",
+      "source": "https://www.loc.gov/item/2018681317/",
+      "digital_id": "LC-DIG-prokc-20152"
+    }
+  },
+  "bundles": {
+    "comics-1": "feb1fe9cdbe8e8d3ab4024488cf819752924d147",
+    "comics-2": "b33766455880aad940182b07d58bfe19126211cb",
+    "comics-3": "e5d9ca356161175013b2e83c235d7e7172e397ee"
+  }
+}
