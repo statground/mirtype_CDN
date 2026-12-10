@@ -2682,8 +2682,8 @@
       "bundle": "library"
     },
     "ru/literature/classics.json.gz": {
-      "bytes": 3449000,
-      "sha256": "6cec103975e3050c1629979c64317847e807f3dabbeb9b836002c7b1047dfd11",
+      "bytes": 3468456,
+      "sha256": "fb62069b42f8039601fff820e897551f1a1efecc9d18cce4f36ef7c3d89e63ba",
       "bundle": "library"
     }
   },
