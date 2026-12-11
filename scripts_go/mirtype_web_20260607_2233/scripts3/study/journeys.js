@@ -46,15 +46,14 @@
   function render() {
     const data = journal();
     const resume = document.querySelector("[data-study-resume]");
-    const first=document.querySelector("[data-study-first]");
-    if (first) {
-      const selected=window.MirtypeLearningStore?.currentPreferenceState()?.practiceLanguage;
-      first.href=({ko:"/contents/ko/lessons/particles/",ru:"/contents/ru/lessons/p01/",en:"/study/mission/cafe-order/"})[selected] || "/learn/";
-    }
-    if (resume && data.recent.length) {
-      resume.href=data.recent[0].path;
-      resume.textContent=label("resume")+" · "+textOf(data.recent[0]);
-      resume.hidden=false;
+    const activity = document.documentElement.dataset.activityLanguage || "ko";
+    if (resume) {
+      const latest = data.recent.find(item => item.language === activity);
+      resume.hidden = !latest;
+      if (latest) {
+        resume.href = latest.path;
+        resume.textContent = label("resume")+" · "+textOf(latest);
+      }
     }
     document.querySelectorAll("[data-study-list]").forEach(list => {
       const kind=list.dataset.studyList;
@@ -88,7 +87,7 @@
   if (exercise) {
     const heading=exercise.querySelector("h1");
     const phrase=exercise.querySelector("[data-study-target]").textContent.trim();
-    const item={key:exercise.dataset.studyItem,path:here,title:heading.textContent,names:namesOf(heading)};
+    const item={language:exercise.dataset.studyLang,key:exercise.dataset.studyItem,path:here,title:heading.textContent,names:namesOf(heading)};
     const reviewItem={...item,title:phrase,names:undefined};
     remember("recent",item);
     const status=exercise.querySelector("[data-study-status]");
@@ -118,7 +117,9 @@
     exercise.querySelectorAll("[data-study-control]").forEach(control=>{control.disabled=false;});
     window.addEventListener("mirtype:languagechange",()=>{if(message)say(message);});
   } else if (reading && validPath(here) && (document.querySelector(".library-step") || reading.id==="comic-episode-title")) {
-    const item={key:location.pathname,path:here+location.hash,title:reading.textContent.trim(),names:namesOf(reading)};
+    const edition = document.querySelector(".reading-edition");
+    const contentLanguage = edition?.dataset.original || location.pathname.match(/^\/contents\/(ko|en|ru)\//)?.[1] || location.pathname.match(/\/(ko|ru)\/$/)?.[1];
+    const item={language:contentLanguage,key:location.pathname,path:here+location.hash,title:reading.textContent.trim(),names:namesOf(reading)};
     remember("recent",item);
     const bookmark=document.querySelector("[data-study-bookmark]");
     const note=document.querySelector("[data-study-bookmark-status]");
@@ -132,6 +133,30 @@
       if (anchor) remember("recent",{...item,path:here+"#"+anchor});
     }));
   }
+  // Keep explicit editions and return anchors. Only offer a language if this passage has it.
+  const passageLinks = document.querySelectorAll("[data-passage-languages]");
+  function updatePassages() {
+    const activity = document.documentElement.dataset.activityLanguage || "ko";
+    const names = {ko:["한국어", "Korean", "корейском"],en:["영어","English","английском"],ru:["러시아어","Russian","русском"]};
+    for (const link of passageLinks) {
+      const url = new URL(link.href);
+      const available = link.dataset.passageLanguages.split(" ").includes(activity);
+      const span = link.querySelector("span");
+      if (available) {
+        url.searchParams.set("practice", activity);
+        const name = names[activity];
+        Object.assign(span.dataset, {contentKo:name[0]+"로 이 구절 입력", contentEn:"Type this passage in "+name[1], contentRu:"Напечатать отрывок на "+name[2]});
+      } else {
+        url.searchParams.delete("practice");
+        Object.assign(span.dataset, {contentKo:"원문 구절 입력", contentEn:"Type the original passage", contentRu:"Напечатать отрывок в оригинале"});
+      }
+      link.href = url.pathname + url.search;
+      span.textContent = span.getAttribute("data-content-"+language());
+    }
+  }
+  const root = document.documentElement;
+  new MutationObserver(() => {render();updatePassages();}).observe(root, {attributes:true, attributeFilter:["data-activity-language","lang"]});
+  updatePassages();
   render();
   window.addEventListener("pageshow",render);
   window.addEventListener("storage",event=>{if(event.key===storageKey)render();});

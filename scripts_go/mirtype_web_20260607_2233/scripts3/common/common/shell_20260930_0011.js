@@ -56,7 +56,7 @@
       metaTitleLectures: "MirType 언어 학습 강의",
       metaDescriptionLectures: "언어 학습과 타자연습 흐름에 맞춘 MirType 추천 강의 목록",
       metaTitleRankings: "MirType 랭킹",
-      metaDescriptionRankings: "내 언어와 연습할 언어, 활동 종류별 MirType 학습 순위",
+      metaDescriptionRankings: "화면 언어와 활동 언어, 활동 종류별 MirType 학습 순위",
       metaTitleMyInfo: "MirType 내 정보",
       metaDescriptionMyInfo: "MirType 계정 정보와 학습 진행 상태",
       brand: {
@@ -172,7 +172,7 @@
         summary: "자리, 단어, 문장 연습을 한 곳에 모았습니다. 오늘 필요한 상세 연습을 고르면 바로 해당 기능으로 이동합니다.",
         startSeat: "자리 연습으로 시작",
         startWord: "단어 연습으로 이어가기",
-        changeLanguage: "연습 언어 바꾸기",
+        changeLanguage: "활동 언어 바꾸기",
         detailKicker: "Practice Menu",
         detailTitle: "상세 연습 기능",
         detailSummary: "처음이면 자리 연습부터, 익숙하면 단어와 문장으로 이어가세요.",
@@ -203,7 +203,7 @@
         todayCta: "언어 코스 시작",
         startWord: "오늘 카드 보기",
         startSentence: "문장 코스로 이어가기",
-        changeLanguage: "연습 언어 바꾸기",
+        changeLanguage: "활동 언어 바꾸기",
         levelPanelKicker: "Course Level",
         levelCaption: "다음 판단까지 %d일",
         levelCaptionReview: "이번 주 성취도 %d% · 정확도 85%를 넘기면 다음 레벨",
@@ -361,7 +361,7 @@
         mainAria: "MirType 랭킹",
         kicker: "Learning Rankings",
         title: "MirType 랭킹",
-        summary: "내 언어와 연습할 언어, 활동별 기록을 모아 기간별 순위를 보여줍니다.",
+        summary: "화면 언어와 활동 언어, 활동별 기록을 모아 기간별 순위를 보여줍니다.",
         heroMetric: "주간 · 월간 · 연간 · 누적",
         boardKicker: "Leaderboard",
         boardTitle: "학습 순위",
@@ -392,9 +392,9 @@
       settings: {
         kicker: "Language Setup",
         title: "언어 설정",
-        summary: "내 언어를 먼저 고르고, 이어서 연습할 언어를 선택합니다.",
-        uiLanguage: "내 언어",
-        practiceLanguage: "연습할 언어",
+        summary: "화면 언어는 메뉴와 안내에, 활동 언어는 추천 읽을거리와 여행·타자 연습에 적용됩니다.",
+        uiLanguage: "화면 언어",
+        practiceLanguage: "활동 언어",
         save: "설정 저장"
       },
       history: {
@@ -537,7 +537,7 @@
       },
       practice: {
         mainAria: "MirType typing practice",
-        languageLabel: "Practice Language",
+        languageLabel: "Activity language",
         kicker: "Typing Studio",
         title: "Today's Typing Workbench",
         titleLine1: "Today's Typing",
@@ -546,7 +546,7 @@
         summary: "Key, word, and sentence practice are gathered in one place. Choose the detailed practice you need today and jump straight into it.",
         startSeat: "Start with Key Practice",
         startWord: "Continue to Word Practice",
-        changeLanguage: "Change Practice Language",
+        changeLanguage: "Change activity language",
         detailKicker: "Practice Menu",
         detailTitle: "Detailed Practice",
         detailSummary: "Start with keys if you are new, then move to words and sentences when ready.",
@@ -577,7 +577,7 @@
         todayCta: "Start Language Course",
         startWord: "View Today's Cards",
         startSentence: "Continue to Sentence Course",
-        changeLanguage: "Change Practice Language",
+        changeLanguage: "Change activity language",
         levelPanelKicker: "Course Level",
         levelCaption: "%d days to next review",
         levelCaptionReview: "Weekly achievement %d% · reach 85% accuracy for the next level",
@@ -962,9 +962,9 @@
       settings: {
         kicker: "Language Setup",
         title: "Language Settings",
-        summary: "Choose your language first, then choose the language you want to practice.",
-        uiLanguage: "My Language",
-        practiceLanguage: "Practice Language",
+        summary: "Display language controls menus and instructions. Activity language sets reading suggestions, travel exercises and typing.",
+        uiLanguage: "Display language",
+        practiceLanguage: "Activity language",
         save: "Save Settings"
       },
       history: {
@@ -1107,7 +1107,7 @@
       },
       practice: {
         mainAria: "Тренировка печати MirType",
-        languageLabel: "Язык тренировки",
+        languageLabel: "Язык занятий",
         kicker: "Typing Studio",
         title: "Рабочее место печати на сегодня",
         titleLine1: "Рабочее место",
@@ -1116,7 +1116,7 @@
         summary: "Клавиши, слова и предложения собраны в одном месте. Выберите нужную тренировку на сегодня и сразу перейдите к ней.",
         startSeat: "Начать с клавиш",
         startWord: "Продолжить словами",
-        changeLanguage: "Сменить язык тренировки",
+        changeLanguage: "Сменить язык занятий",
         detailKicker: "Practice Menu",
         detailTitle: "Подробные тренировки",
         detailSummary: "Если вы начинаете, выберите клавиши; если уже привыкли, переходите к словам и предложениям.",
@@ -1147,7 +1147,7 @@
         todayCta: "Начать языковой курс",
         startWord: "Открыть карточки дня",
         startSentence: "Продолжить предложениями",
-        changeLanguage: "Сменить язык тренировки",
+        changeLanguage: "Сменить язык занятий",
         levelPanelKicker: "Course Level",
         levelCaption: "%d дн. до проверки",
         levelCaptionReview: "Результат недели %d% · для нового уровня нужна точность 85%",
@@ -1532,9 +1532,9 @@
       settings: {
         kicker: "Language Setup",
         title: "Настройка языка",
-        summary: "Сначала выберите свой язык, затем язык для тренировки.",
-        uiLanguage: "Мой язык",
-        practiceLanguage: "Язык тренировки",
+        summary: "Язык интерфейса задаёт язык меню и подсказок. Язык занятий определяет рекомендации для чтения, задания для поездок и тренажёр печати.",
+        uiLanguage: "Язык интерфейса",
+        practiceLanguage: "Язык занятий",
         save: "Сохранить"
       },
       history: {
@@ -2155,9 +2155,11 @@
       state.practiceLanguage = normalizeLanguage(practiceLanguage);
     }
     qsa("[data-ui-language]").forEach(function (button) {
+      button.setAttribute("aria-pressed", String(button.dataset.uiLanguage === state.uiLanguage));
       button.classList.toggle("is-active", button.getAttribute("data-ui-language") === state.uiLanguage);
     });
     qsa("[data-practice-language]").forEach(function (button) {
+      button.setAttribute("aria-pressed", String(button.dataset.practiceLanguage === state.practiceLanguage));
       button.classList.toggle("is-active", button.getAttribute("data-practice-language") === state.practiceLanguage);
     });
     syncLanguageSummary(state.uiLanguage, state.practiceLanguage);
@@ -2168,6 +2170,7 @@
     var meta = languageMeta(key);
     var practiceKey = normalizeLanguage(practiceLanguage || currentPreferenceState().practiceLanguage || key);
     var practiceMeta = languageMeta(practiceKey);
+    document.documentElement.dataset.activityLanguage = practiceKey;
     qsa("[data-ui-language-current-label]").forEach(function (node) {
       node.textContent = meta.label;
     });
@@ -2179,8 +2182,10 @@
       image.setAttribute("alt", "");
     });
     qsa("[data-ui-language-toggle]").forEach(function (button) {
-      button.setAttribute("aria-label", meta.label);
-      button.setAttribute("title", meta.label);
+      var copy = shellLocales[key].settings;
+      var description = copy.uiLanguage + ": " + meta.label + " · " + copy.practiceLanguage + ": " + practiceMeta.label;
+      button.setAttribute("aria-label", description);
+      button.setAttribute("title", description);
     });
     qsa("[data-practice-language-current-label]").forEach(function (node) {
       node.textContent = practiceMeta.label;
@@ -2197,6 +2202,7 @@
     var previousUiLanguage = normalizeLanguage(preferences.uiLanguage || preferences.nativeLanguage || preferredLanguage());
     var previousPracticeLanguage = normalizeLanguage(preferences.practiceLanguage || preferences.targetLanguage || preferences.language || previousUiLanguage);
     if (kind === "ui") {
+      preferences.practiceLanguage = previousPracticeLanguage;
       preferences.nativeLanguage = normalized;
       preferences.uiLanguage = normalized;
       applyShellLocale(normalized);
