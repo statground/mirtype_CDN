@@ -474,7 +474,7 @@
       "order": 31,
       "fault_domain": "shell",
       "consuming_routes": [
-        "*"
+        "https://test.mirtype.com/*"
       ],
       "dependencies": []
     },
@@ -488,7 +488,7 @@
       "order": 32,
       "fault_domain": "shell",
       "consuming_routes": [
-        "*"
+        "https://test.mirtype.com/*"
       ],
       "dependencies": []
     }
