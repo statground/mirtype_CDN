@@ -30,21 +30,27 @@
     try {
       const raw = JSON.parse(localStorage.getItem(storageKey) || "{}");
       const entries = key => (Array.isArray(raw[key]) ? raw[key] : []).filter(i => i && validPath(i.path) && typeof i.title === "string");
-      return { recent:entries("recent"), review:entries("review") };
-    } catch (_) { return {recent:[], review:[]}; }
+      return { recent:entries("recent"), review:entries("review"), books:entries("books") };
+    } catch (_) { return {recent:[], review:[], books:[]}; }
   }
   function save(record) {
     try {localStorage.setItem(storageKey, JSON.stringify(record));return true;} catch (_) {return false;}
   }
   function remember(key, item) {
     const record = journal();
-    record[key] = [item,...record[key].filter(i => i.key !== item.key)].slice(0, key === "recent" ? 30 : 150);
+    const previous=record[key].find(i=>i.key===item.key);
+    record[key] = [{...previous,...item},...record[key].filter(i => i.key !== item.key)].slice(0, key === "recent" ? 30 : 150);
     return save(record);
   }
   function textOf(item) {return item.names?.[language()] || item.title;}
   function render() {
     const data = journal();
     const resume = document.querySelector("[data-study-resume]");
+    const first=document.querySelector("[data-study-first]");
+    if (first) {
+      const selected=window.MirtypeLearningStore?.currentPreferenceState()?.practiceLanguage;
+      first.href=({ko:"/contents/ko/lessons/particles/",ru:"/contents/ru/lessons/p01/",en:"/study/mission/cafe-order/"})[selected] || "/learn/";
+    }
     if (resume && data.recent.length) {
       resume.href=data.recent[0].path;
       resume.textContent=label("resume")+" · "+textOf(data.recent[0]);
@@ -59,11 +65,11 @@
         link.href=item.path;
         link.textContent=textOf(item);
         li.append(link);
-        if (kind==="review") {
+        if (kind==="review" || kind==="books") {
           const button=document.createElement("button");
           button.type="button";button.textContent=label("remove");
           button.addEventListener("click",() => {
-            const current=journal();current.review=current.review.filter(v=>v.key!==item.key);
+            const current=journal();current[kind]=current[kind].filter(v=>v.key!==item.key);
             save(current);render();
           });
           li.append(button);
@@ -113,6 +119,12 @@
   } else if (reading && validPath(here) && (document.querySelector(".library-step") || reading.id==="comic-episode-title")) {
     const item={key:location.pathname,path:here+location.hash,title:reading.textContent.trim(),names:namesOf(reading)};
     remember("recent",item);
+    const bookmark=document.querySelector("[data-study-bookmark]");
+    const note=document.querySelector("[data-study-bookmark-status]");
+    if (bookmark) bookmark.addEventListener("click",()=>{
+      const ok=remember("books",item);
+      if (note) note.textContent=ok ? ({ko:"저장한 자료에 담았습니다.",en:"Added to saved reading.",ru:"Добавлено в сохранённые материалы."})[language()] : label("unsaved");
+    });
     document.querySelectorAll(".study-passage-link").forEach(link=>link.addEventListener("click",()=>{
       const anchor=link.closest(".reading-pair")?.id;
       if (anchor) remember("recent",{...item,path:here+"#"+anchor});
