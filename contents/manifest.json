@@ -2657,8 +2657,8 @@
       "bundle": "library"
     },
     "data/library/01-russian.json": {
-      "bytes": 343816,
-      "sha256": "ea76b7f762a00d852460acd44bfc39c95dbcb2db964a31d127c3509be51945ce",
+      "bytes": 336624,
+      "sha256": "1c609aabd3c34f43fe3b540b12dfcc1bd0bf530c016670ee1d6595df670e0752",
       "bundle": "library"
     },
     "data/library/02-korean.json": {
