@@ -115,6 +115,7 @@
       const ok=remember("recent",{...item,completedAt:new Date().toISOString()});
       say(ok ? "complete" : "unsaved");
     });
+    exercise.querySelectorAll("[data-study-control]").forEach(control=>{control.disabled=false;});
     window.addEventListener("mirtype:languagechange",()=>{if(message)say(message);});
   } else if (reading && validPath(here) && (document.querySelector(".library-step") || reading.id==="comic-episode-title")) {
     const item={key:location.pathname,path:here+location.hash,title:reading.textContent.trim(),names:namesOf(reading)};
@@ -125,6 +126,7 @@
       const ok=remember("books",item);
       if (note) note.textContent=ok ? ({ko:"저장한 자료에 담았습니다.",en:"Added to saved reading.",ru:"Добавлено в сохранённые материалы."})[language()] : label("unsaved");
     });
+    if (bookmark) bookmark.disabled=false;
     document.querySelectorAll(".study-passage-link").forEach(link=>link.addEventListener("click",()=>{
       const anchor=link.closest(".reading-pair")?.id;
       if (anchor) remember("recent",{...item,path:here+"#"+anchor});
