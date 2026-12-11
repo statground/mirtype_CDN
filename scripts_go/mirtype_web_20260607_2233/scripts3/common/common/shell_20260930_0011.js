@@ -44,13 +44,13 @@
     ko: {
       htmlLang: "ko",
       metaTitleHome: "MirType",
-      metaDescriptionHome: "타자연습과 언어 공부를 동시에 할 수 있는 MirType 시작 화면",
+      metaDescriptionHome: "MirType에서 다른 언어로 읽고, 여행을 준비하고, 타자와 게임을 즐기세요.",
       metaTitlePractice: "MirType 타자연습",
       metaDescriptionPractice: "자리, 단어, 문장 연습을 고르는 MirType 타자연습 허브",
       metaTitleCourse: "MirType 언어 연습 코스",
       metaDescriptionCourse: "언어 능력, 입력 숙련, 복습 큐를 연결하는 MirType 언어 연습 코스",
       metaTitleIntro: "MirType 소개",
-      metaDescriptionIntro: "타자연습과 언어 공부를 동시에 할 수 있는 MirType 서비스 소개",
+      metaDescriptionIntro: "MirType의 읽기, 여행, 타자 활동을 소개합니다.",
       metaTitleBooks: "MirType 언어 학습 교재",
       metaDescriptionBooks: "언어 학습과 타자연습 흐름에 맞춘 MirType 추천 교재 목록",
       metaTitleLectures: "MirType 언어 학습 강의",
@@ -61,7 +61,6 @@
       metaDescriptionMyInfo: "MirType 계정 정보와 학습 진행 상태",
       brand: {
         homeAria: "MirType 홈",
-        tagline: "타자연습과 언어 공부를 동시에"
       },
       aria: {
         menu: "MirType 메뉴",
@@ -371,8 +370,6 @@
         tocOverview: "서비스 소개",
         tocStory: "스토리",
         tocPeople: "만든 사람들",
-        kicker: "Typing Practice + Language Learning",
-        summary: "MirType은 타자연습과 언어 공부를 동시에 할 수 있도록 만드는 학습형 타자연습 서비스입니다. 자리, 단어, 문장, 키보드 배열을 한 흐름 안에서 익히며 한국어, 영어, 러시아어처럼 다른 문자 체계의 입력 감각까지 함께 다룹니다. 온 세상 사람들이 IT 환경과 조금 더 친숙해지도록 이 웹사이트는 평생 무료로 운영하는 것을 목표로 합니다.",
         ctaPractice: "바로 연습하기",
         ctaKeyboard: "키보드 테스트",
         storyKicker: "Story",
@@ -418,13 +415,13 @@
     en: {
       htmlLang: "en",
       metaTitleHome: "MirType",
-      metaDescriptionHome: "Start MirType, a service for typing practice and language learning together",
+      metaDescriptionHome: "Read, plan a trip, type and play in your chosen language.",
       metaTitlePractice: "MirType Typing Practice",
       metaDescriptionPractice: "A MirType typing practice hub for key, word, and sentence practice",
       metaTitleCourse: "MirType Language Course",
       metaDescriptionCourse: "A MirType language course that connects language ability, input fluency, and review queues",
       metaTitleIntro: "About MirType",
-      metaDescriptionIntro: "About MirType, a service for typing practice and language learning together",
+      metaDescriptionIntro: "Explore reading, travel and typing with MirType.",
       metaTitleBooks: "MirType Language Learning Books",
       metaDescriptionBooks: "Curated language learning books connected to MirType typing and course practice",
       metaTitleLectures: "MirType Language Learning Lectures",
@@ -435,7 +432,6 @@
       metaDescriptionMyInfo: "MirType account information and learning progress",
       brand: {
         homeAria: "MirType home",
-        tagline: "Typing practice and language learning together"
       },
       aria: {
         menu: "MirType menu",
@@ -941,8 +937,6 @@
         tocOverview: "Overview",
         tocStory: "Story",
         tocPeople: "People",
-        kicker: "Typing Practice + Language Learning",
-        summary: "MirType is a learning typing practice service built for practicing typing and studying languages at the same time. It brings key positions, words, sentences, and keyboard layouts into one flow, including the feel of typing Korean, English, Russian, and other writing systems. Guided by the hope that people everywhere can feel more at home in IT environments, this website is planned to remain free for life.",
         ctaPractice: "Start Practicing",
         ctaKeyboard: "View Keyboard",
         storyKicker: "Story",
@@ -988,13 +982,13 @@
     ru: {
       htmlLang: "ru",
       metaTitleHome: "MirType",
-      metaDescriptionHome: "Начальная страница MirType, сервиса для тренировки печати и изучения языков одновременно",
+      metaDescriptionHome: "Читайте, готовьтесь к поездке, печатайте и играйте на выбранном языке.",
       metaTitlePractice: "Тренировка печати MirType",
       metaDescriptionPractice: "Центр MirType для тренировки клавиш, слов и предложений",
       metaTitleCourse: "Языковой курс MirType",
       metaDescriptionCourse: "Языковой курс MirType, который соединяет языковой навык, навык ввода и очередь повторения",
       metaTitleIntro: "О MirType",
-      metaDescriptionIntro: "О MirType, сервисе для тренировки печати и изучения языков одновременно",
+      metaDescriptionIntro: "Чтение, путешествия и тренажёр печати в MirType.",
       metaTitleBooks: "Учебники языков MirType",
       metaDescriptionBooks: "Подборка учебников для изучения языков, связанная с практикой печати MirType",
       metaTitleLectures: "Курсы языков MirType",
@@ -1005,7 +999,6 @@
       metaDescriptionMyInfo: "Информация аккаунта MirType и учебный прогресс",
       brand: {
         homeAria: "Главная MirType",
-        tagline: "Печать и языки вместе"
       },
       aria: {
         menu: "Меню MirType",
@@ -1511,8 +1504,6 @@
         tocOverview: "Обзор",
         tocStory: "История",
         tocPeople: "Люди",
-        kicker: "Тренировка печати + изучение языков",
-        summary: "MirType — учебный сервис для тренировки печати и изучения языков одновременно. Он объединяет позиции клавиш, слова, предложения и раскладки клавиатуры в один поток, помогая привыкать к вводу корейского, английского, русского и других письменностей. Сайт планируется оставить бесплатным на всю жизнь, чтобы людям по всему миру было проще чувствовать себя уверенно в IT-среде.",
         ctaPractice: "Начать тренировку",
         ctaKeyboard: "Посмотреть клавиатуру",
         storyKicker: "История",
