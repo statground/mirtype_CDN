@@ -50,11 +50,15 @@
     if (resume) {
       const latest = data.recent.find(item => item.language === activity);
       resume.hidden = !latest;
+      document.querySelectorAll("[data-home-first]").forEach(item => {item.hidden = !!latest;});
       if (latest) {
         resume.href = latest.path;
         resume.textContent = label("resume")+" · "+textOf(latest);
       }
     }
+    document.querySelectorAll("[data-home-update-list] [data-content-ko]").forEach(node => {
+      node.textContent = node.getAttribute("data-content-"+language());
+    });
     document.querySelectorAll("[data-study-list]").forEach(list => {
       const kind=list.dataset.studyList;
       list.replaceChildren();
@@ -158,7 +162,36 @@
   new MutationObserver(() => {render();updatePassages();}).observe(root, {attributes:true, attributeFilter:["data-activity-language","lang"]});
   updatePassages();
   render();
-  window.addEventListener("pageshow",render);
+  const updates = document.querySelector("[data-home-updates]");
+  const updateError = document.querySelector("[data-home-updates-error]");
+  let updating = false;
+  async function loadUpdates() {
+    if (!updates || updating) return;
+    updating = true;
+    try {
+      const response = await fetch("/learning-updates/", {signal:AbortSignal.timeout(3000), cache:"no-store"});
+      if (!response.ok) throw new Error("Learning updates unavailable");
+      const doc = new DOMParser().parseFromString(await response.text(), "text/html");
+      const list = doc.querySelector("[data-home-update-list]");
+      if (!list) throw new Error("Learning updates unavailable");
+      updates.replaceChildren(list);
+      updateError.hidden = true;
+      render();
+    } catch (_) {
+      updates.replaceChildren();
+      updateError.hidden = false;
+    } finally {
+      updating = false;
+    }
+  }
+  window.addEventListener("pageshow",event=>{
+    render();
+    if (event.persisted) {
+      updates?.replaceChildren();
+      void loadUpdates();
+    }
+  });
+  if (updates) requestAnimationFrame(() => requestAnimationFrame(loadUpdates));
   window.addEventListener("storage",event=>{if(event.key===storageKey)render();});
   window.addEventListener("mirtype:languagechange",render);
 })();

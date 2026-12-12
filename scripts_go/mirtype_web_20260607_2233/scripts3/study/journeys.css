@@ -53,3 +53,55 @@
 @media(max-width:700px){.study-feature {grid-template-columns:1fr;gap:16px;padding:24px}.study-ticket{max-width:330px;margin:0 4px;width:calc(100% - 10px)}.study-ticket-fields{padding-block:8px}.study-ticket-head,.study-ticket-foot{padding-block:6px}.study-feature p{margin-block:12px}.study-feature h1 {font-size:2.35rem}.study-editorial,.study-search-row{grid-template-columns:1fr}.study-editorial{gap:12px}.study-photo{display:grid;grid-template-columns:110px 1fr;align-items:center}.study-photo img{height:100px}.study-section-head {align-items:center}.study-search-row{gap:4px}[data-study-shell] .mirtype-bottom-tab {font-size:.68rem;padding-inline:2px}.study-shell{padding-bottom:90px}}
 
 [data-study-control]:disabled,[data-study-bookmark]:disabled {opacity:.55;cursor:wait}
+
+.study-home {
+  --home-accent: #5140bf;
+  --home-accent-hover: #40309f;
+  --home-start-bg: #eeebff;
+  --home-comic-bg: #fbf2e5;
+  --home-line: #d9d5e4;
+  --home-muted: #53586a;
+  padding-top: clamp(16px, 3vw, 32px);
+}
+.home-start-grid { display:grid; gap:14px; }
+.home-start-grid:has(.home-comic) { grid-template-columns:1.12fr 1fr; }
+.home-start, .home-comic { min-width:0; border-radius:18px; padding:clamp(16px,2.8vw,30px); }
+.home-start { background:var(--home-start-bg); }
+.home-start h1 { margin:0 0 14px; font-weight:850; font-size:clamp(1.5rem,3.2vw,2.5rem); letter-spacing:-.045em; line-height:1.16; }
+.home-first { display:contents; }
+.home-first p { margin:0; color:var(--home-muted); }
+.home-first strong { display:block; font-size:1.4rem; line-height:1.35; margin:3px 0 12px; }
+.home-start .study-action { background:var(--home-accent); padding:8px 13px; }
+.home-start .study-action:hover { background:var(--home-accent-hover); }
+.home-continue { margin:4px 0 8px; overflow-wrap:anywhere; }
+.home-direct { display:inline-block; padding:10px 0; font-size:.88rem; font-weight:750; text-decoration:underline; text-underline-offset:3px; }
+.home-start .home-direct { margin-inline-start:9px; }
+.home-comic { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:12px; align-items:center; background:var(--home-comic-bg); }
+.home-comic img { display:block; width:100%; height:auto; border-radius:9px; }
+.home-comic h2 { font-size:clamp(1.05rem,1.9vw,1.45rem); text-wrap:pretty; }
+.home-eyebrow { margin:0; font-size:.82rem; font-weight:800; }
+.home-series { margin:4px 0; color:var(--home-muted); font-size:.8rem; }
+.home-editions, .home-quick { display:flex; align-items:center; flex-wrap:wrap; gap:2px 14px; }
+.home-editions { margin-top:4px; }
+.home-editions a, .home-quick a { display:inline-flex; align-items:center; padding-block:8px; font-size:.9rem; font-weight:750; text-decoration:underline; text-underline-offset:3px; }
+.home-comic .home-direct { padding:2px 0; font-weight:650; }
+.home-quick, .home-updates { border-bottom:1px solid var(--home-line); padding-block:14px; }
+.home-quick h2, .home-updates h2 { font-size:1.12rem; }
+.home-quick a, .home-updates .study-section-head a { color:var(--home-accent); }
+.home-updates .study-section-head { margin-bottom:4px; }
+.home-update-list { list-style:none; margin:0; padding:0; }
+.home-update-list li { display:grid; grid-template-columns:minmax(6rem, auto) 1fr; gap:8px 15px; padding:9px 0; align-items:baseline; }
+.home-update-list li + li { border-top:1px solid var(--home-line); }
+.home-update-list small, .home-update-status { color:var(--home-muted); }
+.home-update-list a { font-weight:750; text-decoration:underline; text-underline-offset:3px; overflow-wrap:anywhere; }
+.home-update-status { margin:5px 0; font-size:.9rem; }
+.home-originals { margin-top:14px; }
+.home-language-toggle { border:1px solid #ddd9f4; color:#44369f; border-radius:12px; padding:8px; min-height:44px; font-size:.74rem; font-weight:750; }
+@media (max-width:700px) {
+  .home-start-grid:has(.home-comic) { grid-template-columns:1fr; gap:9px; }
+  .home-comic { grid-template-columns:minmax(0,1fr) minmax(82px,28%); }
+  .home-update-list li { grid-template-columns:1fr; gap:1px; }
+}
+@media (pointer:coarse) {
+  .home-editions a, .home-quick a { min-height:44px; }
+}
