@@ -114,7 +114,15 @@
 .home-mission svg { color:var(--home-accent); margin-top:3px; }
 .home-mission strong { font-size:1rem; font-weight:750; }
 .home-mission p, .home-update-status { margin:4px 0 0; font-size:.88rem; line-height:1.45; }
-.home-language-toggle { border:1px solid #ddd9f4; color:#44369f; border-radius:12px; padding:8px; min-height:44px; font-size:.74rem; font-weight:700; }
+#home-start-title, .home-comic h2, .home-resource, .home-mission { word-break:keep-all; overflow-wrap:anywhere; }
+.home-language-toggle { flex:none; justify-content:center; align-items:center; gap:5px; min-width:44px; min-height:44px; border:1px solid #ddd9f4; color:#44369f; border-radius:12px; padding:6px 9px; font-size:.74rem; font-weight:700; white-space:nowrap; }
+.home-language-toggle svg { width:18px; height:18px; }
+@media (max-width:1279px) {
+  .home-language-toggle { display:inline-flex; }
+}
+@media (max-width:639px) {
+  .home-language-label { display:none; }
+}
 @media (max-width:770px) {
   .home-start-grid:has(.home-comic) { grid-template-columns:1fr; gap:9px; }
   .home-comic { grid-template-columns:minmax(0,1fr) minmax(82px,28%); }
