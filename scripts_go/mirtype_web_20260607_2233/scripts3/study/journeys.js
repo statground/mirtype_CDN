@@ -48,7 +48,8 @@
     const resume = document.querySelector("[data-study-resume]");
     const activity = document.documentElement.dataset.activityLanguage || "ko";
     if (resume) {
-      const latest = data.recent.find(item => item.language === activity);
+      const path = new RegExp(resume.dataset.studyResume);
+      const latest = data.recent.find(item => item.language === activity && path.test(item.path));
       resume.hidden = !latest;
       if (latest) {
         resume.href = latest.path;
@@ -136,7 +137,6 @@
       if (anchor) remember("recent",{...item,path:here+"#"+anchor});
     }));
   }
-  // Keep explicit editions and return anchors. Only offer a language if this passage has it.
   const passageLinks = document.querySelectorAll("[data-passage-languages]");
   function updatePassages() {
     const activity = document.documentElement.dataset.activityLanguage || "ko";
