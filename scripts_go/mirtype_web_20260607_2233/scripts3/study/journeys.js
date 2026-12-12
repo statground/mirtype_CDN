@@ -163,6 +163,29 @@
   render();
   const updates = document.querySelector("[data-home-updates]");
   const updateError = document.querySelector("[data-home-updates-error]");
+  if (updates) {
+    for (const [type, open] of [["pointerover", true], ["pointerout", false]]) {
+      updates.addEventListener(type, event => {
+        if (event.pointerType !== "mouse") return;
+        const card = event.target.closest(".home-resource-card");
+        if (!card || card.contains(event.relatedTarget)) return;
+        const categories = card.querySelector(".home-resource-categories");
+        if (open || !categories.contains(document.activeElement)) categories.open = open;
+      });
+    }
+    updates.addEventListener("focusout", event => {
+      const categories = event.target.closest(".home-resource-categories");
+      if (categories && !categories.contains(event.relatedTarget) &&
+          !categories.closest(".home-resource-card").matches(":hover")) categories.open = false;
+    });
+    document.addEventListener("keydown", event => {
+      if (event.key !== "Escape") return;
+      const categories = updates.querySelector(".home-resource-categories[open]");
+      if (!categories) return;
+      if (categories.contains(document.activeElement)) categories.querySelector("summary").focus();
+      categories.open = false;
+    });
+  }
   let updating = false;
   async function loadUpdates() {
     if (!updates || updating) return;

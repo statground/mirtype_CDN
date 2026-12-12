@@ -101,15 +101,22 @@
 .home-editions a:hover { text-decoration:underline; }
 .home-section { margin-top:clamp(21px,3.25vw,36px); }
 .home-section-heading { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:2px 14px; margin-bottom:9px; }
-.home-update-menu { margin-top:14px; }
-.home-update-menu + .home-update-menu { margin-top:24px; }
-.home-update-menu h3 { margin:0 0 8px; font-size:1rem; line-height:1.3; font-weight:800; }
 .home-update-list { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; list-style:none; margin:0; padding:0; }
+.home-update-list + .home-update-list { margin-top:10px; }
+.home-resource-card { position:relative; min-width:0; }
 .home-resource { display:grid; align-content:start; height:100%; min-width:0; min-height:56px; gap:7px; padding:10px 12px; background:#fff; border:1px solid var(--home-line); border-radius:11px; }
 .home-resource:hover { border-color:#ac9ad9; background:#faf8ff; }
 .home-resource img { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; border-radius:7px; }
 .home-resource-title { font-weight:700; }
+.home-resource small { padding-inline-end:7rem; }
 .home-resource small, .home-update-status { color:var(--home-muted); }
+.home-resource-categories { position:absolute; inset:3px 7px auto auto; color:var(--home-accent); font-size:.78rem; }
+.home-resource-categories[open] { z-index:2; }
+.home-resource-categories summary { cursor:pointer; padding:6px; border-radius:6px; }
+.home-resource-categories summary:hover, .home-resource-categories[open] summary { background:#eee9fb; }
+.home-resource-categories ul { position:absolute; inset:100% 0 auto auto; min-width:10rem; width:max-content; max-width:min(16rem,calc(100vw - 44px)); margin:3px 0 0; padding:4px; list-style:none; background:#fff; border:1px solid var(--home-line); border-radius:8px; box-shadow:0 6px 18px #23174626; }
+.home-resource-categories a { display:block; padding:6px 8px; border-radius:4px; overflow-wrap:anywhere; }
+.home-resource-categories a:is(:hover,:focus-visible) { background:#eee9fb; }
 .home-update-status { margin:4px 0 0; font-size:.88rem; line-height:1.45; }
 #home-start-title, .home-comic h2, .home-resource { word-break:keep-all; overflow-wrap:anywhere; }
 .home-language-toggle { flex:none; justify-content:center; align-items:center; gap:5px; min-width:44px; min-height:44px; border:1px solid #ddd9f4; color:#44369f; border-radius:12px; padding:6px 9px; font-size:.74rem; font-weight:700; white-space:nowrap; }
@@ -127,6 +134,7 @@
 }
 @media (pointer:coarse) {
   .home-link, .home-continue, .home-editions a { min-height:36px; }
+  .home-resource-categories summary, .home-resource-categories a { min-height:36px; }
 }
 
 .home-sample-phrase strong { font-size:clamp(.88rem,1.7vw,1.3rem); line-height:1.35; letter-spacing:0; word-break:keep-all; }
