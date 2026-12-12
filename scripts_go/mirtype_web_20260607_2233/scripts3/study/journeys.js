@@ -50,10 +50,9 @@
     if (resume) {
       const latest = data.recent.find(item => item.language === activity);
       resume.hidden = !latest;
-      document.querySelectorAll("[data-home-first]").forEach(item => {item.hidden = !!latest;});
       if (latest) {
         resume.href = latest.path;
-        resume.textContent = label("resume")+" · "+textOf(latest);
+        resume.querySelector("span").textContent = label("resume")+" · "+textOf(latest);
       }
     }
     document.querySelectorAll("[data-home-update-list] [data-content-ko]").forEach(node => {
