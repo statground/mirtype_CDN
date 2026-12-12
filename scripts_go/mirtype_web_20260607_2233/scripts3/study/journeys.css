@@ -101,14 +101,14 @@
 .home-editions a:hover { text-decoration:underline; }
 .home-section { margin-top:clamp(21px,3.25vw,36px); }
 .home-section-heading { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:2px 14px; margin-bottom:9px; }
-.home-update-list { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
-.home-resource { display:flex; align-items:center; min-width:0; gap:9px; background:#fff; border:1px solid var(--home-line); border-radius:11px; }
+.home-update-menu { margin-top:14px; }
+.home-update-menu + .home-update-menu { margin-top:24px; }
+.home-update-menu h3 { margin:0 0 8px; font-size:1rem; line-height:1.3; font-weight:800; }
+.home-update-list { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; list-style:none; margin:0; padding:0; }
+.home-resource { display:grid; align-content:start; height:100%; min-width:0; min-height:56px; gap:7px; padding:10px 12px; background:#fff; border:1px solid var(--home-line); border-radius:11px; }
 .home-resource:hover { border-color:#ac9ad9; background:#faf8ff; }
-.home-update-list { list-style:none; margin:0; padding:0; }
-.home-resource { height:100%; min-height:56px; justify-content:space-between; padding:9px 12px; overflow-wrap:anywhere; }
-.home-resource-copy { display:grid; gap:2px; min-width:0; }
-.home-resource img { display:block; flex:none; width:clamp(64px, 8vw, 96px); height:auto; aspect-ratio:3/2; object-fit:cover; border-radius:7px; }
-.home-resource span { font-weight:700; }
+.home-resource img { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; border-radius:7px; }
+.home-resource-title { font-weight:700; }
 .home-resource small, .home-update-status { color:var(--home-muted); }
 .home-update-status { margin:4px 0 0; font-size:.88rem; line-height:1.45; }
 #home-start-title, .home-comic h2, .home-resource { word-break:keep-all; overflow-wrap:anywhere; }
@@ -130,18 +130,3 @@
 }
 
 .home-sample-phrase strong { font-size:clamp(.88rem,1.7vw,1.3rem); line-height:1.35; letter-spacing:0; word-break:keep-all; }
-.home-update-filters { display:flex; flex-wrap:wrap; gap:6px; margin:0 0 10px; padding:0; border:0; }
-.home-update-filter { position:relative; display:inline-flex; cursor:pointer; }
-.home-update-filter input { position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:pointer; }
-.home-update-filter span { display:flex; align-items:center; justify-content:center; min-height:36px; padding:5px 11px; border:1px solid var(--home-line); border-radius:8px; background:#fff; font-size:.88rem; font-weight:700; }
-.home-update-filter input:checked + span { background:var(--home-accent); border-color:var(--home-accent); color:#fff; }
-.home-update-filter input:focus-visible + span { outline:2px solid var(--home-accent); outline-offset:2px; }
-[data-home-update-menu]:not([data-home-update-menu="all"]) { display:none; }
-[data-home-update-list]:has(.home-update-filter input:not([value="all"]):checked) [data-home-update-menu="all"] { display:none; }
-[data-home-update-list]:has(input[value="/learn/"]:checked) [data-home-update-menu="/learn/"],
-[data-home-update-list]:has(input[value="/practice/"]:checked) [data-home-update-menu="/practice/"],
-[data-home-update-list]:has(input[value="/culture/"]:checked) [data-home-update-menu="/culture/"],
-[data-home-update-list]:has(input[value="/travel/"]:checked) [data-home-update-menu="/travel/"] { display:block; }
-@media (pointer:coarse) {
-  .home-update-filter span { min-height:44px; }
-}
