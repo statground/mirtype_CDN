@@ -540,7 +540,7 @@
       "source_commit": "e447bef7ecc57f89ab88945a8d6263cf845847fc",
       "sha256": "4e5540d041973b2faab893da0f45b5dca073c173840c889134d228345caff7c3",
       "bytes": 5023,
-      "mime_type": "text/javascript",
+      "mime_type": "application/javascript",
       "order": 36,
       "fault_domain": "shell",
       "consuming_routes": [
