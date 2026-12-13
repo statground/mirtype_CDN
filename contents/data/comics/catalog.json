@@ -116,6 +116,12 @@
           "russianTitle": "Корейские мифы и народные сказки",
           "slug": "korean-myths",
           "englishTitle": "Korean Myths and Folktales"
+        },
+        {
+          "title": "러시아 문학",
+          "russianTitle": "Русская литература",
+          "slug": "russian-literature",
+          "englishTitle": "Russian Literature"
         }
       ],
       "englishTitle": "Poetry and Folktales"
@@ -3031,6 +3037,154 @@
         "height": 380
       },
       "englishTitle": "Grown-Up Thoughts, Baby Words"
+    },
+    {
+      "number": 98,
+      "koreanSummary": "자신보다 일곱 살쯤 어린 러시아인 친구가 스스로를 ‘할매’라고 부르자, ‘늙었다’는 기준에 혼자 당황하는 이야기.",
+      "russianSummary": "Подруга из России, которая лет на семь младше героя, называет себя бабулей. Он невольно задумывается, кого тогда считать старым.",
+      "title": "할매야, 할매",
+      "russianTitle": "Бабуля я, бабуля",
+      "category": "language-and-culture",
+      "russian": {
+        "file": "98-ru-7086e37705f9.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "98-cover-f08d0017df91.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "98-ko-3737dd592f05.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "98-cover-ko-27f7cd8a6fec.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "I’m a Grandma, a Grandma"
+    },
+    {
+      "number": 99,
+      "koreanSummary": "모로스코에게 선물을 받고 돌아온 소녀와 더 많은 선물을 바라던 계모의 이야기를 통해, 곁에 있는 소중한 것을 돌아보는 러시아 민담.",
+      "russianSummary": "Русская народная сказка о Машеньке, которую одарил Морозко, и о мачехе, пожелавшей ещё больше подарков. В погоне за большим легко забыть о дорогом, что рядом.",
+      "title": "러시아 민담 《모로스코(Морозко)》",
+      "russianTitle": "Русская народная сказка «Морозко»",
+      "category": "poetry-and-folktales",
+      "subcategory": "russian-folktales",
+      "russian": {
+        "file": "99-ru-efb4eda85405.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "99-cover-8dbd3ef8a032.webp",
+        "width": 520,
+        "height": 520
+      },
+      "korean": {
+        "file": "99-ko-c5b154e3a4cb.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "99-cover-ko-65647f89b61d.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishTitle": "The Russian Folktale of Morozko"
+    },
+    {
+      "number": 100,
+      "koreanSummary": "조용히 가는 포도주 통과 요란하게 달리는 빈 통을 비교한 이반 크릴로프의 우화를 읽으며, 한국 속담 ‘빈 수레가 요란하다’를 떠올리는 이야기.",
+      "russianSummary": "Тихая бочка с вином и грохочущая пустая бочка из басни Ивана Крылова напоминают герою корейскую пословицу: «Пустая телега громче гремит».",
+      "title": "이반 크릴로프 《두 개의 통》",
+      "russianTitle": "Иван Крылов — «Две бочки»",
+      "category": "poetry-and-folktales",
+      "subcategory": "russian-literature",
+      "russian": {
+        "file": "100-ru-dd463701982c.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "100-cover-6f77f49869d0.webp",
+        "width": 520,
+        "height": 520
+      },
+      "korean": {
+        "file": "100-ko-1fcd15fa14a7.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "100-cover-ko-154b91c8ddd7.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishTitle": "Ivan Krylov’s Two Barrels"
+    },
+    {
+      "number": 101,
+      "koreanSummary": "러시아어 필기체를 연습하던 중 글자에 얼굴을 그려 넣다가 귀여운 캐릭터를 발견하고, 혼자 웃음을 터뜨리는 이야기.",
+      "russianSummary": "Герой тренируется писать по-русски прописью, рисует на буквах смешные мордашки и сам смеётся над тем, какие милые персонажи получились.",
+      "title": "자주 보다 보면... 귀엽다",
+      "russianTitle": "Чем чаще смотришь... тем милее.",
+      "category": "learning-russian",
+      "subcategory": "lessons-and-practice",
+      "russian": {
+        "file": "101-ru-448486a5eb48.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "101-cover-b8b8852ea683.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "101-ko-e7d263884315.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "101-cover-ko-4ddce5a5aee9.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "The More You Look, the Cuter They Get"
+    },
+    {
+      "number": 102,
+      "koreanSummary": "한국 사람들이 왜 그렇게 열심히 일하느냐는 친구의 질문에 결과 뒤에 쌓인 시간을 이야기한다. 정작 본인은 집에 빨리 가고 싶다는 말에 러시아 속담이 떠오른다.",
+      "russianSummary": "Друг спрашивает, почему корейцы так много работают. Герой говорит о труде за красивым результатом, а сам мечтает поскорее вернуться домой. Работа не волк, в лес не убежит.",
+      "title": "일은 늑대가 아니니",
+      "russianTitle": "Работа не волк",
+      "category": "language-and-culture",
+      "russian": {
+        "file": "102-ru-76e9454d70d1.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "102-cover-017436ce0ee5.webp",
+        "width": 520,
+        "height": 520
+      },
+      "korean": {
+        "file": "102-ko-c6b11f8eedef.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "102-cover-ko-d5551941f28f.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishTitle": "Work Is No Wolf"
     }
   ],
   "englishTitle": "A Shy Korean Meets Russia"
