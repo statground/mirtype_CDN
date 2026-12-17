@@ -3185,6 +3185,241 @@
         "height": 520
       },
       "englishTitle": "Work Is No Wolf"
+    },
+    {
+      "number": 103,
+      "title": "붉은 볼과 연지곤지",
+      "russianTitle": "Румяные щёки и ёнчигончи",
+      "koreanSummary": "영화 《모로스코》에서 볼을 빨갛게 물들이는 장면을 보다가 한국의 연지곤지가 떠올랐다. 나도 해 봤다는 말에 친구가 되물었다. “……네가?” 고등학교 연극 무대에서 연지곤지를 찍은 내 모습이 사진으로 남아 있다.",
+      "category": "language-and-culture",
+      "englishTitle": "Rosy Cheeks and Yeonjigonji",
+      "russianSummary": "Глядя на румяные щёки в «Морозко», герой вспоминает корейские ёнчигончи и школьный спектакль, где сам примерил такой грим.",
+      "korean": {
+        "file": "103-ko-2dcc7b44c497.webp",
+        "width": 1467,
+        "height": 1072
+      },
+      "koreanCover": {
+        "file": "103-cover-ko-7710a7b9e89f.webp",
+        "width": 520,
+        "height": 380
+      },
+      "russian": {
+        "file": "103-ru-5edf49fed03b.webp",
+        "width": 1467,
+        "height": 1072
+      },
+      "cover": {
+        "file": "103-cover-41dda3f6002e.webp",
+        "width": 520,
+        "height": 380
+      }
+    },
+    {
+      "number": 104,
+      "title": "신분을 숨기고 조선소에 간 표트르 1세",
+      "russianTitle": "Пётр I инкогнито на верфи",
+      "koreanSummary": "1697년, 러시아의 차르 표트르 1세가 신분을 숨기고 배 만드는 법을 배우러 조선소로 향했다. 그런데 일에 한창 열중하던 그를 누군가 “전하!” 하고 부른다. 과연 조선소에서 그의 정체를 모르는 사람이 한 명이라도 있었을까?",
+      "category": "discovering-russia",
+      "englishTitle": "Peter the Great Incognito at the Shipyard",
+      "russianSummary": "В 1697 году Пётр I отправляется учиться корабельному делу под чужим именем. На верфи, похоже, и без того все знают, кто он.",
+      "korean": {
+        "file": "104-ko-e5149987f9bf.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "104-cover-ko-aad8f69072bd.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "104-ru-54c0561d7a0c.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "104-cover-febcfc9fae00.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 105,
+      "title": "스팸에는 국경이 없다",
+      "russianTitle": "У спама нет границ",
+      "koreanSummary": "한국에서 스팸 문자에 시달리던 나는 러시아 SNS인 VK에서는 좀 다를 거라 기대했다. 그런데 익숙한 부업 광고에 이어 이번엔 “아내가 필요하니?”라니. 초면에 벌써 결혼 얘기까지 나왔다.",
+      "category": "discovering-russia",
+      "englishTitle": "Spam Has No Borders",
+      "russianSummary": "Герой надеется, что во «ВКонтакте» будет меньше спама, но сталкивается с привычной рекламой и неожиданным предложением жениться.",
+      "korean": {
+        "file": "105-ko-c38c14f1d56a.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "105-cover-ko-50a62473b989.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "105-ru-297a6aad929d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "105-cover-73c85a4ae387.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 106,
+      "title": "세르게이 예세닌 〈여인에게 보내는 편지〉",
+      "russianTitle": "Сергей Есенин — «Письмо к женщине»",
+      "koreanSummary": "‘시가 그렇게 좋은가…?’ 궁금해하던 내게 친구가 예세닌의 〈여인에게 보내는 편지〉를 낭독하는 영상을 보여 줬다. 러시아어를 다 알아듣기엔 아직 한참 멀었는데, 옆에서 친구가 “감동받았어?” 하고 물었을 땐 이미 눈물을 훔치고 있었다.",
+      "category": "poetry-and-folktales",
+      "subcategory": "poetry",
+      "englishTitle": "Sergei Yesenin — Letter to a Woman",
+      "russianSummary": "Друг показывает герою, как актёр читает «Письмо к женщине» Есенина. Он понимает не все слова, но стихи всё равно трогают его.",
+      "korean": {
+        "file": "106-ko-d74eeb46b2a0.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "106-cover-ko-270f263f5fb0.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "106-ru-8db6d5be8424.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "106-cover-7cbc21917b04.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 107,
+      "title": "샴페인 대신 사이다는 안 될까?",
+      "russianTitle": "А можно вместо шампанского газировку?",
+      "koreanSummary": "러시아 영화 《Ёлки》에서 새해 소원을 비는 풍습을 알게 된 주인공. 술을 마시지 않는 그는 샴페인 대신 사이다로도 소원을 빌 수 있는지 묻는다.",
+      "category": "film-and-video",
+      "englishTitle": "Can I Have Soda Instead of Champagne?",
+      "russianSummary": "В фильме «Ёлки» герой видит, как загадывают новогоднее желание, и спрашивает, можно ли заменить шампанское газировкой.",
+      "korean": {
+        "file": "107-ko-b990bd2d81af.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "107-cover-ko-218b24a0a99f.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "107-ru-63427d13c06a.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "107-cover-081b10a51693.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 108,
+      "title": "어? 나 이거 읽을 수 있는데?",
+      "russianTitle": "Ой, я же могу это прочитать!",
+      "koreanSummary": "러시아어 공부로 키릴 문자에 익숙해진 주인공은 몽골어를 비롯한 여러 언어에서도 키릴 문자가 쓰인다는 사실을 발견한다. 글자를 읽는 것과 뜻을 이해하는 것은 또 다른 이야기다.",
+      "category": "learning-russian",
+      "subcategory": "mistakes-and-discoveries",
+      "englishTitle": "Wait, I Can Read This!",
+      "russianSummary": "Привыкнув к кириллице на уроках русского, герой узнаёт её и в монгольском. Прочитать слово и понять его — разные вещи.",
+      "korean": {
+        "file": "108-ko-9df2de44746c.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "108-cover-ko-46d7c20c2f4b.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "108-ru-9ad1c918b282.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "108-cover-43864105068c.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 109,
+      "title": "우리 집에서 가장은 나야!",
+      "russianTitle": "У нас в семье главный я!",
+      "koreanSummary": "한국에서 만난 러시아인 부부. 당당하게 집안의 가장이라고 말하던 남편은 아내가 반죽을 부탁하자 웃으며 달려간다. ‘남편은 머리이고, 아내는 목이다’라는 속담을 떠올리게 하는 유쾌한 일상.",
+      "category": "language-and-culture",
+      "englishTitle": "I'm the Head of This Family!",
+      "russianSummary": "Муж с улыбкой называет себя главой семьи, а затем сразу идёт замешивать тесто по просьбе жены. Вспоминается пословица про голову и шею.",
+      "korean": {
+        "file": "109-ko-ec9df0d37207.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "109-cover-ko-fb46b0140a96.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "109-ru-ff1e4365fe4d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "109-cover-394fa73d424f.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 110,
+      "title": "《칼미크인 이야기》 〈용감한 사자〉",
+      "russianTitle": "«Калмыцкие сказки»: «Храбрый лев»",
+      "koreanSummary": "우물에 비친 자신의 모습을 괴물로 착각한 토끼와 사자. 토끼는 달아났지만 자존심이 상한 사자는 우물에 뛰어든다. 용기와 무모함의 차이를 돌아보게 하는 칼미크 민담.",
+      "category": "poetry-and-folktales",
+      "subcategory": "kalmyk-folktales",
+      "englishTitle": "Kalmyk Tales — The Brave Lion",
+      "russianSummary": "В калмыцкой сказке заяц и лев принимают своё отражение в колодце за чудовище. Их разные реакции помогают задуматься о смелости и безрассудстве.",
+      "korean": {
+        "file": "110-ko-e73f27fd701c.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "110-cover-ko-647aa2759196.webp",
+        "width": 520,
+        "height": 520
+      },
+      "russian": {
+        "file": "110-ru-d07cbc51fc80.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "110-cover-933b5d909841.webp",
+        "width": 520,
+        "height": 520
+      }
     }
   ],
   "englishTitle": "A Shy Korean Meets Russia"
