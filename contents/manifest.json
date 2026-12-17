@@ -281,6 +281,26 @@
       "sha256": "d07cbc51fc806fb820bf578ea029336ffb549989f26cd347486e853a3c3203cc",
       "bundle": "comics-4"
     },
+    "assets/comics/111-cover-9bdad544125f.webp": {
+      "bytes": 95994,
+      "sha256": "9bdad544125f80c37aa5f476f6c3afe56796226a466c762a319f529efa4b53f4",
+      "bundle": "comics-4"
+    },
+    "assets/comics/111-cover-ko-87460534e1a3.webp": {
+      "bytes": 96458,
+      "sha256": "87460534e1a37484de11e42ff78cd31f82facd4b9b9908cc0042836e5c497906",
+      "bundle": "comics-4"
+    },
+    "assets/comics/111-ko-b430482df43e.webp": {
+      "bytes": 438720,
+      "sha256": "b430482df43ea0fc8649dd65c23f05cab9df9da7dcd4a03532ec6a3f07c0b3b4",
+      "bundle": "comics-4"
+    },
+    "assets/comics/111-ru-3ff38563dcc4.webp": {
+      "bytes": 438280,
+      "sha256": "3ff38563dcc4ab9e49afbdfb5a5da1646f413932ebb2c7e5048142056f832399",
+      "bundle": "comics-4"
+    },
     "assets/comics/12-cover-893b78c25b06.webp": {
       "bytes": 84240,
       "sha256": "893b78c25b06f4f53ca67aa173b158003cda011b6963d63064dcbfe8221e930a",
@@ -2922,8 +2942,8 @@
       "bundle": "library"
     },
     "data/comics/catalog.json": {
-      "bytes": 141673,
-      "sha256": "7dcde1f6c9e247fc0f85cbb56e4422c3e848d585ebbe9aed9fdf12fad5915472",
+      "bytes": 142912,
+      "sha256": "f7d5d112ffe06aab2fd652bf1794c4d6946df92cbe1e5a6df9ea586bbf53b2f0",
       "bundle": "library"
     },
     "data/library/01-russian.json": {
@@ -2975,6 +2995,6 @@
     "comics-1": "feb1fe9cdbe8e8d3ab4024488cf819752924d147",
     "comics-2": "b33766455880aad940182b07d58bfe19126211cb",
     "comics-3": "e9d705cf4498b43bb2c5c48c8491ec4db1f07057",
-    "comics-4": "0a13602222b7b175f99aa6064e0d26f4bf3da06f"
+    "comics-4": "29efb43320853cba1b080292a283423374de4766"
   }
 }
