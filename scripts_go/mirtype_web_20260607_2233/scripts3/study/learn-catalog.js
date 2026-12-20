@@ -9,26 +9,14 @@
   let request;
 
   const titleLanguages = {
-    ko: /한국어|한국말|한글|\b(?:korean|hangeul|hangul|topik)\b/iu,
-    en: /영어|영문법|영단어|토익|토플|오픽|\b(?:english|toeic|toefl|ielts|opic|teps)\b/iu,
-    ru: /러시아어|로씨야어|русск[а-яё]*\s+язык|по-русски|\b(?:russian|torfl)\b/iu,
-    ja: /일본어|日本語|\b(?:japanese|jlpt)\b/iu,
-    zh: /중국어|표준중국어|中文|汉语|漢語|\b(?:chinese|mandarin|hsk)\b/iu,
-    es: /스페인어|에스파냐어|\b(?:spanish|español|dele)\b/iu,
-    fr: /프랑스어|불어회화|불어문법|\b(?:french|français|delf|dalf)\b/iu,
-    de: /독일어|\b(?:german|deutsch|testdaf)\b/iu,
-    it: /이탈리아어|\b(?:italian|italiano)\b/iu,
-    pt: /포르투갈어|\b(?:portuguese|português)\b/iu,
-    vi: /베트남어|\b(?:vietnamese|tiếng việt)\b/iu,
-    th: /태국어|ภาษาไทย|\bthai\b/iu
+    ko: /한국어|한국말|한글|\b(?:korean|hangul|topik)\b/i,
+    en: /영어|영문법|영단어|\b(?:english|toeic|toefl|ielts|opic)\b/i,
+    ru: /러시아어|русск[а-яё]* язык|по-русски|\b(?:russian|torfl)\b/i,
+    other: /일본어|중국어|스페인어|프랑스어|독일어|이탈리아어|포르투갈어|베트남어|태국어|\b(?:japanese|chinese|spanish|french|german|italian|portuguese|vietnamese|thai)\b/i
   };
 
   function bookTitleMatchesLearningLanguage(title, language) {
-    // The catalog classification can describe the audience or the edition language.
-    // Require an unambiguous teaching language in the title before recommending it.
-    const subject = title.normalize("NFKC")
-      .replace(/\bfor\s+(?:native\s+)?[a-z]+\s+(?:speakers|readers|learners)\b/giu, " ")
-      .replace(/\b[a-z]+\s+(?:edition|version|translation)\b/giu, " ");
+    const subject = title.replace(/\bfor [a-z]+ speakers\b|\b[a-z]+ (?:edition|version|translation)\b/gi, " ");
     const languages = Object.entries(titleLanguages).filter(([, pattern]) => pattern.test(subject));
     return languages.length === 1 && languages[0][0] === language;
   }
