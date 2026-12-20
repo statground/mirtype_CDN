@@ -3449,6 +3449,154 @@
         "width": 520,
         "height": 416
       }
+    },
+    {
+      "number": 112,
+      "title": "용기 내어 러시아어로 인사했다",
+      "russianTitle": "Я набрался смелости и заговорил по-русски",
+      "englishTitle": "Finding the Courage to Speak Russian",
+      "koreanSummary": "토요일 퇴근길, 불빛 축제를 보던 주인공은 러시아어를 듣고 용기를 내어 말을 건다. 함께 연습해도 된다는 대답을 듣고 ‘아주 춥다’를 러시아어로 어떻게 말하는지도 배운다.",
+      "russianSummary": "По дороге с работы герой слышит русскую речь среди праздничных огней и решается поздороваться. Новые знакомые соглашаются помочь ему с практикой и подсказывают, как сказать «очень холодно».",
+      "category": "learning-russian",
+      "subcategory": "lessons-and-practice",
+      "korean": {
+        "file": "112-ko-d59c92c80332.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "112-cover-ko-852d58438ba6.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "112-ru-89201863f8a5.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "112-cover-344403bfb73a.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 113,
+      "title": "내 러시아 이름은 안드레이",
+      "russianTitle": "Моё русское имя — Андрей",
+      "englishTitle": "My Russian Name Is Andrei",
+      "koreanSummary": "친구가 자기 한국 이름은 혜리라고 소개한다. 러시아 이름을 생각해 본 적 없던 주인공은 친구들의 제안으로 안드레이라는 이름을 얻는다.",
+      "russianSummary": "Подруга представляется своим корейским именем Хери. Герой ещё не думал о русском имени, и друзья предлагают ему имя Андрей.",
+      "category": "language-and-culture",
+      "korean": {
+        "file": "113-ko-d1f08c5d27ef.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "113-cover-ko-a22b95f08628.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "113-ru-85e393a1e038.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "113-cover-f026103dea23.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 114,
+      "title": "시베리아 타타르 민담 〈지주와 일꾼〉",
+      "russianTitle": "Сказка сибирских татар «Помещик и батрак»",
+      "englishTitle": "The Landowner and the Farmhand",
+      "koreanSummary": "약속한 백 루블이 아까운 지주는 일꾼에게 곤란한 일을 차례로 시킨다. 일꾼이 곰과 숲의 요괴 슈랄레를 데려오고 곡식 창고의 고양이까지 찾아내자, 지주는 결국 품삯을 내준다.",
+      "russianSummary": "Скупой помещик не хочет платить обещанные сто рублей и даёт батраку одно трудное поручение за другим. Тот приводит медведя, ловит лесного духа Шурале и находит в амбаре кота. В конце концов помещик платит.",
+      "category": "poetry-and-folktales",
+      "subcategory": "siberian-tatar-folktales",
+      "korean": {
+        "file": "114-ko-0c56f82dd6b3.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "114-cover-ko-9ddbd05e267c.webp",
+        "width": 520,
+        "height": 520
+      },
+      "russian": {
+        "file": "114-ru-e1f247171cf2.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "114-cover-9917ec89426d.webp",
+        "width": 520,
+        "height": 520
+      }
+    },
+    {
+      "number": 115,
+      "title": "고려대에서 울려 퍼진 네크라소프의 시",
+      "russianTitle": "Стихи Некрасова в Университете Корё",
+      "englishTitle": "Nekrasov’s Poetry at Korea University",
+      "koreanSummary": "만화 속 고려대 학생총회에서 한 학생이 시의 두 구절을 낭송한다. 주인공은 그 구절이 19세기 러시아 시인 니콜라이 네크라소프의 작품에서 나왔다는 사실을 알아차린다.",
+      "russianSummary": "На студенческом собрании в Университете Корё звучат две строки стихотворения. Герой узнаёт в них стихи Николая Некрасова, русского поэта XIX века.",
+      "category": "poetry-and-folktales",
+      "subcategory": "poetry",
+      "korean": {
+        "file": "115-ko-6d7eb77380e3.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "115-cover-ko-cca2c971aefa.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "115-ru-9626947e191f.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "115-cover-fb134832c195.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 116,
+      "title": "이반 4세와 영조, 두 왕과 두 아들",
+      "russianTitle": "Иван Грозный и Ёнджо: два правителя и два сына",
+      "englishTitle": "Ivan the Terrible and Yeongjo: Two Rulers and Two Sons",
+      "koreanSummary": "이반 4세와 아들의 죽음을 둘러싼 이야기를 들은 주인공은 조선의 영조와 사도세자를 떠올린다. 두 왕의 개혁과 비극적인 가족사를 나란히 살펴본다.",
+      "russianSummary": "История об Иване Грозном и спорных обстоятельствах смерти его сына напоминает герою о короле Чосона Ёнджо и наследном принце Садо. Комикс сопоставляет реформы двух правителей и трагедии в их семьях.",
+      "category": "discovering-russia",
+      "korean": {
+        "file": "116-ko-57940c9d47f1.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "116-cover-ko-d3b1b53d3e53.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "116-ru-678d6fd9a9f6.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "116-cover-b091280ded0f.webp",
+        "width": 520,
+        "height": 416
+      }
     }
   ],
   "englishTitle": "A Shy Korean Meets Russia"
