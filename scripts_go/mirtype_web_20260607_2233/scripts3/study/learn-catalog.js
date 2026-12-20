@@ -8,6 +8,31 @@
   let active;
   let request;
 
+  const titleLanguages = {
+    ko: /한국어|한국말|한글|\b(?:korean|hangeul|hangul|topik)\b/iu,
+    en: /영어|영문법|영단어|토익|토플|오픽|\b(?:english|toeic|toefl|ielts|opic|teps)\b/iu,
+    ru: /러시아어|로씨야어|русск[а-яё]*\s+язык|по-русски|\b(?:russian|torfl)\b/iu,
+    ja: /일본어|日本語|\b(?:japanese|jlpt)\b/iu,
+    zh: /중국어|표준중국어|中文|汉语|漢語|\b(?:chinese|mandarin|hsk)\b/iu,
+    es: /스페인어|에스파냐어|\b(?:spanish|español|dele)\b/iu,
+    fr: /프랑스어|불어회화|불어문법|\b(?:french|français|delf|dalf)\b/iu,
+    de: /독일어|\b(?:german|deutsch|testdaf)\b/iu,
+    it: /이탈리아어|\b(?:italian|italiano)\b/iu,
+    pt: /포르투갈어|\b(?:portuguese|português)\b/iu,
+    vi: /베트남어|\b(?:vietnamese|tiếng việt)\b/iu,
+    th: /태국어|ภาษาไทย|\bthai\b/iu
+  };
+
+  function bookTitleMatchesLearningLanguage(title, language) {
+    // The catalog classification can describe the audience or the edition language.
+    // Require an unambiguous teaching language in the title before recommending it.
+    const subject = title.normalize("NFKC")
+      .replace(/\bfor\s+(?:native\s+)?[a-z]+\s+(?:speakers|readers|learners)\b/giu, " ")
+      .replace(/\b[a-z]+\s+(?:edition|version|translation)\b/giu, " ");
+    const languages = Object.entries(titleLanguages).filter(([, pattern]) => pattern.test(subject));
+    return languages.length === 1 && languages[0][0] === language;
+  }
+
   function catalogCards(data, kind, language) {
     if (!Number.isFinite(data?.Total) || data.LanguageCode !== language ||
         (data.Total > 0 && !Array.isArray(data.Items))) {
@@ -18,8 +43,9 @@
     const seen = new Set();
     const prefix = "/" + kind + "/" + language + "/";
     for (const item of data.Items || []) {
-      if (item.TargetLanguageCode !== language || !item.Title || !item.DetailURL) continue;
-      if (kind === "books" && (!item.VisibilityKnown || !item.Discoverable || !item.DetailAccessible)) continue;
+      if (item.TargetLanguageCode !== language || typeof item.Title !== "string" || !item.Title.trim() || !item.DetailURL) continue;
+      if (kind === "books" && (!item.VisibilityKnown || !item.Discoverable || !item.DetailAccessible ||
+          !bookTitleMatchesLearningLanguage(item.Title, language))) continue;
       const link = new URL(item.DetailURL, location.origin);
       if (link.origin !== location.origin || !link.pathname.startsWith(prefix) ||
           link.pathname === prefix || seen.has(link.pathname)) continue;
@@ -111,7 +137,7 @@
       const data = payload[kind];
       const cards = catalogCards(data, kind, language);
       if (!signal.aborted) {
-        setState(lane, cards.length ? "ready" : data.Total === 0 ? "empty" : "unavailable", cards);
+        setState(lane, cards.length ? "ready" : data.Total === 0 || kind === "books" ? "empty" : "unavailable", cards);
       }
     } catch {
       if (!signal.aborted) setState(lane, "unavailable");
