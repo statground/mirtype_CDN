@@ -3597,6 +3597,35 @@
         "width": 520,
         "height": 416
       }
+    },
+    {
+      "number": 117,
+      "title": "칼미키아의 알치기, 공기놀이를 닮았다",
+      "russianTitle": "Калмыцкие альчики и корейская игра конги",
+      "englishTitle": "Kalmyk Knucklebones and Korean Gonggi",
+      "koreanSummary": "칼미키아의 알치기를 본 주인공은 뼈를 던졌다 받는 모습에서 공기놀이를, 줄지어 놓은 뼈를 맞히는 모습에서 비석치기를 떠올린다.",
+      "russianSummary": "Герой смотрит, как в Калмыкии подбрасывают и сбивают альчики, и вспоминает корейские игры конги и писокчхиги.",
+      "category": "language-and-culture",
+      "korean": {
+        "file": "117-ko-b489f57b044f.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "117-cover-ko-bc621c60dd4b.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "117-ru-df38a674e927.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "117-cover-8548d8426af8.webp",
+        "width": 520,
+        "height": 416
+      }
     }
   ],
   "englishTitle": "A Shy Korean Meets Russia"
