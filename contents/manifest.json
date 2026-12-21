@@ -3063,8 +3063,8 @@
     },
     "data/comics/catalog.json": {
       "bundle": "library",
-      "bytes": 153587,
-      "sha256": "a0f4290a2e0b08b3643f1a55bad48396a68e49bc53904cc8323bbedd15c8b8f4"
+      "bytes": 153831,
+      "sha256": "00fa159f13927ef8e393f706ca15fbf28469ec4ff2948c407164c72e6a68ea1b"
     },
     "data/library/01-russian.json": {
       "bytes": 336624,
