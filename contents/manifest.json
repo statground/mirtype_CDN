@@ -3097,42 +3097,42 @@
       "bundle": "library"
     },
     "assets/comics/118-cover-f9fddcdda9e3.webp": {
-      "bundle": "comics-5",
+      "bundle": "comics-4",
       "bytes": 97010,
       "sha256": "f9fddcdda9e3e6ab6efe1e509f67c2cf61d913eb525af6bbc4f975f044fc9b7c"
     },
     "assets/comics/118-cover-ko-1f66abb31e8f.webp": {
-      "bundle": "comics-5",
+      "bundle": "comics-4",
       "bytes": 98124,
       "sha256": "1f66abb31e8f1db03ca200eb8adc95ec5fc0be061186a44f229c44d00dabe86a"
     },
     "assets/comics/118-ko-f6963f14234d.webp": {
-      "bundle": "comics-5",
+      "bundle": "comics-4",
       "bytes": 431746,
       "sha256": "f6963f14234dea2765d9a100738309b78c0e08502a27756e0cc3ffcb73ede0f5"
     },
     "assets/comics/118-ru-4770ed3fd827.webp": {
-      "bundle": "comics-5",
+      "bundle": "comics-4",
       "bytes": 441974,
       "sha256": "4770ed3fd8274182ddd6f38f18dddaea66cbb02ffaec739b000795919116e465"
     },
     "assets/comics/119-cover-32961bc5c796.webp": {
-      "bundle": "comics-5",
+      "bundle": "comics-4",
       "bytes": 97578,
       "sha256": "32961bc5c7965f52bbdf40f579a091e44cf725fc38154b6c964a353e4ae4f929"
     },
     "assets/comics/119-cover-ko-71c782dcd49b.webp": {
-      "bundle": "comics-5",
+      "bundle": "comics-4",
       "bytes": 96842,
       "sha256": "71c782dcd49b6047e1f7145c16178156e9bd4f2f35a7d2ac8ee885a0bfe1237a"
     },
     "assets/comics/119-ko-d17cc99d5682.webp": {
-      "bundle": "comics-5",
+      "bundle": "comics-4",
       "bytes": 417278,
       "sha256": "d17cc99d5682aabfd9c320826b90c0f42f5fb018b1f855cb52d99c5fbf905805"
     },
     "assets/comics/119-ru-e67f11ccb321.webp": {
-      "bundle": "comics-5",
+      "bundle": "comics-4",
       "bytes": 412770,
       "sha256": "e67f11ccb32165b81c4c1131d6b8bb3bbb87c9eacbbbe7f6d603f73e6f3a8265"
     }
@@ -3155,7 +3155,6 @@
     "comics-1": "feb1fe9cdbe8e8d3ab4024488cf819752924d147",
     "comics-2": "b33766455880aad940182b07d58bfe19126211cb",
     "comics-3": "e9d705cf4498b43bb2c5c48c8491ec4db1f07057",
-    "comics-4": "a30cba19d314e605f7addb6da483aa1245bf90a2",
-    "comics-5": "963bf89e26a76e834fa0c673287e317e9ee818c4"
+    "comics-4": "35a77e119102ac43d42fbecc5ca2b493304d1107"
   }
 }
