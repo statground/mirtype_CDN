@@ -137,26 +137,37 @@
       "category": "meetings-and-daily-life",
       "subcategory": "friendship",
       "russian": {
-        "file": "1-ru-4510cdb3a80e.webp",
+        "file": "1-ru-8140e22fd995.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "1-cover-0334a3dae22e.webp",
+        "file": "1-cover-df95b153d487.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "1-ko-366713073222.webp",
+        "file": "1-ko-33c8971adbc5.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "1-cover-ko-512b436d2416.webp",
+        "file": "1-cover-ko-d9a763ab0832.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Russians don't smile?"
+      "englishTitle": "Don’t Russians Smile?",
+      "englishSummary": "A shy Korean expects a solemn first meeting, then finds himself welcomed with broad smiles.",
+      "english": {
+        "file": "1-en-fc66f450e68a.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "1-cover-en-4a5ae2f5962f.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 2,
@@ -167,26 +178,37 @@
       "category": "discovering-russia",
       "subcategory": "",
       "russian": {
-        "file": "2-ru-28c1ba190bdc.webp",
+        "file": "2-ru-740bf8b1e59c.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "2-cover-40a183017222.webp",
+        "file": "2-cover-1a4687c19e89.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "2-ko-00e54c46a53b.webp",
+        "file": "2-ko-5b58c2fd5ff6.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "2-cover-ko-c2e277eb4699.webp",
+        "file": "2-cover-ko-62e316ec571b.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Do only Slavs live in Russia?"
+      "englishTitle": "Are Slavs the Only People in Russia?",
+      "englishSummary": "Meeting friends of different ethnicities and faiths changes what the narrator thinks he knows about Russia.",
+      "english": {
+        "file": "2-en-e37e7ad1647d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "2-cover-en-80d244daaa9e.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 3,
@@ -197,26 +219,37 @@
       "category": "learning-russian",
       "subcategory": "motivation",
       "russian": {
-        "file": "3-ru-83c14164334b.webp",
+        "file": "3-ru-1be1af5a4449.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "3-cover-167ac42e4398.webp",
+        "file": "3-cover-115c172e54b2.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "3-ko-6717442bf9cb.webp",
+        "file": "3-ko-c8694b0050bf.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "3-cover-ko-dc8405c4bdea.webp",
+        "file": "3-cover-ko-2aa7df8c5d59.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Russian opens up a new world"
+      "englishTitle": "Russian Opens Up a New World",
+      "englishSummary": "Learning Russian introduces the narrator to Cheburashka, Pushkin, new films, and new friends.",
+      "english": {
+        "file": "3-en-70c60c981147.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "3-cover-en-171d43eb6477.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 4,
@@ -227,26 +260,37 @@
       "category": "food",
       "subcategory": "",
       "russian": {
-        "file": "4-ru-b525a456a1d6.webp",
+        "file": "4-ru-f72077cdb67a.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "4-cover-c24156a2cb6b.webp",
+        "file": "4-cover-75d735030e50.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "4-ko-6d3a3c8e1bfe.webp",
+        "file": "4-ko-66a6c06fb101.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "4-cover-ko-b08b4988e5b6.webp",
+        "file": "4-cover-ko-8b1611d244a4.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Napoleon cake: what a sweet surprise!"
+      "englishTitle": "Napoleon Cake: Now That’s Sweet!",
+      "englishSummary": "A first bite of layered Napoleon cake in Seoul’s Russian neighborhood comes with a surprisingly sweet kick.",
+      "english": {
+        "file": "4-en-2669b7d94b55.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "4-cover-en-df88a49b26b9.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 5,
@@ -257,26 +301,37 @@
       "category": "food",
       "subcategory": "",
       "russian": {
-        "file": "5-ru-2044503b8cbb.webp",
+        "file": "5-ru-a8d4e1c4f743.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "5-cover-a3df8a1a2f7f.webp",
+        "file": "5-cover-9d0df80fb94d.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "5-ko-b38c6c366cfc.webp",
+        "file": "5-ko-4e0f33acc982.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "5-cover-ko-5e1229be9b78.webp",
+        "file": "5-cover-ko-93c814ef743f.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Red borscht: an unexpected delight"
+      "englishTitle": "Red Borscht Took Me by Surprise",
+      "englishSummary": "A tentative spoonful of bright red borscht turns an unfamiliar dish into a new favorite.",
+      "english": {
+        "file": "5-en-ef1d07436749.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "5-cover-en-951a5900876d.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 6,
@@ -287,26 +342,37 @@
       "category": "film-and-video",
       "subcategory": "",
       "russian": {
-        "file": "6-ru-0032bed7ffc2.webp",
+        "file": "6-ru-b8f06be2dec5.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "6-cover-a2a17130212b.webp",
+        "file": "6-cover-f6096d49113a.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "6-ko-448eab3454a8.webp",
+        "file": "6-ko-4d1808e4713a.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "6-cover-ko-540a2618816b.webp",
+        "file": "6-cover-ko-d9efa1f0d3a2.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Brother, The Voroshilov Sharpshooter, and Leviathan — is Russia really like the movies?"
+      "englishTitle": "Brother, Voroshilov Sharpshooter and Leviathan — Is Russia Really Like the Movies?",
+      "englishSummary": "Three Russian films leave the narrator with big questions and a friend’s advice to keep watching.",
+      "english": {
+        "file": "6-en-755d780bf8a6.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "6-cover-en-ae39557d0b62.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 7,
@@ -317,26 +383,37 @@
       "category": "film-and-video",
       "subcategory": "",
       "russian": {
-        "file": "7-ru-d49fa42d7328.webp",
+        "file": "7-ru-c50b8ede864c.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "7-cover-17e536ffd715.webp",
+        "file": "7-cover-13b7905d4448.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "7-ko-7323b55a517b.webp",
+        "file": "7-ko-da6056ef210f.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "7-cover-ko-b154c28517e4.webp",
+        "file": "7-cover-ko-723e580f5ebc.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Piter FM and Kto Kuda — how I became a fan"
+      "englishTitle": "Peter FM and Kto Kuda — How I Became a Fan of Russian Shows and Films",
+      "englishSummary": "The narrator starts watching Russian shows and films to learn about the country and ends up hooked.",
+      "english": {
+        "file": "7-en-b8b32db7c176.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "7-cover-en-fe6bdc79672c.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 8,
@@ -347,26 +424,37 @@
       "category": "language-and-culture",
       "subcategory": "",
       "russian": {
-        "file": "8-ru-04cefb52b582.webp",
+        "file": "8-ru-6fdb34b29121.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "8-cover-8ec6aebf3d88.webp",
+        "file": "8-cover-286865d74dab.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "8-ko-2908176eb581.webp",
+        "file": "8-ko-b37081a67a26.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "8-cover-ko-122e0e47bf6e.webp",
+        "file": "8-cover-ko-c2a7c0d787f0.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "I only wanted to watch a movie"
+      "englishTitle": "I Just Wanted to Watch a Movie",
+      "englishSummary": "Looking for help watching a Russian film, the narrator discovers he misunderstood the group’s rules about private messages.",
+      "english": {
+        "file": "8-en-3b04ddd24253.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "8-cover-en-ff7dc5c1ddef.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 9,
@@ -377,26 +465,37 @@
       "category": "language-and-culture",
       "subcategory": "",
       "russian": {
-        "file": "9-ru-9b24f38b2f89.webp",
+        "file": "9-ru-f8a5efadda50.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "9-cover-cef4ab49a62c.webp",
+        "file": "9-cover-eb35758f2eb6.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "9-ko-5c8325137748.webp",
+        "file": "9-ko-2ad7a6bfff30.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "9-cover-ko-4e883e96b886.webp",
+        "file": "9-cover-ko-70ffbca0988e.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "A friend's advice left me in a cold sweat"
+      "englishTitle": "A Friend’s Advice Left Me in a Cold Sweat",
+      "englishSummary": "A friend points out how a remark might sound rude, and a flurry of apologies gives way to understanding.",
+      "english": {
+        "file": "9-en-9d8c26942c3a.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "9-cover-en-4f2bb73736a4.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 10,
@@ -407,26 +506,37 @@
       "category": "language-and-culture",
       "subcategory": "",
       "russian": {
-        "file": "10-ru-a767e7f34a37.webp",
-        "width": 1403,
-        "height": 1121
+        "file": "10-ru-9cec94d6cd7e.webp",
+        "width": 1402,
+        "height": 1122
       },
       "cover": {
-        "file": "10-cover-4abf44f09ffb.webp",
+        "file": "10-cover-6bd1cfb1a059.webp",
         "width": 520,
-        "height": 415
+        "height": 416
       },
       "korean": {
-        "file": "10-ko-20a813d41e10.webp",
-        "width": 1403,
-        "height": 1121
+        "file": "10-ko-cd6cdfbee5fa.webp",
+        "width": 1402,
+        "height": 1122
       },
       "koreanCover": {
-        "file": "10-cover-ko-5e09084bac62.webp",
+        "file": "10-cover-ko-43ab34ad1729.webp",
         "width": 520,
-        "height": 415
+        "height": 416
       },
-      "englishTitle": "The Chungcheong way of speaking survives translation"
+      "englishTitle": "My Chungcheong Way of Talking Survives Translation",
+      "englishSummary": "Even in Russian, the narrator’s habit of speaking indirectly leaves his friend asking what he means.",
+      "english": {
+        "file": "10-en-1af372b23f34.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "10-cover-en-368da09b1149.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 11,
@@ -437,26 +547,37 @@
       "category": "meetings-and-daily-life",
       "subcategory": "seoul-walks",
       "russian": {
-        "file": "11-ru-cad542ff249d.webp",
+        "file": "11-ru-92f67de53618.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "11-cover-ca4c83bc6bd0.webp",
+        "file": "11-cover-5fc5049cf61a.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "11-ko-becd6939c08d.webp",
+        "file": "11-ko-b69264561aa5.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "11-cover-ko-5a94a8a4d059.webp",
+        "file": "11-cover-ko-04f09eec4097.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Gangnam Style — dancing with friends"
+      "englishTitle": "“Gangnam Style” — Doing the Horse Dance with Friends",
+      "englishSummary": "A skeptical narrator gives in to his Russian friends’ enthusiasm and joins them in the horse dance.",
+      "english": {
+        "file": "11-en-0c54cd18ab3e.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "11-cover-en-26e895b13fe2.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 12,
@@ -467,26 +588,37 @@
       "category": "meetings-and-daily-life",
       "subcategory": "friendship",
       "russian": {
-        "file": "12-ru-95b4945e2df6.webp",
+        "file": "12-ru-bddac58959b5.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "12-cover-893b78c25b06.webp",
+        "file": "12-cover-e5c9c35a24f2.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "12-ko-c47bc12af100.webp",
+        "file": "12-ko-d64934df531f.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "12-cover-ko-64e903fbc8f0.webp",
+        "file": "12-cover-ko-07a35eef23fb.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "RussianDose — words of thanks warmer than coffee"
+      "englishTitle": "RussianDose — A Thank-You Warmer Than Coffee",
+      "englishSummary": "A failed attempt to buy the people behind RussianDose a coffee leads to a kind exchange of messages.",
+      "english": {
+        "file": "12-en-159221e764ba.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "12-cover-en-e02625564f6a.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 13,
@@ -497,26 +629,37 @@
       "category": "language-and-culture",
       "subcategory": "",
       "russian": {
-        "file": "13-ru-0f069b98da01.webp",
+        "file": "13-ru-a14cf60360b1.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "13-cover-1e7c7832e321.webp",
+        "file": "13-cover-847a47efac4d.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "13-ko-fd428ab6ecca.webp",
+        "file": "13-ko-e4c339f388f2.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "13-cover-ko-30856cec9324.webp",
+        "file": "13-cover-ko-c186084ee091.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "My second Russian friend?"
+      "englishTitle": "My Second Russian?",
+      "englishSummary": "A nickname for the second Russian friend the narrator met turns out to carry an unintended meaning.",
+      "english": {
+        "file": "13-en-543cf0ed9438.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "13-cover-en-b5374822c77f.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 14,
@@ -527,26 +670,37 @@
       "category": "learning-russian",
       "subcategory": "motivation",
       "russian": {
-        "file": "14-ru-fd4e6a0428fa.webp",
+        "file": "14-ru-51458d5307f1.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "14-cover-0f59fc46bad9.webp",
+        "file": "14-cover-e6fddbea4707.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "14-ko-78efae3d6ebf.webp",
+        "file": "14-ko-c4104393e448.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "14-cover-ko-6540adc995be.webp",
+        "file": "14-cover-ko-7211d93da8d9.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "The important thing is not to give up"
+      "englishTitle": "What Matters Is Not Giving Up",
+      "englishSummary": "A quiet friend offers a few words of encouragement when progress in Russian feels out of reach.",
+      "english": {
+        "file": "14-en-17441662e5ea.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "14-cover-en-0629fa964f69.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 15,
@@ -557,26 +711,37 @@
       "category": "learning-russian",
       "subcategory": "mistakes-and-discoveries",
       "russian": {
-        "file": "15-ru-c2be5fb45b81.webp",
+        "file": "15-ru-591af2455ab8.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "15-cover-0c45fd50692d.webp",
+        "file": "15-cover-b3f785e7143e.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "15-ko-2410bb2ffcac.webp",
+        "file": "15-ko-774aa4e142f2.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "15-cover-ko-26dfc826ba71.webp",
+        "file": "15-cover-ko-a66c1740476f.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "I am a toilet"
+      "englishTitle": "I’m a Toilet",
+      "englishSummary": "One wrong Russian sentence turns a trip to the restroom into a new nickname.",
+      "english": {
+        "file": "15-en-0c1544214693.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "15-cover-en-ce85e0c33e02.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 16,
@@ -587,26 +752,37 @@
       "category": "learning-russian",
       "subcategory": "lessons-and-practice",
       "russian": {
-        "file": "16-ru-608328fc5316.webp",
+        "file": "16-ru-b3d9711f8134.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "16-cover-ba8cac9e9367.webp",
+        "file": "16-cover-68fed8c76bf9.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "16-ko-c4d64cc625cb.webp",
+        "file": "16-ko-7391109bf26f.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "16-cover-ko-07dc16bff5b9.webp",
+        "file": "16-cover-ko-d67a4c9e6f1e.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "The hurdle of Russian cursive"
+      "englishTitle": "Up Against Russian Cursive",
+      "englishSummary": "Borrowing class notes seems like a good idea until the narrator sees them written in Russian cursive.",
+      "english": {
+        "file": "16-en-ff4aece2feba.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "16-cover-en-36843359298f.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 17,
@@ -617,26 +793,37 @@
       "category": "language-and-culture",
       "subcategory": "",
       "russian": {
-        "file": "17-ru-b18c36b58a5d.webp",
+        "file": "17-ru-2b3ae666bb18.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "17-cover-c8856d39ace6.webp",
+        "file": "17-cover-5d387a7274d6.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "17-ko-378bc4493471.webp",
+        "file": "17-ko-b4733612cfd8.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "17-cover-ko-2b6f68057757.webp",
+        "file": "17-cover-ko-d53cf4caf963.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Why do you keep apologizing?"
+      "englishTitle": "Why Do You Keep Apologizing?",
+      "englishSummary": "A Russian friend asks why every question starts with an apology, prompting the narrator to rethink a habit.",
+      "english": {
+        "file": "17-en-b835c0173d01.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "17-cover-en-2b74757123ee.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 18,
@@ -647,26 +834,37 @@
       "category": "meetings-and-daily-life",
       "subcategory": "friendship",
       "russian": {
-        "file": "18-ru-e09daa868f50.webp",
+        "file": "18-ru-c1a6a599442d.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "18-cover-f2a29e9292df.webp",
+        "file": "18-cover-21f6e5043646.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "18-ko-214cf713d3c1.webp",
+        "file": "18-ko-03b60d043a2d.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "18-cover-ko-fa1c945adf9b.webp",
+        "file": "18-cover-ko-3667e8fb7158.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Every sneeze gets a “Будь здоров!”"
+      "englishTitle": "Every Sneeze Gets a “Будь здоров!”",
+      "englishSummary": "A friend has a Russian blessing for every sneeze, and the air conditioner keeps giving her reasons to say it.",
+      "english": {
+        "file": "18-en-58bc4f2cc296.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "18-cover-en-faf4f92d6fe9.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 19,
@@ -677,26 +875,37 @@
       "category": "learning-russian",
       "subcategory": "mistakes-and-discoveries",
       "russian": {
-        "file": "19-ru-788f98822f53.webp",
+        "file": "19-ru-2a8e4659bc94.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "19-cover-07e750d8e129.webp",
+        "file": "19-cover-346940d878e8.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "19-ko-b29d9277e914.webp",
+        "file": "19-ko-9f20b3fac498.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "19-cover-ko-505c1374f18b.webp",
+        "file": "19-cover-ko-2be6f7f36f3a.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Russian slipped out at work"
+      "englishTitle": "When Russian Slipped Out at Work",
+      "englishSummary": "A busy day at work catches the narrator replying to a Korean colleague in Russian.",
+      "english": {
+        "file": "19-en-c07f849a63bb.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "19-cover-en-3cb6f61b8e07.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 20,
@@ -707,26 +916,37 @@
       "category": "meetings-and-daily-life",
       "subcategory": "friendship",
       "russian": {
-        "file": "20-ru-4b81ba6c2314.webp",
+        "file": "20-ru-a1aa1857e73d.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "20-cover-9e335b9fee48.webp",
+        "file": "20-cover-c35ff15e4870.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "20-ko-2de9bab9b50c.webp",
+        "file": "20-ko-7d0b3278386c.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "20-cover-ko-e79629a246fd.webp",
+        "file": "20-cover-ko-856c2d7a023e.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Meeting a Russian on the subway"
+      "englishTitle": "Meeting a Russian on the Subway",
+      "englishSummary": "The narrator works up the courage to greet someone in Russian on the subway and receives a warm reply.",
+      "english": {
+        "file": "20-en-837af2b353b8.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "20-cover-en-4b1239ecaf07.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 21,
@@ -737,26 +957,37 @@
       "category": "learning-russian",
       "subcategory": "mistakes-and-discoveries",
       "russian": {
-        "file": "21-ru-079a296c0335.webp",
+        "file": "21-ru-f07d86c72e4e.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "21-cover-b7fe58db0db5.webp",
+        "file": "21-cover-d934c357a1a1.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "21-ko-e46a89e94ff6.webp",
+        "file": "21-ko-e50e889b1a6e.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "21-cover-ko-891f0331a312.webp",
+        "file": "21-cover-ko-5f911f3ca26e.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Russian slang a friend taught me"
+      "englishTitle": "Russian Slang I Learned from a Friend",
+      "englishSummary": "Testing slang in class teaches the narrator that knowing when to use it matters as much as knowing what it means.",
+      "english": {
+        "file": "21-en-9de1db79ea6f.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "21-cover-en-fb1f9acfe3b1.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 22,
@@ -767,26 +998,37 @@
       "category": "discovering-russia",
       "subcategory": "",
       "russian": {
-        "file": "22-ru-eeddf32c7701.webp",
+        "file": "22-ru-f96dd0f8a981.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "22-cover-7b459406055d.webp",
+        "file": "22-cover-93a6bd0aa6de.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "22-ko-d9f17c39e86b.webp",
+        "file": "22-ko-269bf42ac89b.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "22-cover-ko-4ff44af9b808.webp",
+        "file": "22-cover-ko-2d6bd45b76dc.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "A greeting in Kalmyk"
+      "englishTitle": "A Greeting in Kalmyk",
+      "englishSummary": "Curious about his teacher’s home, the narrator learns a Kalmyk greeting that finds its way to her mother.",
+      "english": {
+        "file": "22-en-25d8656ea99f.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "22-cover-en-fd1c91ccf41c.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 23,
@@ -797,26 +1039,37 @@
       "category": "discovering-russia",
       "subcategory": "",
       "russian": {
-        "file": "23-ru-487e91217d7d.webp",
+        "file": "23-ru-c8c91c3a9ca2.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "23-cover-bb7739f879e8.webp",
+        "file": "23-cover-6888f4c89291.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "23-ko-bcda9995a40a.webp",
+        "file": "23-ko-7b5f1c971a12.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "23-cover-ko-734a719a40d0.webp",
+        "file": "23-cover-ko-b5f65989b199.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "A day captivated by Kalmykia"
+      "englishTitle": "A Day Captivated by Kalmykia",
+      "englishSummary": "A lesson about Kalmykia leads to one video, then another, and an entire day of discovery.",
+      "english": {
+        "file": "23-en-89b4902ff95f.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "23-cover-en-d757496827eb.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 24,
@@ -827,26 +1080,37 @@
       "category": "language-and-culture",
       "subcategory": "",
       "russian": {
-        "file": "24-ru-59dd75cd922a.webp",
+        "file": "24-ru-c729b0ac1bb8.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "24-cover-f18b1ed4d7d8.webp",
+        "file": "24-cover-fc76dbfefb26.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "24-ko-becb94eb646e.webp",
+        "file": "24-ko-e0d0bd2f09bf.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "24-cover-ko-b2595af8b71f.webp",
+        "file": "24-cover-ko-f3c1eff12ff3.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Can you call a friend “darling”?"
+      "englishTitle": "Can I Call a Friend “Darling”?",
+      "englishSummary": "Friendly greetings in different languages raise a tricky question about how affectionate a word sounds.",
+      "english": {
+        "file": "24-en-cc0a8cc2cdf3.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "24-cover-en-6ce0f0edb380.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 25,
@@ -857,26 +1121,37 @@
       "category": "learning-russian",
       "subcategory": "mistakes-and-discoveries",
       "russian": {
-        "file": "25-ru-9a84d8d1b574.webp",
+        "file": "25-ru-82bb0b91ce17.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "25-cover-a7ee90ca275c.webp",
+        "file": "25-cover-cb13e72062ac.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "25-ko-85f196f24051.webp",
+        "file": "25-ko-f87d71d67f6d.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "25-cover-ko-cee7c486e929.webp",
+        "file": "25-cover-ko-7ed4cbb65ab0.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Slow Russian on YouTube — the unexpected trap of repeating after someone"
+      "englishTitle": "Slow Russian on YouTube — The Unexpected Pitfall of Repeating Along",
+      "englishSummary": "Repeating sentences from Slow Russian helps the narrator practice, until he realizes he has copied the feminine forms too.",
+      "english": {
+        "file": "25-en-5aa3ea483cca.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "25-cover-en-f541896e48db.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 26,
@@ -887,26 +1162,37 @@
       "category": "food",
       "subcategory": "",
       "russian": {
-        "file": "26-ru-734df1d0e6fe.webp",
+        "file": "26-ru-0ef9c62acb44.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "26-cover-454cd5f69981.webp",
+        "file": "26-cover-6894f2ad3b66.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "26-ko-bdccac2c4ec0.webp",
+        "file": "26-ko-951715995e15.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "26-cover-ko-370a83afc9c0.webp",
+        "file": "26-cover-ko-0749d8bf7576.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Making djomba, Kalmyk tea, myself"
+      "englishTitle": "Making My Own Jomba, a Kalmyk Tea",
+      "englishSummary": "The narrator brews his own jomba and comes away even more curious about how the tea tastes in Kalmykia.",
+      "english": {
+        "file": "26-en-3776774f071e.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "26-cover-en-95d25ba8001d.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 27,
@@ -917,26 +1203,37 @@
       "category": "language-and-culture",
       "subcategory": "",
       "russian": {
-        "file": "27-ru-7d9ca33fe569.webp",
+        "file": "27-ru-e79861b7608f.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "27-cover-68ebe6739b1a.webp",
+        "file": "27-cover-3ad90054a114.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "27-ko-9d9838ff0957.webp",
+        "file": "27-ko-e8d4eaf7eeb8.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "27-cover-ko-7305d5044357.webp",
+        "file": "27-cover-ko-5a53c76da48b.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Comfort and flirting"
+      "englishTitle": "Comforting or Flirting?",
+      "englishSummary": "A heartfelt comment meant to comfort a friend in Russian strikes another reader quite differently.",
+      "english": {
+        "file": "27-en-218f724c7a2c.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "27-cover-en-9218b1571c1e.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 28,
@@ -947,26 +1244,37 @@
       "category": "poetry-and-folktales",
       "subcategory": "russian-folktales",
       "russian": {
-        "file": "28-ru-c02eddf83b5f.webp",
+        "file": "28-ru-2ee4ba1604f8.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "28-cover-8788ff920ad9.webp",
+        "file": "28-cover-53ce57085b95.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "28-ko-59ee809ba3a3.webp",
+        "file": "28-ko-9cad24cacf94.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "28-cover-ko-a769f628ab7a.webp",
+        "file": "28-cover-ko-9fc7790985f5.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Kolobok — a Russian folktale through an adult's eyes"
+      "englishTitle": "The Russian Tale of Kolobok Through Adult Eyes",
+      "englishSummary": "Rereading Kolobok as an adult, the narrator worries about the old couple’s supper and where that little bun has been.",
+      "english": {
+        "file": "28-en-4ae49c5a983b.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "28-cover-en-c867554c96b3.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 29,
@@ -977,26 +1285,37 @@
       "category": "food",
       "subcategory": "",
       "russian": {
-        "file": "29-ru-649adc812355.webp",
+        "file": "29-ru-c7b4acdd4494.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "29-cover-aac1b7177499.webp",
+        "file": "29-cover-c2a4c14d651e.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "29-ko-324bb4d82bea.webp",
+        "file": "29-ko-877e4f511c7d.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "29-cover-ko-0692383d585a.webp",
+        "file": "29-cover-ko-39f10573a2bf.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Shine Muscat grapes in a VIP seat"
+      "englishTitle": "A VIP Seat for Shine Muscat Grapes",
+      "englishSummary": "The price of Shine Muscat grapes in Russia starts a joke about gold fertilizer and a first-class flight.",
+      "english": {
+        "file": "29-en-62a3a3456717.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "29-cover-en-58f550a10342.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 30,
@@ -1007,26 +1326,37 @@
       "category": "meetings-and-daily-life",
       "subcategory": "friendship",
       "russian": {
-        "file": "30-ru-e9b6bba8215b.webp",
+        "file": "30-ru-4734f3cb6831.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "30-cover-ca358d63d39b.webp",
+        "file": "30-cover-4f3a6bc1cc9c.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "30-ko-84827deddcc7.webp",
+        "file": "30-ko-f854b5fce0ed.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "30-cover-ko-4c7f928ad76a.webp",
+        "file": "30-cover-ko-edaf43750001.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Frozen — Elsa comes to Korea"
+      "englishTitle": "Frozen — Elsa Comes to Korea",
+      "englishSummary": "A Russian friend arrives just as the weather turns cold, so everyone jokes that Elsa brought the snow.",
+      "english": {
+        "file": "30-en-3394d2402143.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "30-cover-en-efd1f2385c49.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 31,
@@ -1037,26 +1367,37 @@
       "category": "learning-russian",
       "subcategory": "lessons-and-practice",
       "russian": {
-        "file": "31-ru-6898209adf82.webp",
+        "file": "31-ru-add995096895.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "31-cover-8b1fef53d9f1.webp",
+        "file": "31-cover-ea792652df61.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "31-ko-61f44a0fb2b8.webp",
+        "file": "31-ko-db08dc2c158d.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "31-cover-ko-811f9dce6b3a.webp",
+        "file": "31-cover-ko-ccc04dd44517.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Please speak more slowly!"
+      "englishTitle": "Please Speak Slowly!",
+      "englishSummary": "The narrator feels confident about Russian culture until friends start explaining it at full speed.",
+      "english": {
+        "file": "31-en-7b61d049e5f8.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "31-cover-en-ef04dd6fad95.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 32,
@@ -1067,26 +1408,37 @@
       "category": "meetings-and-daily-life",
       "subcategory": "seoul-walks",
       "russian": {
-        "file": "32-ru-f92f82911c9d.webp",
+        "file": "32-ru-7741350be116.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "32-cover-46cb6598d126.webp",
+        "file": "32-cover-617d834fd876.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "32-ko-a7c894edc872.webp",
+        "file": "32-ko-04a2e9a9b891.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "32-cover-ko-d6a7c8f190af.webp",
+        "file": "32-cover-ko-78b470a1196b.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "The never-ending seven-hour walk"
+      "englishTitle": "The Never-Ending Seven-Hour Walk",
+      "englishSummary": "A short walk around Seoul turns into seven hours and a lesson in what counts as a stroll.",
+      "english": {
+        "file": "32-en-8bb8c130319f.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "32-cover-en-a21a25b9d3bc.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 33,
@@ -1097,26 +1449,37 @@
       "category": "meetings-and-daily-life",
       "subcategory": "seoul-walks",
       "russian": {
-        "file": "33-ru-4f2f62b91e31.webp",
+        "file": "33-ru-32ee1ad55a2a.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "33-cover-106e1862caae.webp",
+        "file": "33-cover-c0b79e1b8e2f.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "33-ko-4ddd691f33e3.webp",
+        "file": "33-ko-b19d5b221fa1.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "33-cover-ko-2ad58a74c14a.webp",
+        "file": "33-cover-ko-65bbdc9b029f.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "What you notice when you slow down"
+      "englishTitle": "What You Notice When You Slow Down",
+      "englishSummary": "A slower walk through a familiar neighborhood reveals shops, food, and exhibitions the narrator had been passing by.",
+      "english": {
+        "file": "33-en-d3c0167f7666.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "33-cover-en-585523a5c2fd.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 34,
@@ -1127,26 +1490,37 @@
       "category": "meetings-and-daily-life",
       "subcategory": "seoul-walks",
       "russian": {
-        "file": "34-ru-17bb9008428a.webp",
+        "file": "34-ru-3e34093e1278.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "34-cover-fb704ad1e00b.webp",
+        "file": "34-cover-e46db58e3eea.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "34-ko-bbfffe98f565.webp",
+        "file": "34-ko-b0d5247b6a3a.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "34-cover-ko-3e8995d2d89c.webp",
+        "file": "34-cover-ko-863e461d0c92.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "One stop? Let's walk!"
+      "englishTitle": "One Stop? Let’s Just Walk!",
+      "englishSummary": "A Russian friend skips the subway transfer and suggests walking the single stop between two Dongdaemun stations.",
+      "english": {
+        "file": "34-en-836fa53a80c8.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "34-cover-en-5ac3276d79cf.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 35,
@@ -1157,26 +1531,37 @@
       "category": "language-and-culture",
       "subcategory": "",
       "russian": {
-        "file": "35-ru-53c6adfe3c2a.webp",
+        "file": "35-ru-a5d42d09744c.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "35-cover-b3cd38381c34.webp",
+        "file": "35-cover-0440fbece9bf.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "35-ko-e60f77e4cefa.webp",
+        "file": "35-ko-3632eea2577c.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "35-cover-ko-a2c896d21c7f.webp",
+        "file": "35-cover-ko-974a12f3fc50.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Are you coming to my house?"
+      "englishTitle": "You’re Coming to My Place?",
+      "englishSummary": "A friend sees a photo of dinner and invites herself over, leaving the narrator wondering whether she means it.",
+      "english": {
+        "file": "35-en-ebaf8cafdb0c.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "35-cover-en-fdc4e12ffcda.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 36,
@@ -1187,26 +1572,37 @@
       "category": "meetings-and-daily-life",
       "subcategory": "seoul-walks",
       "russian": {
-        "file": "36-ru-cfbfb958c625.webp",
+        "file": "36-ru-401ec5206990.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "36-cover-0ea681969709.webp",
+        "file": "36-cover-82e36de7079e.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "36-ko-9b7ad83177f5.webp",
+        "file": "36-ko-81dee7830560.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "36-cover-ko-94c7255faabc.webp",
+        "file": "36-cover-ko-e821f5c57235.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "A quiet friend dances on the subway"
+      "englishTitle": "My Quiet Friend’s Subway Dance",
+      "englishSummary": "A quiet friend hears the Seoul subway’s arrival melody and suddenly starts to dance.",
+      "english": {
+        "file": "36-en-72e7596bb0dd.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "36-cover-en-51383d112b14.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 37,
@@ -1217,26 +1613,37 @@
       "category": "food",
       "subcategory": "",
       "russian": {
-        "file": "37-ru-64927a005cff.webp",
-        "width": 1403,
-        "height": 1121
+        "file": "37-ru-1a407e17471f.webp",
+        "width": 1402,
+        "height": 1122
       },
       "cover": {
-        "file": "37-cover-721d8e1ba178.webp",
+        "file": "37-cover-34d2c1f5d521.webp",
         "width": 520,
-        "height": 415
+        "height": 416
       },
       "korean": {
-        "file": "37-ko-07513ce91f32.webp",
-        "width": 1403,
-        "height": 1121
+        "file": "37-ko-6c1021d32c6d.webp",
+        "width": 1402,
+        "height": 1122
       },
       "koreanCover": {
-        "file": "37-cover-ko-12f2edbaf390.webp",
+        "file": "37-cover-ko-c3ff1ad0e161.webp",
         "width": 520,
-        "height": 415
+        "height": 416
       },
-      "englishTitle": "Napoleon turned out to be stronger"
+      "englishTitle": "Napoleon Was Too Much for Us",
+      "englishSummary": "A friend confident she can handle Napoleon cake finds its sweetness just as dizzying as everyone else did.",
+      "english": {
+        "file": "37-en-7e6e9b4223de.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "37-cover-en-459a3b70edb0.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 38,
@@ -1247,26 +1654,37 @@
       "category": "learning-russian",
       "subcategory": "lessons-and-practice",
       "russian": {
-        "file": "38-ru-f29ca41987ea.webp",
+        "file": "38-ru-e047ca8247ba.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "38-cover-1cf936ac1a44.webp",
+        "file": "38-cover-ef8eb7329e24.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "38-ko-88fa7a61b07d.webp",
+        "file": "38-ko-a3b4d04a52e4.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "38-cover-ko-bf200853c470.webp",
+        "file": "38-cover-ko-2570cca76db4.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "My teachers are turning me into a Russian poet"
+      "englishTitle": "My Teachers Are Turning Me into a Russian Poet",
+      "englishSummary": "Russian homework gets harder until the narrator starts joking that his teachers are training him to be a poet.",
+      "english": {
+        "file": "38-en-4e371f1469df.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "38-cover-en-50cf866db924.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 39,
@@ -1277,26 +1695,37 @@
       "category": "poetry-and-folktales",
       "subcategory": "poetry",
       "russian": {
-        "file": "39-ru-1bfe200a1dbe.webp",
+        "file": "39-ru-e3d82172c51d.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "39-cover-d49b99211dd9.webp",
+        "file": "39-cover-48147c310035.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "39-ko-315fc8b7766a.webp",
+        "file": "39-ko-9134aa28db37.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "39-cover-ko-02777c5a29c8.webp",
+        "file": "39-cover-ko-eaa6df52d34b.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Yesenin's Letter to Mother — the power of the original"
+      "englishTitle": "Yesenin’s “Letter to Mother” — The Power of the Original",
+      "englishSummary": "Reading Yesenin’s poem in Russian, the narrator slowly works out its meaning and finds himself in tears.",
+      "english": {
+        "file": "39-en-8fe977c9ac85.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "39-cover-en-a9a14e572130.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 40,
@@ -1307,26 +1736,37 @@
       "category": "learning-russian",
       "subcategory": "motivation",
       "russian": {
-        "file": "40-ru-04704ea6014a.webp",
+        "file": "40-ru-25999393c3c8.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "40-cover-d046937fc6c3.webp",
+        "file": "40-cover-80fce403b2d6.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "40-ko-18b91e433e50.webp",
+        "file": "40-ko-7e76e6ced8de.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "40-cover-ko-5a54fefabdb3.webp",
+        "file": "40-cover-ko-7c022b60a61f.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "How hard my friends worked to learn Korean"
+      "englishTitle": "The Work My Friends Put into Learning Korean",
+      "englishSummary": "Hearing his Russian friends speak fluent Korean makes the narrator think about how much work went into it.",
+      "english": {
+        "file": "40-en-7d876adbb5ee.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "40-cover-en-8487abe7c7f0.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 41,
@@ -1337,26 +1777,37 @@
       "category": "poetry-and-folktales",
       "subcategory": "russian-folktales",
       "russian": {
-        "file": "41-ru-a762d2af4214.webp",
+        "file": "41-ru-0e97bfda6a3e.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "41-cover-8649f8175ecd.webp",
+        "file": "41-cover-051b8f475a7e.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "41-ko-b7b5f43b20ef.webp",
+        "file": "41-ko-e5979de95cd4.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "41-cover-ko-a5c3b1941854.webp",
+        "file": "41-cover-ko-59e1176ee73d.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Baba Yaga — do you have a stove at home?"
+      "englishTitle": "Baba Yaga of Russian Folklore — Do You Have an Oven at Home?",
+      "englishSummary": "An invitation to visit Russia turns into a question about whether there’s an oven like Baba Yaga’s at home.",
+      "english": {
+        "file": "41-en-a7511bc22d2e.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "41-cover-en-f0b2c649cd6e.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 42,
@@ -1367,26 +1818,37 @@
       "category": "learning-russian",
       "subcategory": "mistakes-and-discoveries",
       "russian": {
-        "file": "42-ru-72729df97a0c.webp",
+        "file": "42-ru-1193be7dee4b.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "42-cover-7064348221bf.webp",
+        "file": "42-cover-f6102094ebd3.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "42-ko-7be2c4141ebe.webp",
+        "file": "42-ko-10a0d208019f.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "42-cover-ko-cd7457902436.webp",
+        "file": "42-cover-ko-ce2eb4e69b51.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "I remembered “forty,” but…"
+      "englishTitle": "I Remembered “Forty,” But...",
+      "englishSummary": "A memorable story about fur helps the narrator learn the Russian word for forty. The other numbers are another matter.",
+      "english": {
+        "file": "42-en-b9a428702f41.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "42-cover-en-36c85110d789.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 43,
@@ -1397,26 +1859,37 @@
       "category": "poetry-and-folktales",
       "subcategory": "kalmyk-folktales",
       "russian": {
-        "file": "43-ru-da4f129eb5a1.webp",
+        "file": "43-ru-a55f1a01b787.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "43-cover-84c7c6acd482.webp",
+        "file": "43-cover-a72fa5da01e7.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "43-ko-78e5c4a4dec7.webp",
+        "file": "43-ko-9785e9646cdd.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "43-cover-ko-2b6cf3c41156.webp",
+        "file": "43-cover-ko-838697ba4934.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Kalmyk tales: The Story of a Gelyung"
+      "englishTitle": "Kalmyk Tales — The Tale of the Gelung",
+      "englishSummary": "Three old women and an unexpected whip help unmask a werewolf disguised as a gelung in this Kalmyk tale.",
+      "english": {
+        "file": "43-en-58d3bbb71f02.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "43-cover-en-d678f85ae3b1.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 44,
@@ -1427,26 +1900,37 @@
       "category": "discovering-russia",
       "subcategory": "",
       "russian": {
-        "file": "44-ru-59dcb4c6174f.webp",
+        "file": "44-ru-1f9b7d4bce34.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "44-cover-06891e9a8927.webp",
+        "file": "44-cover-c7698eed7efd.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "44-ko-5d4f85294df1.webp",
+        "file": "44-ko-c2ee1b5ef000.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "44-cover-ko-6b924225d442.webp",
+        "file": "44-cover-ko-297550b29acd.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "It turns out I've known Russia for a while"
+      "englishTitle": "The Russia I’d Already Met",
+      "englishSummary": "Familiar names from mathematics and statistics help the narrator recognize how long Russia has been part of his life.",
+      "english": {
+        "file": "44-en-b520ed5b3ed9.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "44-cover-en-404cefbd124b.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 45,
@@ -1457,26 +1941,37 @@
       "category": "film-and-video",
       "subcategory": "",
       "russian": {
-        "file": "45-ru-486780327f00.webp",
+        "file": "45-ru-fd196dd78626.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "45-cover-a73c81c33b2f.webp",
+        "file": "45-cover-5aab0d4aa654.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "45-ko-37c6d2e956fe.webp",
+        "file": "45-ko-90a320f36dcb.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "45-cover-ko-2068d0b93ff3.webp",
+        "file": "45-cover-ko-632c1a375c8f.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Harbin — “Hurrah for Korea!”"
+      "englishTitle": "Harbin — “Корея, ура!”",
+      "englishSummary": "The comic revisits a scene in Harbin where An Jung-geun calls out for Korean independence in Russian.",
+      "english": {
+        "file": "45-en-dd435ea9a714.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "45-cover-en-a4af62447456.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 46,
@@ -1487,26 +1982,37 @@
       "category": "learning-russian",
       "subcategory": "motivation",
       "russian": {
-        "file": "46-ru-aff61a63ac3f.webp",
+        "file": "46-ru-b4ea4eb5cc3b.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "46-cover-f54ade9349be.webp",
+        "file": "46-cover-4c63c5777da9.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "46-ko-5873a6c3407d.webp",
+        "file": "46-ko-4d6953af66dc.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "46-cover-ko-c253a08d6c02.webp",
+        "file": "46-cover-ko-975174b53ab1.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Russian for the joy of it — friends and Kto Kuda"
+      "englishTitle": "Russian for the Joy of It — My Friends and the Show Kto Kuda",
+      "englishSummary": "Asked why he studies Russian, the narrator thinks of his friends and the show that made him want to understand them.",
+      "english": {
+        "file": "46-en-438568d8bc2d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "46-cover-en-c6f574b1f48d.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 47,
@@ -1517,26 +2023,37 @@
       "category": "learning-russian",
       "subcategory": "mistakes-and-discoveries",
       "russian": {
-        "file": "47-ru-86be6afffdc1.webp",
+        "file": "47-ru-decd39ab366b.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "47-cover-e3175297d1a1.webp",
+        "file": "47-cover-c16fe8f04ee3.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "47-ko-b6ad719abcfa.webp",
+        "file": "47-ko-e4d044f18892.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "47-cover-ko-3d0a49c4cc63.webp",
+        "file": "47-cover-ko-4debe68d1af2.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Thor from The Avengers — when English starts looking Russian"
+      "englishTitle": "Thor in The Avengers — When English Started Looking Like Russian",
+      "englishSummary": "After enough practice with Cyrillic, an ordinary English sign starts looking like it says Thor.",
+      "english": {
+        "file": "47-en-add3bab94802.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "47-cover-en-e92e1c7ed296.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 48,
@@ -1547,26 +2064,37 @@
       "category": "discovering-russia",
       "subcategory": "",
       "russian": {
-        "file": "48-ru-4a01efddcf35.webp",
+        "file": "48-ru-9a053cef4e64.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "48-cover-6a5c68e82df9.webp",
+        "file": "48-cover-05640a9f475e.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "48-ko-c54dc8f4c64a.webp",
+        "file": "48-ko-8b68b05dc9a4.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "48-cover-ko-b4356191f652.webp",
+        "file": "48-cover-ko-7ac1c2220335.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Why wear sunglasses?"
+      "englishTitle": "Why the Sunglasses?",
+      "englishSummary": "A question about sunglasses leads to a conversation about glare and why friends wear them.",
+      "english": {
+        "file": "48-en-f6e09bb8f004.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "48-cover-en-09644c04160a.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 49,
@@ -1577,26 +2105,37 @@
       "category": "film-and-video",
       "subcategory": "",
       "russian": {
-        "file": "49-ru-27aac8f127ba.webp",
+        "file": "49-ru-2be760f8a9fb.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "49-cover-71067fd5144d.webp",
+        "file": "49-cover-b6446e10f878.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "49-ko-e73a02fe5194.webp",
+        "file": "49-ko-370edeb45230.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "49-cover-ko-ee4139b8f762.webp",
+        "file": "49-cover-ko-4324e0f112c6.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "What movie did you watch?"
+      "englishTitle": "What Movie Did You Watch?",
+      "englishSummary": "The narrator wants to tell a friend about a film, then hesitates when he remembers how it portrays a Russian character.",
+      "english": {
+        "file": "49-en-bf8d3e21b998.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "49-cover-en-3d0974ef1c06.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 50,
@@ -1607,26 +2146,37 @@
       "category": "poetry-and-folktales",
       "subcategory": "korean-myths",
       "russian": {
-        "file": "50-ru-8852b7159fe7.webp",
+        "file": "50-ru-41c8fa93ccd0.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "50-cover-6b7fff8da4ca.webp",
+        "file": "50-cover-1922a393bf13.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "50-ko-8affb6f1ec08.webp",
+        "file": "50-ko-d3e23ff0ac8c.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "50-cover-ko-095c3ff59e5c.webp",
+        "file": "50-cover-ko-5df90c7d2fe0.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "The myth of Dangun — a bear brought us closer"
+      "englishTitle": "The Myth of Dangun — A Bear Brought Us Closer",
+      "englishSummary": "The story of Ungnyeo in the Dangun myth gives two friends an unexpected connection through bears.",
+      "english": {
+        "file": "50-en-02ca837ab614.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "50-cover-en-966f4c5386d8.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 51,
@@ -1637,26 +2187,37 @@
       "category": "discovering-russia",
       "subcategory": "",
       "russian": {
-        "file": "51-ru-a7bf8036bcc9.webp",
+        "file": "51-ru-e44e09b06712.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "51-cover-be2db16a6c56.webp",
+        "file": "51-cover-36a31d639e21.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "51-ko-13103ff9cbe7.webp",
+        "file": "51-ko-557e1743c0ec.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "51-cover-ko-444324d39a2f.webp",
+        "file": "51-cover-ko-b8dabc6c69c2.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "That wasn't the guest I was hoping for!"
+      "englishTitle": "That’s Not the Visitor I Was Hoping For",
+      "englishSummary": "A bird supposedly foretells a welcome visitor, but what it leaves behind is another story.",
+      "english": {
+        "file": "51-en-6aaf45520fa2.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "51-cover-en-1c11e8ef42f2.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 52,
@@ -1667,26 +2228,37 @@
       "category": "discovering-russia",
       "subcategory": "",
       "russian": {
-        "file": "52-ru-08654a4c5169.webp",
+        "file": "52-ru-2ddfc2a267a0.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "52-cover-bb2fd2211ec4.webp",
+        "file": "52-cover-0d32d9374cd3.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "52-ko-15efd1427dfb.webp",
+        "file": "52-ko-4f16e95519f4.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "52-cover-ko-3ff1f1279794.webp",
+        "file": "52-cover-ko-0d13799623dc.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Spicy food and cold weather"
+      "englishTitle": "Spicy Food and Cold Weather",
+      "englishSummary": "A Korean who struggles with spicy food and a Russian who dislikes the cold have a laugh about expectations.",
+      "english": {
+        "file": "52-en-d2b96642bcf5.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "52-cover-en-4557ec508f89.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 53,
@@ -1697,26 +2269,37 @@
       "category": "poetry-and-folktales",
       "subcategory": "kalmyk-folktales",
       "russian": {
-        "file": "53-ru-2f9a3513bb0b.webp",
+        "file": "53-ru-62e7c9a334de.webp",
         "width": 1254,
         "height": 1254
       },
       "cover": {
-        "file": "53-cover-0b241614e0a1.webp",
+        "file": "53-cover-613fe02a1f2e.webp",
         "width": 520,
         "height": 520
       },
       "korean": {
-        "file": "53-ko-774f7e297c19.webp",
+        "file": "53-ko-9958695052e6.webp",
         "width": 1254,
         "height": 1254
       },
       "koreanCover": {
-        "file": "53-cover-ko-8db09173dcaa.webp",
+        "file": "53-cover-ko-e084663d1a34.webp",
         "width": 520,
         "height": 520
       },
-      "englishTitle": "Kalmyk tales: The Old Couple — what matters more than words"
+      "englishTitle": "Kalmyk Tales — The Old Couple: What Matters More Than Words",
+      "englishSummary": "An old man remembers exactly what his wife told him to say, even after the listener turns out to be a wolf.",
+      "english": {
+        "file": "53-en-cbba0330747f.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "53-cover-en-1d40d4bd8267.webp",
+        "width": 520,
+        "height": 520
+      }
     },
     {
       "number": 54,
@@ -1727,26 +2310,37 @@
       "category": "poetry-and-folktales",
       "subcategory": "siberian-tatar-folktales",
       "russian": {
-        "file": "54-ru-a6f030f251e6.webp",
+        "file": "54-ru-eaf34fda8edc.webp",
         "width": 1254,
         "height": 1254
       },
       "cover": {
-        "file": "54-cover-200d264d2eac.webp",
+        "file": "54-cover-f58edfa68f08.webp",
         "width": 520,
         "height": 520
       },
       "korean": {
-        "file": "54-ko-9b5254b3f78f.webp",
+        "file": "54-ko-aba7816d7713.webp",
         "width": 1254,
         "height": 1254
       },
       "koreanCover": {
-        "file": "54-cover-ko-702738625e7d.webp",
+        "file": "54-cover-ko-f115b92bee9f.webp",
         "width": 520,
         "height": 520
       },
-      "englishTitle": "Siberian Tatar tales: The Girl and the Water Spirit — a lullaby by the lake"
+      "englishTitle": "Siberian Tatar Tales — The Girl and the Water Spirit: A Lullaby by the Lake",
+      "englishSummary": "A girl befriends a water spirit, and a lullaby by the lake carries memories she never knew she had.",
+      "english": {
+        "file": "54-en-a33ef1fc08e4.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "54-cover-en-dceefcbe193b.webp",
+        "width": 520,
+        "height": 520
+      }
     },
     {
       "number": 55,
@@ -1757,26 +2351,37 @@
       "category": "poetry-and-folktales",
       "subcategory": "poetry",
       "russian": {
-        "file": "55-ru-777b3ffc44aa.webp",
+        "file": "55-ru-0a7487f0ee8c.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "55-cover-a15b5df8074c.webp",
+        "file": "55-cover-dcd9f062685e.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "55-ko-eecfb0ad0248.webp",
+        "file": "55-ko-8c39079080e6.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "55-cover-ko-65ff3174a555.webp",
+        "file": "55-cover-ko-993d026a1a6e.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Shaukat Galiev's Mother Tongue — one country, different roots"
+      "englishTitle": "Shaukat Galiev’s “Mother Tongue” (Туган тел) — One Country, Different Roots",
+      "englishSummary": "A poem leads to a conversation about language and identity, and a lesson in saying thank you in Tatar.",
+      "english": {
+        "file": "55-en-5e5c327bc456.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "55-cover-en-e0093b9b49a6.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 56,
@@ -1787,26 +2392,37 @@
       "category": "poetry-and-folktales",
       "subcategory": "kalmyk-folktales",
       "russian": {
-        "file": "56-ru-542446a0446e.webp",
+        "file": "56-ru-8138621d4122.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "56-cover-dcde2324531d.webp",
+        "file": "56-cover-c4953be0ca5c.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "56-ko-aaac31099a97.webp",
+        "file": "56-ko-54c6aface6bb.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "56-cover-ko-bbfa2e7b7f06.webp",
+        "file": "56-cover-ko-b63bd99e8823.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Kalmyk tales: The Sage and the Gelyung — the boy who became a sage"
+      "englishTitle": "Kalmyk Tales — The Sage and the Gelung: The Boy Who Became a Sage",
+      "englishSummary": "A boy brings a sheep and a dog to the khan’s test in a Kalmyk folktale that leaves the narrator wanting to feed the dog.",
+      "english": {
+        "file": "56-en-a1cafb98c346.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "56-cover-en-1dd1451f82cc.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 57,
@@ -1817,26 +2433,37 @@
       "category": "meetings-and-daily-life",
       "subcategory": "friendship",
       "russian": {
-        "file": "57-ru-5cef19172185.webp",
+        "file": "57-ru-d77b6be2d293.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "57-cover-0432706917b3.webp",
+        "file": "57-cover-5c7ba4897702.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "57-ko-e217649578f6.webp",
+        "file": "57-ko-817e762254fc.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "57-cover-ko-6949b4adc5ea.webp",
+        "file": "57-cover-ko-09226c5bf653.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Giving small joys"
+      "englishTitle": "The Joy of Giving a Little Happiness",
+      "englishSummary": "The narrator shares a meal and small gifts with Russian friends to make their time in Korea a little brighter.",
+      "english": {
+        "file": "57-en-f74ad87e1500.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "57-cover-en-43431934471d.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 58,
@@ -1847,26 +2474,37 @@
       "category": "meetings-and-daily-life",
       "subcategory": "seoul-walks",
       "russian": {
-        "file": "58-ru-99a1617f655d.webp",
+        "file": "58-ru-251df84a34d3.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "58-cover-39a2f8538f3d.webp",
+        "file": "58-cover-50e40e8914ae.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "58-ko-06102aca8c3e.webp",
+        "file": "58-ko-96c606d2cfc2.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "58-cover-ko-9472341551a9.webp",
+        "file": "58-cover-ko-3b89ff4ae6ac.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Here I am in my palace!"
+      "englishTitle": "Welcome to My Palace",
+      "englishSummary": "A friend visits a Korean palace in hanbok and enjoys the day as if the palace were her own.",
+      "english": {
+        "file": "58-en-dd548344889f.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "58-cover-en-166dd0bb8499.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 59,
@@ -1877,26 +2515,37 @@
       "category": "poetry-and-folktales",
       "subcategory": "russian-folktales",
       "russian": {
-        "file": "59-ru-2c8c9db48031.webp",
+        "file": "59-ru-7f361da4d757.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "59-cover-e9835ae40fb4.webp",
+        "file": "59-cover-a67c4001d0d7.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "59-ko-5d72ac7b7bbc.webp",
+        "file": "59-ko-437e76566b51.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "59-cover-ko-b9d5c078db4a.webp",
+        "file": "59-cover-ko-42eb02396c9d.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Ryaba the Hen — the happiness of ordinary life"
+      "englishTitle": "The Russian Tale of Ryaba the Hen — The Joy of Everyday Life",
+      "englishSummary": "A golden egg invites two readings of a Russian folktale about sudden luck and everyday happiness.",
+      "english": {
+        "file": "59-en-def8e42aa351.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "59-cover-en-d35c789dc33c.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 60,
@@ -1907,26 +2556,37 @@
       "category": "discovering-russia",
       "subcategory": "",
       "russian": {
-        "file": "60-ru-d5d4702cf8a2.webp",
+        "file": "60-ru-c509a8149dff.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "60-cover-fd2a2e4e2103.webp",
+        "file": "60-cover-c30dda7bdfe2.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "60-ko-d3f41675ac6b.webp",
+        "file": "60-ko-6d78f4ea6dde.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "60-cover-ko-cf629e559f48.webp",
+        "file": "60-cover-ko-5666f7c7cdca.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Cuckoo, wait a minute!"
+      "englishTitle": "Wait a Minute, Cuckoo!",
+      "englishSummary": "The narrator asks a cuckoo how many years he has left, only to hear a surprisingly short answer.",
+      "english": {
+        "file": "60-en-9cb0d206b40a.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "60-cover-en-b35d6a7ebad5.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 61,
@@ -1937,26 +2597,37 @@
       "category": "food",
       "subcategory": "",
       "russian": {
-        "file": "61-ru-dc606750ba01.webp",
+        "file": "61-ru-e5ef909f466d.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "61-cover-e1f235e56f8e.webp",
+        "file": "61-cover-5224fe743fe1.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "61-ko-6b40c5a15f7a.webp",
+        "file": "61-ko-447c19171400.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "61-cover-ko-554925e9d27d.webp",
+        "file": "61-cover-ko-57655009e02b.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Chak-chak-chak in my head"
+      "englishTitle": "Chak-Chak-Chak in My Head",
+      "englishSummary": "The name of a Tatar sweet follows the narrator all the way home before he’s even tasted it.",
+      "english": {
+        "file": "61-en-d1cd6e229f95.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "61-cover-en-8e8107ca9b8a.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 62,
@@ -1967,26 +2638,37 @@
       "category": "poetry-and-folktales",
       "subcategory": "korean-myths",
       "russian": {
-        "file": "62-ru-df36a302daa2.webp",
+        "file": "62-ru-abb69cd8ab82.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "62-cover-b853df4a400b.webp",
+        "file": "62-cover-03cf60855106.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "62-ko-f4f13135c67e.webp",
+        "file": "62-ko-43f2c3e37782.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "62-cover-ko-9b3068575841.webp",
+        "file": "62-cover-ko-779589bf28b6.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "The book recommendation ended with Tolstoy"
+      "englishTitle": "All Book Recommendations Lead to Tolstoy",
+      "englishSummary": "A request for a book recommendation begins with a Russian primer and ends with Tolstoy and Anna Karenina.",
+      "english": {
+        "file": "62-en-7c7a9020cb17.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "62-cover-en-20839c9a5a44.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 63,
@@ -1997,26 +2679,37 @@
       "category": "learning-russian",
       "subcategory": "motivation",
       "russian": {
-        "file": "63-ru-a9beae50c12b.webp",
+        "file": "63-ru-f3342fada262.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "63-cover-7bde89246d84.webp",
+        "file": "63-cover-1e66644ef0ac.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "63-ko-a3dbd409e696.webp",
+        "file": "63-ko-19e9d715f385.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "63-cover-ko-1c3fdcc06b57.webp",
+        "file": "63-cover-ko-846eee3dcb25.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Even a slump, in Russian"
+      "englishTitle": "Even a Slump, in Russian",
+      "englishSummary": "The narrator complains online about forgetting his Russian, then realizes he’s written the whole post in Russian.",
+      "english": {
+        "file": "63-en-aa4bb183b2bd.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "63-cover-en-37f98d1ab686.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 64,
@@ -2027,26 +2720,37 @@
       "category": "language-and-culture",
       "subcategory": "",
       "russian": {
-        "file": "64-ru-aaed5d2e2eb0.webp",
+        "file": "64-ru-32ca2a547bec.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "64-cover-ff8a6d717259.webp",
+        "file": "64-cover-ae8ec3a23441.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "64-ko-1c7e2ac624d1.webp",
+        "file": "64-ko-22765752b5ad.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "64-cover-ko-0a547496dcb7.webp",
+        "file": "64-cover-ko-61acc669e05b.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Between the first and second glasses"
+      "englishTitle": "Between the First Toast and the Second",
+      "englishSummary": "Before the narrator has taken more than a bite, the next table is already raising its second toast.",
+      "english": {
+        "file": "64-en-a46d4e98fa17.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "64-cover-en-6936285589e0.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 65,
@@ -2057,26 +2761,37 @@
       "category": "learning-russian",
       "subcategory": "mistakes-and-discoveries",
       "russian": {
-        "file": "65-ru-d803320c55a3.webp",
+        "file": "65-ru-92d9aa19476e.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "65-cover-fab7654f9aec.webp",
+        "file": "65-cover-21ec809ed54f.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "65-ko-acffd4ad020e.webp",
+        "file": "65-ko-bea4b8b596be.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "65-cover-ko-8ff0a618f1ed.webp",
+        "file": "65-cover-ko-65d11775020b.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Kind ducks and other Russian wordplay"
+      "englishTitle": "Good Ducks and Other Russian Puns",
+      "englishSummary": "A round of Russian sound-alike jokes turns a morning greeting into good ducks and gives a melon a turn too.",
+      "english": {
+        "file": "65-en-8c5b9eaa32c9.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "65-cover-en-009e1cc7f2d8.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 66,
@@ -2087,26 +2802,37 @@
       "category": "meetings-and-daily-life",
       "subcategory": "friendship",
       "russian": {
-        "file": "66-ru-94d6193e5ab5.webp",
+        "file": "66-ru-9b03086d0014.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "66-cover-bb170834569d.webp",
+        "file": "66-cover-944f0f476ef5.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "66-ko-07c0d82bd24b.webp",
+        "file": "66-ko-842611093544.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "66-cover-ko-ec615d41a444.webp",
+        "file": "66-cover-ko-21959a44a92c.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Even a virtual walk is 15 km"
+      "englishTitle": "Even Our Virtual Walk Was 15 km",
+      "englishSummary": "A friend in Moscow proposes a fifteen-kilometer virtual walk, and the narrator asks whether he can take a bike.",
+      "english": {
+        "file": "66-en-86a7a9c5fb8c.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "66-cover-en-d42db17ecf8b.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 67,
@@ -2117,26 +2843,37 @@
       "category": "discovering-russia",
       "subcategory": "",
       "russian": {
-        "file": "67-ru-b989e08d4aa1.webp",
+        "file": "67-ru-7aeb095f311d.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "67-cover-0088ccd32665.webp",
+        "file": "67-cover-068381f65de3.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "67-ko-03475284ab72.webp",
+        "file": "67-ko-fc93c90a9067.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "67-cover-ko-553755d51b38.webp",
+        "file": "67-cover-ko-b0b72ccbb3da.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "I was only going to watch — the Kalmyk dance Chicherdyk"
+      "englishTitle": "I Was Just Going to Watch — The Kalmyk Dance Chicherdyk",
+      "englishSummary": "The narrator starts a video about the Kalmyk dance Chicherdyk and is soon on his feet himself.",
+      "english": {
+        "file": "67-en-be17122c213d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "67-cover-en-a86a1ecf4eca.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 68,
@@ -2147,26 +2884,37 @@
       "category": "meetings-and-daily-life",
       "subcategory": "friendship",
       "russian": {
-        "file": "68-ru-1106d1c38716.webp",
+        "file": "68-ru-fac48e893249.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "68-cover-14be3a713f4b.webp",
+        "file": "68-cover-7cd2da84720c.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "68-ko-a91a21671bd1.webp",
+        "file": "68-ko-b907ccf0d551.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "68-cover-ko-6d543cb3a799.webp",
+        "file": "68-cover-ko-fe2dbcfbd243.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Cheburashka needs a friend, too"
+      "englishTitle": "Cheburashka Needs a Friend Too",
+      "englishSummary": "A toy turtle keeps Cheburashka company, and a friend offers to look for Gena the Crocodile.",
+      "english": {
+        "file": "68-en-21f258dffb66.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "68-cover-en-a4099e864b4f.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 69,
@@ -2177,26 +2925,37 @@
       "category": "learning-russian",
       "subcategory": "lessons-and-practice",
       "russian": {
-        "file": "69-ru-c848b049ad93.webp",
+        "file": "69-ru-32b7049157b1.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "69-cover-7d1685ab8865.webp",
+        "file": "69-cover-7cbddbf20956.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "69-ko-9394b74f06e3.webp",
+        "file": "69-ko-064951060405.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "69-cover-ko-bf9fa02e3866.webp",
+        "file": "69-cover-ko-d12074510116.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "I never knew handwriting could be so beautiful"
+      "englishTitle": "Who Knew Handwriting Could Be So Beautiful?",
+      "englishSummary": "The narrator struggles through Russian cursive until his teacher shows how gracefully the letters can flow.",
+      "english": {
+        "file": "69-en-b47a1c413ece.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "69-cover-en-81153f821208.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 70,
@@ -2207,26 +2966,37 @@
       "category": "learning-russian",
       "subcategory": "motivation",
       "russian": {
-        "file": "70-ru-19a91531bf7d.webp",
+        "file": "70-ru-8b17924444ee.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "70-cover-730bd6b2e4ff.webp",
+        "file": "70-cover-00f989359f4a.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "70-ko-7e82cb5e491c.webp",
+        "file": "70-ko-eb1b3bc7b87d.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "70-cover-ko-6084ad446299.webp",
+        "file": "70-cover-ko-b6a350f99caa.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "The desire to study is contagious"
+      "englishTitle": "The Urge to Study Is Contagious",
+      "englishSummary": "A friend’s dedication to studying Korean brings the narrator back to his Russian books after a busy stretch.",
+      "english": {
+        "file": "70-en-e77ee4224cd7.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "70-cover-en-d01d71015f95.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 71,
@@ -2237,26 +3007,37 @@
       "category": "learning-russian",
       "subcategory": "lessons-and-practice",
       "russian": {
-        "file": "71-ru-16d3e9d28d4a.webp",
+        "file": "71-ru-1a2aa8055c26.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "71-cover-7af1a9580bc0.webp",
+        "file": "71-cover-1b1c6a3b81b3.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "71-ko-eb909327a84c.webp",
+        "file": "71-ko-de0242db8fb0.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "71-cover-ko-fba65286d10b.webp",
+        "file": "71-cover-ko-7751030ffa6e.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "I thought I was being scolded"
+      "englishTitle": "I Thought I Was in Trouble",
+      "englishSummary": "An all-Russian lesson sounds like a reprimand at first, until the narrator follows along and earns praise.",
+      "english": {
+        "file": "71-en-8ac616ae4cff.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "71-cover-en-d7bbdf38d623.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 72,
@@ -2267,26 +3048,37 @@
       "category": "discovering-russia",
       "subcategory": "",
       "russian": {
-        "file": "72-ru-64ee043a6032.webp",
+        "file": "72-ru-6d3ad0707911.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "72-cover-86860a49a2b6.webp",
+        "file": "72-cover-96a2fcc37aa3.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "72-ko-be196c01f658.webp",
+        "file": "72-ko-6d0f94201887.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "72-cover-ko-f994576400af.webp",
+        "file": "72-cover-ko-aaf7d15757a7.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "It's only November…"
+      "englishTitle": "It’s Only November...",
+      "englishSummary": "The narrator thinks it’s too early to shop for New Year decorations, then finds himself looking at a little tree.",
+      "english": {
+        "file": "72-en-2a90dd2805ad.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "72-cover-en-8fe20c63b138.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 73,
@@ -2297,26 +3089,37 @@
       "category": "discovering-russia",
       "subcategory": "",
       "russian": {
-        "file": "73-ru-aa37729f91f9.webp",
+        "file": "73-ru-ccfb159f52eb.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "73-cover-399fb912e72f.webp",
+        "file": "73-cover-e2bbbeffc6f8.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "73-ko-1e7318389f37.webp",
+        "file": "73-ko-d9eb6ece8893.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "73-cover-ko-70574c630177.webp",
+        "file": "73-cover-ko-6dc79f694879.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Guests in each other's homes — Peter the Great and Ayuka Khan"
+      "englishTitle": "Each Other’s Guests — Peter the Great and Ayuka Khan",
+      "englishSummary": "The comic portrays the 1722 meeting in which Peter the Great and Ayuka Khan hosted each other.",
+      "english": {
+        "file": "73-en-61904bb73625.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "73-cover-en-4c9581c9efc9.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 74,
@@ -2327,26 +3130,37 @@
       "category": "poetry-and-folktales",
       "subcategory": "volga-tatar-folktales",
       "russian": {
-        "file": "74-ru-1c80c38cd208.webp",
+        "file": "74-ru-e190fa63665a.webp",
         "width": 1254,
         "height": 1254
       },
       "cover": {
-        "file": "74-cover-f34c2644f7bb.webp",
+        "file": "74-cover-16c1118660b3.webp",
         "width": 520,
         "height": 520
       },
       "korean": {
-        "file": "74-ko-055f06b0bbf8.webp",
+        "file": "74-ko-3c11065ac505.webp",
         "width": 1254,
         "height": 1254
       },
       "koreanCover": {
-        "file": "74-cover-ko-17cfc41191ac.webp",
+        "file": "74-cover-ko-23b521cb60d7.webp",
         "width": 520,
         "height": 520
       },
-      "englishTitle": "Why does the cat live indoors and the dog outside?"
+      "englishTitle": "Why Do Cats Live Indoors and Dogs Outdoors?",
+      "englishSummary": "In a Volga Tatar folktale, a dog and a cat earn different places to guard after staying with an old man.",
+      "english": {
+        "file": "74-en-e52ef97c0b8d.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "74-cover-en-1fa48f89ffea.webp",
+        "width": 520,
+        "height": 520
+      }
     },
     {
       "number": 75,
@@ -2357,26 +3171,37 @@
       "category": "meetings-and-daily-life",
       "subcategory": "friendship",
       "russian": {
-        "file": "75-ru-1e0a5fe532f1.webp",
+        "file": "75-ru-a83d10adfe0a.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "75-cover-1f674823122b.webp",
+        "file": "75-cover-0b7812b16c48.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "75-ko-d0f2288dfcca.webp",
+        "file": "75-ko-3d730b1b7009.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "75-cover-ko-c3fa4ff96be0.webp",
+        "file": "75-cover-ko-91dc5eef0fa2.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Good to see you again!"
+      "englishTitle": "Nice to Meet You Again!",
+      "englishSummary": "Repeated encounters at a business event turn a handshake into something more familiar than a face.",
+      "english": {
+        "file": "75-en-17d6c48fd286.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "75-cover-en-532ed78281d6.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 76,
@@ -2387,26 +3212,37 @@
       "category": "meetings-and-daily-life",
       "subcategory": "seoul-walks",
       "russian": {
-        "file": "76-ru-ba5b6fec7094.webp",
+        "file": "76-ru-281862883fc7.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "76-cover-67be801c68cf.webp",
+        "file": "76-cover-9a115e823479.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "76-ko-51cec6464f38.webp",
+        "file": "76-ko-1040d1ea031b.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "76-cover-ko-11ef41b48b71.webp",
+        "file": "76-cover-ko-d6b98db62687.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Russian in my own neighborhood"
+      "englishTitle": "Russian in My Neighborhood, Too",
+      "englishSummary": "Hearing Russian around his own neighborhood in Seoul, the narrator keeps looking for the courage to say hello.",
+      "english": {
+        "file": "76-en-075cd380d2d6.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "76-cover-en-d49478ab3975.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 77,
@@ -2417,26 +3253,37 @@
       "category": "discovering-russia",
       "subcategory": "",
       "russian": {
-        "file": "77-ru-4043ef69710f.webp",
+        "file": "77-ru-57d40e862773.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "77-cover-0acd1673235d.webp",
+        "file": "77-cover-601eb1e11d39.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "77-ko-15229b7f9ff6.webp",
+        "file": "77-ko-92143588c24f.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "77-cover-ko-6de30ab7eff2.webp",
+        "file": "77-cover-ko-27c1837dc8ae.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "You're from Russia, so you'll know, right?"
+      "englishTitle": "You’re Russian, So You’d Know, Right?",
+      "englishSummary": "A friend from Irkutsk sets the record straight when she’s expected to recognize a photo taken in Moscow.",
+      "english": {
+        "file": "77-en-34f97dcfc9f4.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "77-cover-en-8410905d6297.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 78,
@@ -2447,26 +3294,37 @@
       "category": "discovering-russia",
       "subcategory": "",
       "russian": {
-        "file": "78-ru-89f980655c9f.webp",
+        "file": "78-ru-1b0238dfea66.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "78-cover-a97a83075151.webp",
+        "file": "78-cover-387becc48239.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "78-ko-90ed5f63743d.webp",
+        "file": "78-ko-03f613a4af30.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "78-cover-ko-e613265a3b7b.webp",
+        "file": "78-cover-ko-9454a006b8a4.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "The women who lived through those times"
+      "englishTitle": "The Women Who Lived Through Those Times",
+      "englishSummary": "A friend’s story about the women who sustained her family after the Soviet Union dissolved reminds the narrator of his mother.",
+      "english": {
+        "file": "78-en-59cb3e044997.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "78-cover-en-f726cc8088d2.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 79,
@@ -2477,26 +3335,37 @@
       "category": "meetings-and-daily-life",
       "subcategory": "friendship",
       "russian": {
-        "file": "79-ru-acf77c86250d.webp",
+        "file": "79-ru-ec2ef64485d3.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "79-cover-95e89f903db4.webp",
+        "file": "79-cover-f39fc7d3f206.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "79-ko-942c749072ca.webp",
+        "file": "79-ko-f7c8417839bc.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "79-cover-ko-601200760b91.webp",
+        "file": "79-cover-ko-163f6f25266d.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Mom in my memories"
+      "englishTitle": "The Mom I Remember",
+      "englishSummary": "A friend’s childhood story brings back a road accident and the mother who worried about her son before herself.",
+      "english": {
+        "file": "79-en-d2edac40c471.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "79-cover-en-686ed34b853d.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 80,
@@ -2507,26 +3376,37 @@
       "category": "meetings-and-daily-life",
       "subcategory": "seoul-walks",
       "russian": {
-        "file": "80-ru-02c8b5aecb46.webp",
+        "file": "80-ru-5089adf267bc.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "80-cover-d99bd672bc3c.webp",
+        "file": "80-cover-f7ad6eadb758.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "80-ko-ce171dd1c981.webp",
+        "file": "80-ko-937b40c9f51e.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "80-cover-ko-0f9f98ff6a53.webp",
+        "file": "80-cover-ko-03e4e0dcca4b.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "An old mother-of-pearl cabinet"
+      "englishTitle": "An Old Mother-of-Pearl Cabinet",
+      "englishSummary": "A cabinet left at the roadside gets a new lease on life with help from a Russian friend.",
+      "english": {
+        "file": "80-en-98c9b915db78.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "80-cover-en-2fb3df6a2382.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 81,
@@ -2537,26 +3417,37 @@
       "category": "meetings-and-daily-life",
       "subcategory": "friendship",
       "russian": {
-        "file": "81-ru-c52a9bc7ac60.webp",
+        "file": "81-ru-5adc62892fc5.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "81-cover-1d4c9a265d35.webp",
+        "file": "81-cover-f69e56cf66bb.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "81-ko-19719c36928d.webp",
+        "file": "81-ko-df25cad2fe89.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "81-cover-ko-54194ce31b68.webp",
+        "file": "81-cover-ko-b274ec3670c7.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "From spasibo to räxmät"
+      "englishTitle": "From Spasibo to Rakhmat",
+      "englishSummary": "A visit to a shop in Dongdaemun turns a Russian thank-you into a new Tatar word and a friendship.",
+      "english": {
+        "file": "81-en-c92e9f8fedfb.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "81-cover-en-7cc1b9bcd1a6.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 82,
@@ -2567,26 +3458,37 @@
       "category": "language-and-culture",
       "subcategory": "",
       "russian": {
-        "file": "82-ru-bcfc1da71303.webp",
+        "file": "82-ru-4606782671e6.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "82-cover-147e7242694e.webp",
+        "file": "82-cover-64ccf9e5829a.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "82-ko-977a2ec81cfa.webp",
+        "file": "82-ko-5d83ab8c40e0.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "82-cover-ko-ae598a628bae.webp",
+        "file": "82-cover-ko-ec21a1c3fc6b.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "When you translate Korean word for word"
+      "englishTitle": "When I Translated Korean Word for Word",
+      "englishSummary": "Literal Russian translations of Korean ways of addressing people give friends ideas the narrator never intended.",
+      "english": {
+        "file": "82-en-c2310d099048.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "82-cover-en-5918accfe401.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 83,
@@ -2597,26 +3499,37 @@
       "category": "poetry-and-folktales",
       "subcategory": "kalmyk-folktales",
       "russian": {
-        "file": "83-ru-8b3b4076e98d.webp",
+        "file": "83-ru-795521541150.webp",
         "width": 1254,
         "height": 1254
       },
       "cover": {
-        "file": "83-cover-1267b070f70a.webp",
+        "file": "83-cover-9d3f4f09074c.webp",
         "width": 520,
         "height": 520
       },
       "korean": {
-        "file": "83-ko-2ce3e323e410.webp",
+        "file": "83-ko-aa09f66c6929.webp",
         "width": 1254,
         "height": 1254
       },
       "koreanCover": {
-        "file": "83-cover-ko-bbe58bc956ab.webp",
+        "file": "83-cover-ko-1e48d0c1e4d6.webp",
         "width": 520,
         "height": 520
       },
-      "englishTitle": "The Lotus — the flower he never got to give"
+      "englishTitle": "A Kalmyk Folktale, “The Lotus” — The Flower He Never Gave Her",
+      "englishSummary": "Bembe sets out to find the most beautiful flower for Yerlé in a Kalmyk tale of a gift that never reaches her.",
+      "english": {
+        "file": "83-en-d54679b353de.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "83-cover-en-cd84950a1902.webp",
+        "width": 520,
+        "height": 520
+      }
     },
     {
       "number": 84,
@@ -2627,26 +3540,37 @@
       "category": "learning-russian",
       "subcategory": "mistakes-and-discoveries",
       "russian": {
-        "file": "84-ru-997518262927.webp",
+        "file": "84-ru-21c6ccee2569.webp",
         "width": 1254,
         "height": 1254
       },
       "cover": {
-        "file": "84-cover-204fc5e59478.webp",
+        "file": "84-cover-a40367a25467.webp",
         "width": 520,
         "height": 520
       },
       "korean": {
-        "file": "84-ko-89e046f9e2c5.webp",
+        "file": "84-ko-33620a4ad138.webp",
         "width": 1254,
         "height": 1254
       },
       "koreanCover": {
-        "file": "84-cover-ko-9e12758808db.webp",
+        "file": "84-cover-ko-d29c2828f585.webp",
         "width": 520,
         "height": 520
       },
-      "englishTitle": "He ate the dog but choked on its tail!"
+      "englishTitle": "I Ate the Dog but Choked on the Tail",
+      "englishSummary": "Fixing a friend’s computer earns the narrator a Russian idiom and a second riddle about a dog’s tail.",
+      "english": {
+        "file": "84-en-d576d8181955.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "84-cover-en-39f9cc69d5d6.webp",
+        "width": 520,
+        "height": 520
+      }
     },
     {
       "number": 85,
@@ -2657,26 +3581,37 @@
       "category": "food",
       "subcategory": "",
       "russian": {
-        "file": "85-ru-3d7e7f9ae0a8.webp",
+        "file": "85-ru-8901b65eaff7.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "85-cover-1864e4396159.webp",
+        "file": "85-cover-4fa04d18a41d.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "85-ko-a8d432854dce.webp",
+        "file": "85-ko-39f526776ee4.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "85-cover-ko-7454ff024bc4.webp",
+        "file": "85-cover-ko-9f45f47a0e07.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "The first blini is always a flop"
+      "englishTitle": "The First Blin Comes Out Lumpy",
+      "englishSummary": "The narrator makes blini for Russian homework. The first one comes out lumpy, but his friends enjoy the taste.",
+      "english": {
+        "file": "85-en-b195b53c78f5.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "85-cover-en-8b388da5dad9.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 86,
@@ -2687,26 +3622,37 @@
       "category": "poetry-and-folktales",
       "subcategory": "poetry",
       "russian": {
-        "file": "86-ru-522d298f7a9c.webp",
-        "width": 1403,
-        "height": 1121
+        "file": "86-ru-135c2efafb28.webp",
+        "width": 1402,
+        "height": 1122
       },
       "cover": {
-        "file": "86-cover-8e43eb0273d8.webp",
+        "file": "86-cover-c250ca9ce4cd.webp",
         "width": 520,
-        "height": 415
+        "height": 416
       },
       "korean": {
-        "file": "86-ko-ba1a226002f8.webp",
-        "width": 1404,
-        "height": 1120
+        "file": "86-ko-f4b9c11a4e18.webp",
+        "width": 1402,
+        "height": 1122
       },
       "koreanCover": {
-        "file": "86-cover-ko-d433efa77ace.webp",
+        "file": "86-cover-ko-2896940ab336.webp",
         "width": 520,
-        "height": 415
+        "height": 416
       },
-      "englishTitle": "Alexander Pushkin — Winter Morning"
+      "englishTitle": "Alexander Pushkin’s “Winter Morning”",
+      "englishSummary": "Pushkin’s poem becomes a four-panel winter scene filled with bright sunlight and a gentle invitation to wake up.",
+      "english": {
+        "file": "86-en-15cb215d8fcb.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "86-cover-en-137f224eebc0.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 87,
@@ -2717,26 +3663,37 @@
       "category": "discovering-russia",
       "subcategory": "",
       "russian": {
-        "file": "87-ru-64eebe6752a9.webp",
+        "file": "87-ru-44169b2656eb.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "87-cover-9b89340b1f48.webp",
+        "file": "87-cover-f0414147dd7f.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "87-ko-e11ea7630dea.webp",
+        "file": "87-ko-ee65958059d4.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "87-cover-ko-4602bb1ba274.webp",
+        "file": "87-cover-ko-d04fa49806da.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Anthem of the Russian Federation"
+      "englishTitle": "The National Anthem of the Russian Federation",
+      "englishSummary": "Listening to Russia’s national anthem, the narrator reflects on the scale of the music and the pride it conveys.",
+      "english": {
+        "file": "87-en-68bb5fcfa633.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "87-cover-en-c8dd4edfb261.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 88,
@@ -2747,26 +3704,37 @@
       "category": "discovering-russia",
       "subcategory": "",
       "russian": {
-        "file": "88-ru-640aa259e4fa.webp",
+        "file": "88-ru-b3596c4cb2df.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "88-cover-f1df6d6fd4f3.webp",
+        "file": "88-cover-04f58268fb5e.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "88-ko-3e9ff8418e41.webp",
+        "file": "88-ko-3baf9fad1b87.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "88-cover-ko-fc1bd884e855.webp",
+        "file": "88-cover-ko-711c3b32f097.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "The Little Russia in My Head"
+      "englishTitle": "A Little Russia in My Mind",
+      "englishSummary": "Thinking about the diversity of people in Korea makes the narrator reconsider his own sweeping assumptions about Russia.",
+      "english": {
+        "file": "88-en-00ca2230b9bf.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "88-cover-en-3f79e30a921e.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 89,
@@ -2777,26 +3745,37 @@
       "category": "film-and-video",
       "subcategory": "",
       "russian": {
-        "file": "89-ru-92623b501c39.webp",
+        "file": "89-ru-0c18a4c432cb.webp",
         "width": 1254,
         "height": 1254
       },
       "cover": {
-        "file": "89-cover-e334ab3b9663.webp",
+        "file": "89-cover-ac77b66eb817.webp",
         "width": 520,
         "height": 520
       },
       "korean": {
-        "file": "89-ko-7d51812fc026.webp",
+        "file": "89-ko-a2d430db4f95.webp",
         "width": 1254,
         "height": 1254
       },
       "koreanCover": {
-        "file": "89-cover-ko-f4aff97959f1.webp",
+        "file": "89-cover-ko-3d599d5d0b98.webp",
         "width": 520,
         "height": 520
       },
-      "englishTitle": "Battle for Sevastopol"
+      "englishTitle": "Battle for Sevastopol",
+      "englishSummary": "A Russian lesson about Battle for Sevastopol leads the narrator to reflect on Lyudmila’s longing for an ordinary life.",
+      "english": {
+        "file": "89-en-2a346e49f094.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "89-cover-en-d450ddd0ad2e.webp",
+        "width": 520,
+        "height": 520
+      }
     },
     {
       "number": 90,
@@ -2807,26 +3786,37 @@
       "category": "language-and-culture",
       "subcategory": "",
       "russian": {
-        "file": "90-ru-6cc04bdf64a6.webp",
+        "file": "90-ru-6bbe2b403631.webp",
         "width": 1254,
         "height": 1254
       },
       "cover": {
-        "file": "90-cover-4f28fae4a51c.webp",
+        "file": "90-cover-7530a507fea1.webp",
         "width": 520,
         "height": 520
       },
       "korean": {
-        "file": "90-ko-32c2e4544dce.webp",
+        "file": "90-ko-72c2bcdbea42.webp",
         "width": 1254,
         "height": 1254
       },
       "koreanCover": {
-        "file": "90-cover-ko-a0bd0e58785d.webp",
+        "file": "90-cover-ko-2ef835c27505.webp",
         "width": 520,
         "height": 520
       },
-      "englishTitle": "When Laziness Beats the Cold"
+      "englishTitle": "More Trouble Than the Cold",
+      "englishSummary": "Russian friends want to know why the narrator wears shorts and slippers on a winter trip to the convenience store.",
+      "english": {
+        "file": "90-en-6f50277db248.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "90-cover-en-70b136b03cc9.webp",
+        "width": 520,
+        "height": 520
+      }
     },
     {
       "number": 91,
@@ -2837,26 +3827,37 @@
       "category": "language-and-culture",
       "subcategory": "",
       "russian": {
-        "file": "91-ru-33a3bd87433b.webp",
+        "file": "91-ru-261f0f65ffd0.webp",
         "width": 1254,
         "height": 1254
       },
       "cover": {
-        "file": "91-cover-cf67bcf641f1.webp",
+        "file": "91-cover-adab4749dd41.webp",
         "width": 520,
         "height": 520
       },
       "korean": {
-        "file": "91-ko-50ba0618766f.webp",
+        "file": "91-ko-2e70470230a3.webp",
         "width": 1254,
         "height": 1254
       },
       "koreanCover": {
-        "file": "91-cover-ko-dba9759e24bb.webp",
+        "file": "91-cover-ko-347f5306f5e6.webp",
         "width": 520,
         "height": 520
       },
-      "englishTitle": "If All My Friends Were Stronger Than Me"
+      "englishTitle": "What If All My Friends Are Stronger Than Me?",
+      "englishSummary": "The narrator uses an unlikely analogy about strong friends to explain why he doesn’t want to fight.",
+      "english": {
+        "file": "91-en-0ec3ff3d29bb.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "91-cover-en-8ef31f78b1ce.webp",
+        "width": 520,
+        "height": 520
+      }
     },
     {
       "number": 92,
@@ -2867,26 +3868,37 @@
       "category": "language-and-culture",
       "subcategory": "",
       "russian": {
-        "file": "92-ru-30d07a465161.webp",
+        "file": "92-ru-815112ab72b9.webp",
         "width": 1254,
         "height": 1254
       },
       "cover": {
-        "file": "92-cover-e55e6d867bf9.webp",
+        "file": "92-cover-bf82d1c40457.webp",
         "width": 520,
         "height": 520
       },
       "korean": {
-        "file": "92-ko-456b16dcc48a.webp",
+        "file": "92-ko-b4bd0f796ede.webp",
         "width": 1254,
         "height": 1254
       },
       "koreanCover": {
-        "file": "92-cover-ko-c24563536299.webp",
+        "file": "92-cover-ko-c25736e07749.webp",
         "width": 520,
         "height": 520
       },
-      "englishTitle": "Whose Side Am I On?"
+      "englishTitle": "Whose Side Am I On?",
+      "englishSummary": "A conversation about keeping political loyalties private ends with an invitation to cheer for a baseball team together.",
+      "english": {
+        "file": "92-en-661da13e4000.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "92-cover-en-ebfecd525c17.webp",
+        "width": 520,
+        "height": 520
+      }
     },
     {
       "number": 93,
@@ -2897,26 +3909,37 @@
       "category": "poetry-and-folktales",
       "subcategory": "volga-tatar-folktales",
       "russian": {
-        "file": "93-ru-45a4295119ba.webp",
+        "file": "93-ru-b81d2d116113.webp",
         "width": 1254,
         "height": 1254
       },
       "cover": {
-        "file": "93-cover-2a05155f9195.webp",
+        "file": "93-cover-1a88693990c7.webp",
         "width": 520,
         "height": 520
       },
       "korean": {
-        "file": "93-ko-04fde0158494.webp",
+        "file": "93-ko-6065bbd7c998.webp",
         "width": 1254,
         "height": 1254
       },
       "koreanCover": {
-        "file": "93-cover-ko-2d898c5b0b2f.webp",
+        "file": "93-cover-ko-fe3889d0e339.webp",
         "width": 520,
         "height": 520
       },
-      "englishTitle": "Kamyr Batyr — An Adventure That Began with Dough"
+      "englishTitle": "Kamyr-Batyr (Камыр-батыр) — An Adventure That Began with Dough",
+      "englishSummary": "A hero made from dough and five companions with unusual talents face the khan’s trials in this Tatar folktale.",
+      "english": {
+        "file": "93-en-22dd5c19de59.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "93-cover-en-b820bc04318a.webp",
+        "width": 520,
+        "height": 520
+      }
     },
     {
       "number": 94,
@@ -2927,26 +3950,37 @@
       "category": "language-and-culture",
       "subcategory": "",
       "russian": {
-        "file": "94-ru-b4b5e00c746e.webp",
+        "file": "94-ru-c54e33484011.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "94-cover-bb1265ec33dd.webp",
+        "file": "94-cover-c6608b814bfe.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "94-ko-1b5f930059f7.webp",
+        "file": "94-ko-6a869b3c49f4.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "94-cover-ko-a2e4d1d59a16.webp",
+        "file": "94-cover-ko-c9f4240d2c92.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "When You Shorten a Name"
+      "englishTitle": "Can I Use a Short Form of Your Name?",
+      "englishSummary": "Learning Russian nicknames means listening to how friends like Mariya and Ivan prefer to be addressed.",
+      "english": {
+        "file": "94-en-bb7ea575c11b.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "94-cover-en-45d82360900d.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 95,
@@ -2957,26 +3991,37 @@
       "category": "poetry-and-folktales",
       "subcategory": "kalmyk-folktales",
       "russian": {
-        "file": "95-ru-31b231aee876.webp",
+        "file": "95-ru-c2ddb2432f68.webp",
         "width": 1254,
         "height": 1254
       },
       "cover": {
-        "file": "95-cover-036af3206cae.webp",
+        "file": "95-cover-9fe5674c5c10.webp",
         "width": 520,
         "height": 520
       },
       "korean": {
-        "file": "95-ko-cd9fd166d556.webp",
+        "file": "95-ko-8e6b60aa1eb7.webp",
         "width": 1254,
         "height": 1254
       },
       "koreanCover": {
-        "file": "95-cover-ko-a239baa37cce.webp",
+        "file": "95-cover-ko-b917344b9c80.webp",
         "width": 520,
         "height": 520
       },
-      "englishTitle": "The Changing of the Seasons"
+      "englishTitle": "A Kalmyk Folktale, “The Changing Seasons”",
+      "englishSummary": "A clever sage answers three questions from someone after his gold with a demonstration of the changing seasons.",
+      "english": {
+        "file": "95-en-a6b105fcb846.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "95-cover-en-bb110d312b3c.webp",
+        "width": 520,
+        "height": 520
+      }
     },
     {
       "number": 96,
@@ -2987,26 +4032,37 @@
       "category": "poetry-and-folktales",
       "subcategory": "korean-myths",
       "russian": {
-        "file": "96-ru-796b80a5623f.webp",
+        "file": "96-ru-ac80a758bb5b.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "96-cover-5dbe7303ab5f.webp",
+        "file": "96-cover-c9d0c6574da1.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "96-ko-6c0da84a51b4.webp",
+        "file": "96-ko-88738c8e9e26.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "96-cover-ko-a17c6d04d156.webp",
+        "file": "96-cover-ko-2eea05f17bee.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "Balsam and the First Snow"
+      "englishTitle": "Balsam-Stained Nails and the First Snow",
+      "englishSummary": "A friend hopes her balsam nail dye will last until the first snow, but December brings rain.",
+      "english": {
+        "file": "96-en-8821531f98b4.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "96-cover-en-22cf028a249c.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 97,
@@ -3017,26 +4073,37 @@
       "category": "learning-russian",
       "subcategory": "motivation",
       "russian": {
-        "file": "97-ru-570b79877fa8.webp",
-        "width": 1448,
-        "height": 1086
+        "file": "97-ru-6151a807f2d8.webp",
+        "width": 1402,
+        "height": 1122
       },
       "cover": {
-        "file": "97-cover-29c912a37cf3.webp",
+        "file": "97-cover-a8f08257ad05.webp",
         "width": 520,
-        "height": 390
+        "height": 416
       },
       "korean": {
-        "file": "97-ko-b4dda6b60622.webp",
-        "width": 1467,
-        "height": 1072
+        "file": "97-ko-3065ff99bd88.webp",
+        "width": 1402,
+        "height": 1122
       },
       "koreanCover": {
-        "file": "97-cover-ko-4c4e6f7af6e5.webp",
+        "file": "97-cover-ko-15ef54fdc6a5.webp",
         "width": 520,
-        "height": 380
+        "height": 416
       },
-      "englishTitle": "Grown-Up Thoughts, Baby Words"
+      "englishTitle": "When I Speak Russian, I Turn into a Baby",
+      "englishSummary": "Stuck saying “interesting” when he has much more to say, the narrator keeps studying to express himself in Russian.",
+      "english": {
+        "file": "97-en-5b32b82de66b.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "97-cover-en-f5906f740bd2.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 98,
@@ -3046,26 +4113,37 @@
       "russianTitle": "Бабуля я, бабуля",
       "category": "language-and-culture",
       "russian": {
-        "file": "98-ru-7086e37705f9.webp",
+        "file": "98-ru-39d9bd8b6003.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "98-cover-f08d0017df91.webp",
+        "file": "98-cover-d2b79349b5e9.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "98-ko-3737dd592f05.webp",
+        "file": "98-ko-bedff6eabc8d.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "98-cover-ko-27f7cd8a6fec.webp",
+        "file": "98-cover-ko-c94eef7511b8.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "I’m a Grandma, a Grandma"
+      "englishTitle": "I’m a Granny, a Granny!",
+      "englishSummary": "A friend seven years younger calls herself a granny and leaves the narrator wondering what that makes him.",
+      "english": {
+        "file": "98-en-01cb44f6e042.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "98-cover-en-7721065bb850.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 99,
@@ -3076,26 +4154,37 @@
       "category": "poetry-and-folktales",
       "subcategory": "russian-folktales",
       "russian": {
-        "file": "99-ru-efb4eda85405.webp",
+        "file": "99-ru-425f470e768f.webp",
         "width": 1254,
         "height": 1254
       },
       "cover": {
-        "file": "99-cover-8dbd3ef8a032.webp",
+        "file": "99-cover-2f023877cf24.webp",
         "width": 520,
         "height": 520
       },
       "korean": {
-        "file": "99-ko-c5b154e3a4cb.webp",
+        "file": "99-ko-5b8477d3b0c8.webp",
         "width": 1254,
         "height": 1254
       },
       "koreanCover": {
-        "file": "99-cover-ko-65647f89b61d.webp",
+        "file": "99-cover-ko-4ea34fac5e2d.webp",
         "width": 520,
         "height": 520
       },
-      "englishTitle": "The Russian Folktale of Morozko"
+      "englishTitle": "A Russian Folktale, “Morozko” (Морозко)",
+      "englishSummary": "A girl returns with gifts from Morozko, while her stepmother’s desire for more prompts a different outcome.",
+      "english": {
+        "file": "99-en-a951d08dd628.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "99-cover-en-874aaa77de66.webp",
+        "width": 520,
+        "height": 520
+      }
     },
     {
       "number": 100,
@@ -3106,26 +4195,37 @@
       "category": "poetry-and-folktales",
       "subcategory": "russian-literature",
       "russian": {
-        "file": "100-ru-dd463701982c.webp",
+        "file": "100-ru-ae54e35f523f.webp",
         "width": 1254,
         "height": 1254
       },
       "cover": {
-        "file": "100-cover-6f77f49869d0.webp",
+        "file": "100-cover-4e93a47fdaaf.webp",
         "width": 520,
         "height": 520
       },
       "korean": {
-        "file": "100-ko-1fcd15fa14a7.webp",
+        "file": "100-ko-7517002f1e3d.webp",
         "width": 1254,
         "height": 1254
       },
       "koreanCover": {
-        "file": "100-cover-ko-154b91c8ddd7.webp",
+        "file": "100-cover-ko-90c696d2701c.webp",
         "width": 520,
         "height": 520
       },
-      "englishTitle": "Ivan Krylov’s Two Barrels"
+      "englishTitle": "Ivan Krylov’s “The Two Barrels”",
+      "englishSummary": "Krylov’s noisy empty barrel and quiet barrel of wine remind the narrator of a Korean proverb.",
+      "english": {
+        "file": "100-en-06bff391139d.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "100-cover-en-8996fd279758.webp",
+        "width": 520,
+        "height": 520
+      }
     },
     {
       "number": 101,
@@ -3136,26 +4236,37 @@
       "category": "learning-russian",
       "subcategory": "lessons-and-practice",
       "russian": {
-        "file": "101-ru-448486a5eb48.webp",
+        "file": "101-ru-85387623b7d7.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "101-cover-b8b8852ea683.webp",
+        "file": "101-cover-8ef3efd6d0c9.webp",
         "width": 520,
         "height": 416
       },
       "korean": {
-        "file": "101-ko-e7d263884315.webp",
+        "file": "101-ko-ae5dbb273bf9.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "101-cover-ko-4ddce5a5aee9.webp",
+        "file": "101-cover-ko-dc87a8293ee4.webp",
         "width": 520,
         "height": 416
       },
-      "englishTitle": "The More You Look, the Cuter They Get"
+      "englishTitle": "The More I See It... the Cuter It Gets",
+      "englishSummary": "A doodle in a Russian cursive exercise turns a letter into an unexpectedly endearing character.",
+      "english": {
+        "file": "101-en-9c546baa8a42.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "101-cover-en-100586ef3d2d.webp",
+        "width": 520,
+        "height": 416
+      }
     },
     {
       "number": 102,
@@ -3165,26 +4276,37 @@
       "russianTitle": "Работа не волк",
       "category": "language-and-culture",
       "russian": {
-        "file": "102-ru-76e9454d70d1.webp",
+        "file": "102-ru-4efe98a34497.webp",
         "width": 1254,
         "height": 1254
       },
       "cover": {
-        "file": "102-cover-017436ce0ee5.webp",
+        "file": "102-cover-f2021fe513a4.webp",
         "width": 520,
         "height": 520
       },
       "korean": {
-        "file": "102-ko-c6b11f8eedef.webp",
+        "file": "102-ko-df07b3e27120.webp",
         "width": 1254,
         "height": 1254
       },
       "koreanCover": {
-        "file": "102-cover-ko-d5551941f28f.webp",
+        "file": "102-cover-ko-ae64be1ed9f7.webp",
         "width": 520,
         "height": 520
       },
-      "englishTitle": "Work Is No Wolf"
+      "englishTitle": "Work Isn’t a Wolf. It Won’t Run Off into the Woods",
+      "englishSummary": "A discussion about hard work takes a turn when the narrator remembers a Russian proverb and wants to head home.",
+      "english": {
+        "file": "102-en-a29449240831.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "102-cover-en-b6e5920c7159.webp",
+        "width": 520,
+        "height": 520
+      }
     },
     {
       "number": 103,
@@ -3195,24 +4317,35 @@
       "englishTitle": "Rosy Cheeks and Yeonjigonji",
       "russianSummary": "Глядя на румяные щёки в «Морозко», герой вспоминает корейские ёнчигончи и школьный спектакль, где сам примерил такой грим.",
       "korean": {
-        "file": "103-ko-2dcc7b44c497.webp",
-        "width": 1467,
-        "height": 1072
+        "file": "103-ko-f98724fb444c.webp",
+        "width": 1402,
+        "height": 1122
       },
       "koreanCover": {
-        "file": "103-cover-ko-7710a7b9e89f.webp",
+        "file": "103-cover-ko-8d1dda325cb1.webp",
         "width": 520,
-        "height": 380
+        "height": 416
       },
       "russian": {
-        "file": "103-ru-5edf49fed03b.webp",
-        "width": 1467,
-        "height": 1072
+        "file": "103-ru-b4a5f7a1febc.webp",
+        "width": 1402,
+        "height": 1122
       },
       "cover": {
-        "file": "103-cover-41dda3f6002e.webp",
+        "file": "103-cover-d14fdfd0c36f.webp",
         "width": 520,
-        "height": 380
+        "height": 416
+      },
+      "englishSummary": "Rosy cheeks in Morozko remind the narrator of Korean yeonjigonji and a photo from his high-school play.",
+      "english": {
+        "file": "103-en-0c1112f5a1ef.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "103-cover-en-8f77e3b1df01.webp",
+        "width": 520,
+        "height": 416
       }
     },
     {
@@ -3221,25 +4354,36 @@
       "russianTitle": "Пётр I инкогнито на верфи",
       "koreanSummary": "1697년, 러시아의 차르 표트르 1세가 신분을 숨기고 배 만드는 법을 배우러 조선소로 향했다. 그런데 일에 한창 열중하던 그를 누군가 “전하!” 하고 부른다. 과연 조선소에서 그의 정체를 모르는 사람이 한 명이라도 있었을까?",
       "category": "discovering-russia",
-      "englishTitle": "Peter the Great Incognito at the Shipyard",
+      "englishTitle": "Peter I Goes Undercover at a Shipyard",
       "russianSummary": "В 1697 году Пётр I отправляется учиться корабельному делу под чужим именем. На верфи, похоже, и без того все знают, кто он.",
       "korean": {
-        "file": "104-ko-e5149987f9bf.webp",
+        "file": "104-ko-81fbf4b5ad28.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "104-cover-ko-aad8f69072bd.webp",
+        "file": "104-cover-ko-bd827c5ee584.webp",
         "width": 520,
         "height": 416
       },
       "russian": {
-        "file": "104-ru-54c0561d7a0c.webp",
+        "file": "104-ru-565638f9c860.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "104-cover-febcfc9fae00.webp",
+        "file": "104-cover-7654d69a0e39.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "Peter I tries to learn shipbuilding incognito, but his fellow workers seem to know exactly who he is.",
+      "english": {
+        "file": "104-en-ea88211c472b.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "104-cover-en-da3f4a582cfa.webp",
         "width": 520,
         "height": 416
       }
@@ -3250,25 +4394,36 @@
       "russianTitle": "У спама нет границ",
       "koreanSummary": "한국에서 스팸 문자에 시달리던 나는 러시아 SNS인 VK에서는 좀 다를 거라 기대했다. 그런데 익숙한 부업 광고에 이어 이번엔 “아내가 필요하니?”라니. 초면에 벌써 결혼 얘기까지 나왔다.",
       "category": "discovering-russia",
-      "englishTitle": "Spam Has No Borders",
+      "englishTitle": "Spam Knows No Borders",
       "russianSummary": "Герой надеется, что во «ВКонтакте» будет меньше спама, но сталкивается с привычной рекламой и неожиданным предложением жениться.",
       "korean": {
-        "file": "105-ko-c38c14f1d56a.webp",
+        "file": "105-ko-618225e4d56a.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "105-cover-ko-50a62473b989.webp",
+        "file": "105-cover-ko-af87a7c7ef04.webp",
         "width": 520,
         "height": 416
       },
       "russian": {
-        "file": "105-ru-297a6aad929d.webp",
+        "file": "105-ru-9c3e50347eb3.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "105-cover-73c85a4ae387.webp",
+        "file": "105-cover-8e7260f751d3.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "After plenty of spam in Korea, the narrator discovers a familiar kind of message and an unfamiliar offer on VK.",
+      "english": {
+        "file": "105-en-eb5e2b62b0d8.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "105-cover-en-2c4de1189634.webp",
         "width": 520,
         "height": 416
       }
@@ -3280,25 +4435,36 @@
       "koreanSummary": "‘시가 그렇게 좋은가…?’ 궁금해하던 내게 친구가 예세닌의 〈여인에게 보내는 편지〉를 낭독하는 영상을 보여 줬다. 러시아어를 다 알아듣기엔 아직 한참 멀었는데, 옆에서 친구가 “감동받았어?” 하고 물었을 땐 이미 눈물을 훔치고 있었다.",
       "category": "poetry-and-folktales",
       "subcategory": "poetry",
-      "englishTitle": "Sergei Yesenin — Letter to a Woman",
+      "englishTitle": "Sergei Yesenin’s “Letter to a Woman”",
       "russianSummary": "Друг показывает герою, как актёр читает «Письмо к женщине» Есенина. Он понимает не все слова, но стихи всё равно трогают его.",
       "korean": {
-        "file": "106-ko-d74eeb46b2a0.webp",
+        "file": "106-ko-807de63e79fd.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "106-cover-ko-270f263f5fb0.webp",
+        "file": "106-cover-ko-463568ca2184.webp",
         "width": 520,
         "height": 416
       },
       "russian": {
-        "file": "106-ru-8db6d5be8424.webp",
+        "file": "106-ru-522ae107a12c.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "106-cover-7cbc21917b04.webp",
+        "file": "106-cover-738b81926b3f.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "A friend plays a reading of Yesenin’s poem, and the narrator is moved before he can understand every word.",
+      "english": {
+        "file": "106-en-2d89b0331c7b.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "106-cover-en-9f231e11a476.webp",
         "width": 520,
         "height": 416
       }
@@ -3309,25 +4475,36 @@
       "russianTitle": "А можно вместо шампанского газировку?",
       "koreanSummary": "러시아 영화 《Ёлки》에서 새해 소원을 비는 풍습을 알게 된 주인공. 술을 마시지 않는 그는 샴페인 대신 사이다로도 소원을 빌 수 있는지 묻는다.",
       "category": "film-and-video",
-      "englishTitle": "Can I Have Soda Instead of Champagne?",
+      "englishTitle": "Could I Use Lemon-Lime Soda Instead of Champagne?",
       "russianSummary": "В фильме «Ёлки» герой видит, как загадывают новогоднее желание, и спрашивает, можно ли заменить шампанское газировкой.",
       "korean": {
-        "file": "107-ko-b990bd2d81af.webp",
+        "file": "107-ko-f6e1c4f7647f.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "107-cover-ko-218b24a0a99f.webp",
+        "file": "107-cover-ko-94837a2ec1b4.webp",
         "width": 520,
         "height": 416
       },
       "russian": {
-        "file": "107-ru-63427d13c06a.webp",
+        "file": "107-ru-5f45bcc25d27.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "107-cover-081b10a51693.webp",
+        "file": "107-cover-8d10f8889126.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "A New Year custom in the film Yolki makes the narrator wonder if soda will work for his wish.",
+      "english": {
+        "file": "107-en-e1d86ad8e367.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "107-cover-en-e8dcfc12ec08.webp",
         "width": 520,
         "height": 416
       }
@@ -3342,22 +4519,33 @@
       "englishTitle": "Wait, I Can Read This!",
       "russianSummary": "Привыкнув к кириллице на уроках русского, герой узнаёт её и в монгольском. Прочитать слово и понять его — разные вещи.",
       "korean": {
-        "file": "108-ko-9df2de44746c.webp",
+        "file": "108-ko-5ac79a195910.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "108-cover-ko-46d7c20c2f4b.webp",
+        "file": "108-cover-ko-bf070339c2dc.webp",
         "width": 520,
         "height": 416
       },
       "russian": {
-        "file": "108-ru-9ad1c918b282.webp",
+        "file": "108-ru-29b0d916b2fc.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "108-cover-43864105068c.webp",
+        "file": "108-cover-6a1b9a9123ff.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "Recognizing Cyrillic in Mongolian and other languages teaches the narrator how much can still be lost between reading and understanding.",
+      "english": {
+        "file": "108-en-5337dafd8c30.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "108-cover-en-e24e7997a34b.webp",
         "width": 520,
         "height": 416
       }
@@ -3368,25 +4556,36 @@
       "russianTitle": "У нас в семье главный я!",
       "koreanSummary": "한국에서 만난 러시아인 부부. 당당하게 집안의 가장이라고 말하던 남편은 아내가 반죽을 부탁하자 웃으며 달려간다. ‘남편은 머리이고, 아내는 목이다’라는 속담을 떠올리게 하는 유쾌한 일상.",
       "category": "language-and-culture",
-      "englishTitle": "I'm the Head of This Family!",
+      "englishTitle": "I’m the Head of This Household!",
       "russianSummary": "Муж с улыбкой называет себя главой семьи, а затем сразу идёт замешивать тесто по просьбе жены. Вспоминается пословица про голову и шею.",
       "korean": {
-        "file": "109-ko-ec9df0d37207.webp",
+        "file": "109-ko-11abd2dd1450.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "109-cover-ko-fb46b0140a96.webp",
+        "file": "109-cover-ko-8f13719dea1e.webp",
         "width": 520,
         "height": 416
       },
       "russian": {
-        "file": "109-ru-ff1e4365fe4d.webp",
+        "file": "109-ru-e5e0268c8f34.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "109-cover-394fa73d424f.webp",
+        "file": "109-cover-73ce0caac2dd.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "A husband proudly declares himself head of the household and happily rushes off to knead dough when his wife calls.",
+      "english": {
+        "file": "109-en-8a733834c6d4.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "109-cover-en-de6078347820.webp",
         "width": 520,
         "height": 416
       }
@@ -3401,22 +4600,33 @@
       "englishTitle": "Kalmyk Tales — The Brave Lion",
       "russianSummary": "В калмыцкой сказке заяц и лев принимают своё отражение в колодце за чудовище. Их разные реакции помогают задуматься о смелости и безрассудстве.",
       "korean": {
-        "file": "110-ko-e73f27fd701c.webp",
+        "file": "110-ko-18f649b1e38c.webp",
         "width": 1254,
         "height": 1254
       },
       "koreanCover": {
-        "file": "110-cover-ko-647aa2759196.webp",
+        "file": "110-cover-ko-cb1831959c8a.webp",
         "width": 520,
         "height": 520
       },
       "russian": {
-        "file": "110-ru-d07cbc51fc80.webp",
+        "file": "110-ru-a92528227e71.webp",
         "width": 1254,
         "height": 1254
       },
       "cover": {
-        "file": "110-cover-933b5d909841.webp",
+        "file": "110-cover-a23fd3154fec.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishSummary": "A rabbit and a lion both mistake their reflections for monsters, with different outcomes in this Kalmyk folktale.",
+      "english": {
+        "file": "110-en-3c889514de8d.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "110-cover-en-9fb4c5fe7190.webp",
         "width": 520,
         "height": 520
       }
@@ -3427,25 +4637,36 @@
       "russianTitle": "Если позвать Софию на Красной площади",
       "koreanSummary": "모스크바 붉은 광장에서 친구 소피야를 부르자 여러 사람이 한꺼번에 돌아본다. 정작 찾던 친구는 바로 옆에 있었다.",
       "category": "language-and-culture",
-      "englishTitle": "Calling for Sofia in Red Square",
+      "englishTitle": "Why Are There So Many Sofias?",
       "russianSummary": "На Красной площади в Москве герой зовёт подругу Софию, и на её имя оборачиваются сразу несколько человек. А сама София оказывается совсем рядом.",
       "korean": {
-        "file": "111-ko-b430482df43e.webp",
+        "file": "111-ko-738b27caeef4.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "111-cover-ko-87460534e1a3.webp",
+        "file": "111-cover-ko-89efd890cea9.webp",
         "width": 520,
         "height": 416
       },
       "russian": {
-        "file": "111-ru-3ff38563dcc4.webp",
+        "file": "111-ru-51755d6dcff8.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "111-cover-9bdad544125f.webp",
+        "file": "111-cover-1ae5b2256302.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "Calling for Sofia in Red Square gets a surprising number of replies, while the right Sofia is already nearby.",
+      "english": {
+        "file": "111-en-1974028afe81.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "111-cover-en-84c2a6e1fc78.webp",
         "width": 520,
         "height": 416
       }
@@ -3454,28 +4675,39 @@
       "number": 112,
       "title": "용기 내어 러시아어로 인사했다",
       "russianTitle": "Я набрался смелости и заговорил по-русски",
-      "englishTitle": "Finding the Courage to Speak Russian",
+      "englishTitle": "Today I Found the Courage!",
       "koreanSummary": "토요일 퇴근길, 불빛 축제를 보던 주인공은 러시아어를 듣고 용기를 내어 말을 건다. 함께 연습해도 된다는 대답을 듣고 ‘아주 춥다’를 러시아어로 어떻게 말하는지도 배운다.",
       "russianSummary": "По дороге с работы герой слышит русскую речь среди праздничных огней и решается поздороваться. Новые знакомые соглашаются помочь ему с практикой и подсказывают, как сказать «очень холодно».",
       "category": "learning-russian",
       "subcategory": "lessons-and-practice",
       "korean": {
-        "file": "112-ko-d59c92c80332.webp",
+        "file": "112-ko-e80a8e6c9937.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "112-cover-ko-852d58438ba6.webp",
+        "file": "112-cover-ko-ae7e865f39d7.webp",
         "width": 520,
         "height": 416
       },
       "russian": {
-        "file": "112-ru-89201863f8a5.webp",
+        "file": "112-ru-626605b03753.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "112-cover-344403bfb73a.webp",
+        "file": "112-cover-052fa697bd97.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "The narrator approaches Russian speakers on the way home from work, practices a little, and learns how to say it’s very cold.",
+      "english": {
+        "file": "112-en-204ef502a9ad.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "112-cover-en-cfdbc1608dbe.webp",
         "width": 520,
         "height": 416
       }
@@ -3484,27 +4716,38 @@
       "number": 113,
       "title": "내 러시아 이름은 안드레이",
       "russianTitle": "Моё русское имя — Андрей",
-      "englishTitle": "My Russian Name Is Andrei",
+      "englishTitle": "My Name Is Andrei!",
       "koreanSummary": "친구가 자기 한국 이름은 혜리라고 소개한다. 러시아 이름을 생각해 본 적 없던 주인공은 친구들의 제안으로 안드레이라는 이름을 얻는다.",
       "russianSummary": "Подруга представляется своим корейским именем Хери. Герой ещё не думал о русском имени, и друзья предлагают ему имя Андрей.",
       "category": "language-and-culture",
       "korean": {
-        "file": "113-ko-d1f08c5d27ef.webp",
+        "file": "113-ko-56ba39e2f97b.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "113-cover-ko-a22b95f08628.webp",
+        "file": "113-cover-ko-c99766c84477.webp",
         "width": 520,
         "height": 416
       },
       "russian": {
-        "file": "113-ru-85e393a1e038.webp",
+        "file": "113-ru-43ad106165b2.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "113-cover-f026103dea23.webp",
+        "file": "113-cover-c88f852dde60.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "After a friend shares her Korean name, the narrator’s friends decide what Russian name would suit him.",
+      "english": {
+        "file": "113-en-4a6245b48776.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "113-cover-en-32fb1485a6e4.webp",
         "width": 520,
         "height": 416
       }
@@ -3513,28 +4756,39 @@
       "number": 114,
       "title": "시베리아 타타르 민담 〈지주와 일꾼〉",
       "russianTitle": "Сказка сибирских татар «Помещик и батрак»",
-      "englishTitle": "The Landowner and the Farmhand",
+      "englishTitle": "A Siberian Tatar Folktale, “The Landowner and the Farmhand”",
       "koreanSummary": "약속한 백 루블이 아까운 지주는 일꾼에게 곤란한 일을 차례로 시킨다. 일꾼이 곰과 숲의 요괴 슈랄레를 데려오고 곡식 창고의 고양이까지 찾아내자, 지주는 결국 품삯을 내준다.",
       "russianSummary": "Скупой помещик не хочет платить обещанные сто рублей и даёт батраку одно трудное поручение за другим. Тот приводит медведя, ловит лесного духа Шурале и находит в амбаре кота. В конце концов помещик платит.",
       "category": "poetry-and-folktales",
       "subcategory": "siberian-tatar-folktales",
       "korean": {
-        "file": "114-ko-0c56f82dd6b3.webp",
+        "file": "114-ko-1eb4c1a5e55e.webp",
         "width": 1254,
         "height": 1254
       },
       "koreanCover": {
-        "file": "114-cover-ko-9ddbd05e267c.webp",
+        "file": "114-cover-ko-4d249ef00c1a.webp",
         "width": 520,
         "height": 520
       },
       "russian": {
-        "file": "114-ru-e1f247171cf2.webp",
+        "file": "114-ru-8d68f2169719.webp",
         "width": 1254,
         "height": 1254
       },
       "cover": {
-        "file": "114-cover-9917ec89426d.webp",
+        "file": "114-cover-3356d343a19d.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishSummary": "A miserly landowner tries to avoid paying his worker, only to find that a bear, a forest spirit, and a cat change his mind.",
+      "english": {
+        "file": "114-en-db6b2c277dbd.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "114-cover-en-c737a55bba80.webp",
         "width": 520,
         "height": 520
       }
@@ -3543,28 +4797,39 @@
       "number": 115,
       "title": "고려대에서 울려 퍼진 네크라소프의 시",
       "russianTitle": "Стихи Некрасова в Университете Корё",
-      "englishTitle": "Nekrasov’s Poetry at Korea University",
+      "englishTitle": "Nekrasov’s Verse Rings Out at Korea University",
       "koreanSummary": "만화 속 고려대 학생총회에서 한 학생이 시의 두 구절을 낭송한다. 주인공은 그 구절이 19세기 러시아 시인 니콜라이 네크라소프의 작품에서 나왔다는 사실을 알아차린다.",
       "russianSummary": "На студенческом собрании в Университете Корё звучат две строки стихотворения. Герой узнаёт в них стихи Николая Некрасова, русского поэта XIX века.",
       "category": "poetry-and-folktales",
       "subcategory": "poetry",
       "korean": {
-        "file": "115-ko-6d7eb77380e3.webp",
+        "file": "115-ko-6da4205c7011.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "115-cover-ko-cca2c971aefa.webp",
+        "file": "115-cover-ko-ebb58626477d.webp",
         "width": 520,
         "height": 416
       },
       "russian": {
-        "file": "115-ru-9626947e191f.webp",
+        "file": "115-ru-c7b2bc74022b.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "115-cover-fb134832c195.webp",
+        "file": "115-cover-4fff48c92c1c.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "A familiar verse recited at a student assembly in the comic leads the narrator to the Russian poet Nikolai Nekrasov.",
+      "english": {
+        "file": "115-en-a7c2efa283a7.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "115-cover-en-90605b714f98.webp",
         "width": 520,
         "height": 416
       }
@@ -3573,27 +4838,38 @@
       "number": 116,
       "title": "이반 4세와 영조, 두 왕과 두 아들",
       "russianTitle": "Иван Грозный и Ёнджо: два правителя и два сына",
-      "englishTitle": "Ivan the Terrible and Yeongjo: Two Rulers and Two Sons",
+      "englishTitle": "Two Countries, Two Rulers, Two Fathers",
       "koreanSummary": "이반 4세와 아들의 죽음을 둘러싼 이야기를 들은 주인공은 조선의 영조와 사도세자를 떠올린다. 두 왕의 개혁과 비극적인 가족사를 나란히 살펴본다.",
       "russianSummary": "История об Иване Грозном и спорных обстоятельствах смерти его сына напоминает герою о короле Чосона Ёнджо и наследном принце Садо. Комикс сопоставляет реформы двух правителей и трагедии в их семьях.",
       "category": "discovering-russia",
       "korean": {
-        "file": "116-ko-57940c9d47f1.webp",
+        "file": "116-ko-1d13ea7a4710.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "116-cover-ko-d3b1b53d3e53.webp",
+        "file": "116-cover-ko-a1facdf97629.webp",
         "width": 520,
         "height": 416
       },
       "russian": {
-        "file": "116-ru-678d6fd9a9f6.webp",
+        "file": "116-ru-38fd14ad7353.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "116-cover-b091280ded0f.webp",
+        "file": "116-cover-d9be89956dac.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "The narrator compares the stories of Ivan IV and his son with King Yeongjo and Crown Prince Sado of Joseon.",
+      "english": {
+        "file": "116-en-e25c93697757.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "116-cover-en-325c6869dea5.webp",
         "width": 520,
         "height": 416
       }
@@ -3602,27 +4878,38 @@
       "number": 117,
       "title": "칼미키아의 알치기, 공기놀이를 닮았다",
       "russianTitle": "Калмыцкие альчики и корейская игра конги",
-      "englishTitle": "Kalmyk Knucklebones and Korean Gonggi",
+      "englishTitle": "I’ve Never Seen These Games. Why Do They Remind Me of My Childhood?",
       "koreanSummary": "칼미키아의 알치기를 본 주인공은 뼈를 던졌다 받는 모습에서 공기놀이를, 줄지어 놓은 뼈를 맞히는 모습에서 비석치기를 떠올린다.",
       "russianSummary": "Герой смотрит, как в Калмыкии подбрасывают и сбивают альчики, и вспоминает корейские игры конги и писокчхиги.",
       "category": "language-and-culture",
       "korean": {
-        "file": "117-ko-b489f57b044f.webp",
+        "file": "117-ko-a0c45ca4530b.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "117-cover-ko-bc621c60dd4b.webp",
+        "file": "117-cover-ko-db0c18ad3cb6.webp",
         "width": 520,
         "height": 416
       },
       "russian": {
-        "file": "117-ru-df38a674e927.webp",
+        "file": "117-ru-19f0fa0288e0.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "117-cover-8548d8426af8.webp",
+        "file": "117-cover-39ec1ce28f24.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "Kalmyk games played with sheep knucklebones bring back childhood memories of Korean gonggi and biseokchigi.",
+      "english": {
+        "file": "117-en-f95fa0f9ec83.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "117-cover-en-ba741f681307.webp",
         "width": 520,
         "height": 416
       }
@@ -3631,27 +4918,38 @@
       "number": 118,
       "title": "한글과 키릴 문자, 저마다의 역사",
       "russianTitle": "Хангыль и кириллица: у каждой азбуки своя история",
-      "englishTitle": "Hangul and Cyrillic, Each with a History",
+      "englishTitle": "So It’s Not Just Hangul...",
       "koreanSummary": "어릴 적 한글의 창제 이야기를 들었던 주인공이 러시아어 수업에서 글라골 문자와 키릴 문자의 유래를 배우며 다른 문자의 역사에도 눈을 돌린다.",
       "russianSummary": "В детстве герой узнаёт историю хангыля, а спустя годы на уроке русского языка открывает для себя историю глаголицы и кириллицы.",
       "category": "language-and-culture",
       "korean": {
-        "file": "118-ko-f6963f14234d.webp",
+        "file": "118-ko-52f52eaee97d.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "118-cover-ko-1f66abb31e8f.webp",
+        "file": "118-cover-ko-1656eb259c37.webp",
         "width": 520,
         "height": 416
       },
       "russian": {
-        "file": "118-ru-4770ed3fd827.webp",
+        "file": "118-ru-64265b6ba2d7.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "118-cover-f9fddcdda9e3.webp",
+        "file": "118-cover-45c7ac75a50d.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "A Russian lesson on Glagolitic and Cyrillic takes the narrator back to his first lessons about the origins of Hangul.",
+      "english": {
+        "file": "118-en-f149f909dcd2.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "118-cover-en-35620d6522bb.webp",
         "width": 520,
         "height": 416
       }
@@ -3660,31 +4958,83 @@
       "number": 119,
       "title": "정말 부끄러운건",
       "russianTitle": "По-настоящему стыдно",
-      "englishTitle": "What’s Truly Embarrassing",
+      "englishTitle": "What I’m Really Ashamed Of",
       "koreanSummary": "예약 날짜를 바꾸고 싶은 친구와 말이 통하지 않자, 주인공은 음성 번역으로 부탁을 알아듣고 대신 전화해도 될지 묻는다. 상대가 원하는 바를 모른 채 자기 판단대로 행동하는 게 정말 부끄러운 일임을 돌아본다.",
       "russianSummary": "Герой не сразу понимает, что подруга хочет перенести бронирование. Голосовой перевод помогает ему понять просьбу и спросить, можно ли позвонить за неё. Он задумывается о том, как неловко поступить по-своему, не поняв, чего хочет другой человек.",
       "category": "language-and-culture",
       "korean": {
-        "file": "119-ko-d17cc99d5682.webp",
+        "file": "119-ko-dcc62e902cf4.webp",
         "width": 1402,
         "height": 1122
       },
       "koreanCover": {
-        "file": "119-cover-ko-71c782dcd49b.webp",
+        "file": "119-cover-ko-ce6b1e8a25cd.webp",
         "width": 520,
         "height": 416
       },
       "russian": {
-        "file": "119-ru-e67f11ccb321.webp",
+        "file": "119-ru-4ff1d9b13e3d.webp",
         "width": 1402,
         "height": 1122
       },
       "cover": {
-        "file": "119-cover-32961bc5c796.webp",
+        "file": "119-cover-b07ff6ea7741.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "Voice translation helps a friend explain her reservation problem, and the narrator asks before offering to make the call.",
+      "english": {
+        "file": "119-en-3ec46eff3820.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "119-cover-en-d7ad62a183f8.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 120,
+      "category": "language-and-culture",
+      "title": "잘 먹는다고 칭찬했을 뿐인데…",
+      "russianTitle": "А я ведь просто хотел сделать комплимент...",
+      "koreanSummary": "잘 먹는 모습을 보고 칭찬을 건넸는데, 러시아 친구들에게는 많이 먹는다는 지적으로 들렸다. 서로 다른 문화에서 식사와 안부를 묻는 말이 어떻게 받아들여지는지 돌아본다.",
+      "russianSummary": "Герой хотел похвалить друзей из России за хороший аппетит, но его слова прозвучали как замечание. Он задумывается о том, как по-разному звучат вопросы о еде в разных культурах.",
+      "englishTitle": "I Was Just Complimenting Your Appetite...",
+      "englishSummary": "A Korean expression meant as praise for someone’s appetite lands differently with the narrator’s Russian friends.",
+      "korean": {
+        "file": "120-ko-d72d8d08eef0.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "120-cover-ko-584e4434947d.webp",
+        "width": 520,
+        "height": 416
+      },
+      "english": {
+        "file": "120-en-33cde5bf4054.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "120-cover-en-f4559e9547ce.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "120-ru-51b1aa429e51.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "120-cover-9c641dfa6192.webp",
         "width": 520,
         "height": 416
       }
     }
   ],
-  "englishTitle": "A Shy Korean Meets Russia"
+  "englishTitle": "A Shy Korean Meets Russia",
+  "schema": "mirtype.comics-cdn.v2"
 }
