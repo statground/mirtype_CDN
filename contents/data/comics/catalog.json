@@ -5033,6 +5033,47 @@
         "width": 520,
         "height": 416
       }
+    },
+    {
+      "number": 121,
+      "title": "그냥, 보고 싶어서.",
+      "russianTitle": "Просто я соскучился.",
+      "englishTitle": "I Just Missed You.",
+      "koreanSummary": "친구를 공항에서 배웅한 뒤 평소처럼 일하고 러시아어를 공부한다. 좋아하는 러시아 영화를 보다가 문득 그 친구가 보고 싶어 눈물이 난다.",
+      "russianSummary": "Проводив подругу в аэропорту, герой проводит день как обычно. За любимым русским фильмом он вдруг понимает, как сильно по ней скучает.",
+      "englishSummary": "After seeing a friend off at the airport, the narrator goes about his usual day. Watching a favorite Russian film, he suddenly realizes how much he misses her.",
+      "category": "meetings-and-daily-life",
+      "subcategory": "friendship",
+      "korean": {
+        "file": "121-ko-25bc97ac3376.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "english": {
+        "file": "121-en-81148c6bc98a.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "russian": {
+        "file": "121-ru-ada48ac96c06.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "121-cover-3767664d4ad6.webp",
+        "width": 520,
+        "height": 520
+      },
+      "koreanCover": {
+        "file": "121-cover-ko-1e7869b282e4.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishCover": {
+        "file": "121-cover-en-48fb5e94e46c.webp",
+        "width": 520,
+        "height": 520
+      }
     }
   ],
   "englishTitle": "A Shy Korean Meets Russia",

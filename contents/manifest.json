@@ -3063,8 +3063,8 @@
     },
     "data/comics/catalog.json": {
       "bundle": "library",
-      "bytes": 200814,
-      "sha256": "647e4cd1036313156ac377c0f1da42f64cbe123026418f9a0f7541c0804529d2"
+      "bytes": 202472,
+      "sha256": "9bba943d897b259a00a1b1c4f69d3a9f63af9ef73d5b501cf0b578f781eb3ff0"
     },
     "data/library/01-russian.json": {
       "bytes": 336624,
@@ -6735,6 +6735,36 @@
       "bytes": 98122,
       "sha256": "9c641dfa61929949477b0bf23fbb7a4c5402fc47ba89819e1aa8f175635b7346",
       "bundle": "comics-three-editions-6"
+    },
+    "assets/comics/121-ko-25bc97ac3376.webp": {
+      "bytes": 430188,
+      "sha256": "25bc97ac3376b2bff6fb3f6be874378f2057f62e0f66b17e2a41f9d3c2b505f0",
+      "bundle": "comics-three-editions-7"
+    },
+    "assets/comics/121-cover-ko-1e7869b282e4.webp": {
+      "bytes": 111954,
+      "sha256": "1e7869b282e436811d332a7932b4af7634e310e6b4a61ffe698f328d74385a3a",
+      "bundle": "comics-three-editions-7"
+    },
+    "assets/comics/121-ru-ada48ac96c06.webp": {
+      "bytes": 415452,
+      "sha256": "ada48ac96c065fdd9bcfa1f1bf994f8ca0f70ae032ebf9b633761a31e75eb434",
+      "bundle": "comics-three-editions-7"
+    },
+    "assets/comics/121-cover-3767664d4ad6.webp": {
+      "bytes": 109024,
+      "sha256": "3767664d4ad6e533e2c428eecab69fadda5e497beee7595e3cc05b72784f5659",
+      "bundle": "comics-three-editions-7"
+    },
+    "assets/comics/121-en-81148c6bc98a.webp": {
+      "bytes": 410600,
+      "sha256": "81148c6bc98a3acd73652c7d4a4328352f7ad3bf2ad046e8c7e07742dfa30710",
+      "bundle": "comics-three-editions-7"
+    },
+    "assets/comics/121-cover-en-48fb5e94e46c.webp": {
+      "bytes": 107408,
+      "sha256": "48fb5e94e46c1d5772652b5512fc0d20b9ace167cc4d02837649ce9626fa3a00",
+      "bundle": "comics-three-editions-7"
     }
   },
   "credits": {
@@ -6761,6 +6791,7 @@
     "comics-three-editions-3": "98a8f26d6c5dd8d049b8fde26f70ae000817e908",
     "comics-three-editions-4": "093a45cbbf3f89c9c0a993283ba4f57cfbb6989a",
     "comics-three-editions-5": "c3674e9dd3a7a0e1d03edaa1182aaf513854b6e2",
-    "comics-three-editions-6": "872fa342d593084ebecb8dc46de80b2d7797dfc2"
+    "comics-three-editions-6": "872fa342d593084ebecb8dc46de80b2d7797dfc2",
+    "comics-three-editions-7": "9b7e17ffbdb7a6208d21c6021a31576effcaf8b0"
   }
 }
