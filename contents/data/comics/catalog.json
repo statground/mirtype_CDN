@@ -1,0 +1,5081 @@
+{
+  "title": "소심한 한국인이 러시아를 만나다",
+  "russianTitle": "Скромный кореец знакомится с Россией",
+  "topics": [
+    {
+      "title": "만남과 일상",
+      "russianTitle": "Встречи и будни",
+      "slug": "meetings-and-daily-life",
+      "subtopics": [
+        {
+          "title": "만남과 우정",
+          "russianTitle": "Встречи и дружба",
+          "slug": "friendship",
+          "englishTitle": "Meeting People and Making Friends"
+        },
+        {
+          "title": "서울 산책",
+          "russianTitle": "Прогулки по Сеулу",
+          "slug": "seoul-walks",
+          "englishTitle": "Walks Around Seoul"
+        }
+      ],
+      "englishTitle": "Meetings and Everyday Life"
+    },
+    {
+      "title": "러시아 알아가기",
+      "russianTitle": "Узнаём Россию",
+      "slug": "discovering-russia",
+      "subtopics": [],
+      "englishTitle": "Discovering Russia"
+    },
+    {
+      "title": "러시아어 배우기",
+      "russianTitle": "Учим русский",
+      "slug": "learning-russian",
+      "subtopics": [
+        {
+          "title": "배우고 싶은 마음",
+          "russianTitle": "Желание учиться",
+          "slug": "motivation",
+          "englishTitle": "Finding Motivation"
+        },
+        {
+          "title": "수업과 연습",
+          "russianTitle": "Уроки и практика",
+          "slug": "lessons-and-practice",
+          "englishTitle": "Lessons and Practice"
+        },
+        {
+          "title": "실수와 발견",
+          "russianTitle": "Ошибки и открытия",
+          "slug": "mistakes-and-discoveries",
+          "englishTitle": "Mistakes and Discoveries"
+        }
+      ],
+      "englishTitle": "Learning Russian"
+    },
+    {
+      "title": "음식 이야기",
+      "russianTitle": "Истории о еде",
+      "slug": "food",
+      "subtopics": [],
+      "englishTitle": "Food Stories"
+    },
+    {
+      "title": "영화와 영상",
+      "russianTitle": "Кино и видео",
+      "slug": "film-and-video",
+      "subtopics": [],
+      "englishTitle": "Film and Video"
+    },
+    {
+      "title": "말과 문화 차이",
+      "russianTitle": "Общение и культурные различия",
+      "slug": "language-and-culture",
+      "subtopics": [],
+      "englishTitle": "Language and Cultural Differences"
+    },
+    {
+      "title": "시와 옛이야기",
+      "russianTitle": "Стихи и сказки",
+      "slug": "poetry-and-folktales",
+      "subtopics": [
+        {
+          "title": "시",
+          "russianTitle": "Поэзия",
+          "slug": "poetry",
+          "englishTitle": "Poetry"
+        },
+        {
+          "title": "러시아 전래동화",
+          "russianTitle": "Русские народные сказки",
+          "slug": "russian-folktales",
+          "englishTitle": "Russian Folktales"
+        },
+        {
+          "title": "칼미크 민담",
+          "russianTitle": "Калмыцкие сказки",
+          "slug": "kalmyk-folktales",
+          "englishTitle": "Kalmyk Folktales"
+        },
+        {
+          "title": "시베리아 타타르 민담",
+          "russianTitle": "Сказки сибирских татар",
+          "slug": "siberian-tatar-folktales",
+          "englishTitle": "Siberian Tatar Folktales"
+        },
+        {
+          "title": "볼가 타타르 민담",
+          "russianTitle": "Сказки волжских татар",
+          "slug": "volga-tatar-folktales",
+          "englishTitle": "Volga Tatar Folktales"
+        },
+        {
+          "title": "한국 신화, 민담",
+          "russianTitle": "Корейские мифы и народные сказки",
+          "slug": "korean-myths",
+          "englishTitle": "Korean Myths and Folktales"
+        },
+        {
+          "title": "러시아 문학",
+          "russianTitle": "Русская литература",
+          "slug": "russian-literature",
+          "englishTitle": "Russian Literature"
+        }
+      ],
+      "englishTitle": "Poetry and Folktales"
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "koreanSummary": "러시아인은 잘 웃지 않는다는 말을 듣고 긴장했다. 첫 만남에서 친구들이 환하게 웃는 모습을 보자 긴장이 풀린다.",
+      "russianSummary": "Перед первой встречей герой переживает, что русские друзья окажутся суровыми. Их тёплые улыбки быстро развеивают тревогу.",
+      "title": "러시아인은 웃지 않는다고?",
+      "russianTitle": "Русские не улыбаются?",
+      "category": "meetings-and-daily-life",
+      "subcategory": "friendship",
+      "russian": {
+        "file": "1-ru-8140e22fd995.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "1-cover-df95b153d487.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "1-ko-33c8971adbc5.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "1-cover-ko-d9a763ab0832.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Don’t Russians Smile?",
+      "englishSummary": "A shy Korean expects a solemn first meeting, then finds himself welcomed with broad smiles.",
+      "english": {
+        "file": "1-en-fc66f450e68a.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "1-cover-en-4a5ae2f5962f.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 2,
+      "koreanSummary": "러시아에서 온 사람들은 모두 비슷할 줄 알았다. 서로 다른 민족과 종교를 가진 친구들을 만나며 그 생각이 바뀐다.",
+      "russianSummary": "Герой знакомится с людьми из России разных народов и вероисповеданий и понимает, как мало знал о разнообразии страны.",
+      "title": "러시아에는 슬라브인만 살까?",
+      "russianTitle": "В России живут только славяне?",
+      "category": "discovering-russia",
+      "subcategory": "",
+      "russian": {
+        "file": "2-ru-740bf8b1e59c.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "2-cover-1a4687c19e89.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "2-ko-5b58c2fd5ff6.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "2-cover-ko-62e316ec571b.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Are Slavs the Only People in Russia?",
+      "englishSummary": "Meeting friends of different ethnicities and faiths changes what the narrator thinks he knows about Russia.",
+      "english": {
+        "file": "2-en-e37e7ad1647d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "2-cover-en-80d244daaa9e.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 3,
+      "koreanSummary": "러시아어를 배우기 시작하자 체부라시카와 푸시킨, 영화 《형제》가 눈에 들어온다. 새로 만난 친구들과도 이야깃거리가 늘어난다.",
+      "russianSummary": "Русский язык открывает герою Чебурашку, Пушкина и фильм «Брат». А с новыми друзьями появляется всё больше тем для разговора.",
+      "title": "러시아어로 여는 새로운 세계",
+      "russianTitle": "Русский язык открывает новый мир",
+      "category": "learning-russian",
+      "subcategory": "motivation",
+      "russian": {
+        "file": "3-ru-1be1af5a4449.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "3-cover-115c172e54b2.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "3-ko-c8694b0050bf.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "3-cover-ko-2aa7df8c5d59.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Russian Opens Up a New World",
+      "englishSummary": "Learning Russian introduces the narrator to Cheburashka, Pushkin, new films, and new friends.",
+      "english": {
+        "file": "3-en-70c60c981147.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "3-cover-en-171d43eb6477.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 4,
+      "koreanSummary": "서울의 러시아 거리에서 나폴레옹 케이크를 처음 먹는다. 겹겹이 쌓인 케이크의 단맛은 생각보다 훨씬 강하다.",
+      "russianSummary": "На русской улице в Сеуле герой впервые пробует торт «Наполеон» и удивляется тому, насколько он сладкий.",
+      "title": "나폴레옹 케이크의 강렬한 단맛",
+      "russianTitle": "Торт «Наполеон»: вот это сладость!",
+      "category": "food",
+      "subcategory": "",
+      "russian": {
+        "file": "4-ru-f72077cdb67a.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "4-cover-75d735030e50.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "4-ko-66a6c06fb101.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "4-cover-ko-8b1611d244a4.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Napoleon Cake: Now That’s Sweet!",
+      "englishSummary": "A first bite of layered Napoleon cake in Seoul’s Russian neighborhood comes with a surprisingly sweet kick.",
+      "english": {
+        "file": "4-en-2669b7d94b55.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "4-cover-en-df88a49b26b9.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 5,
+      "koreanSummary": "새빨간 보르시가 낯설어 한 숟갈만 조심스럽게 떠 본다. 색에 놀랐던 주인공은 마음에 드는 러시아 음식을 하나 더 찾는다.",
+      "russianSummary": "Ярко-красный борщ сначала настораживает героя. Но уже после первой ложки он понимает, что нашёл новое любимое блюдо.",
+      "title": "빨간 보르시의 반전",
+      "russianTitle": "Красный борщ: приятный сюрприз",
+      "category": "food",
+      "subcategory": "",
+      "russian": {
+        "file": "5-ru-a8d4e1c4f743.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "5-cover-9d0df80fb94d.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "5-ko-4e0f33acc982.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "5-cover-ko-93c814ef743f.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Red Borscht Took Me by Surprise",
+      "englishSummary": "A tentative spoonful of bright red borscht turns an unfamiliar dish into a new favorite.",
+      "english": {
+        "file": "5-en-ef1d07436749.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "5-cover-en-951a5900876d.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 6,
+      "koreanSummary": "《형제》, 《보로실로프 저격수》, 《리바이어던》을 보고 러시아 영화가 어렵게 느껴진다. 친구의 조언을 듣고 다른 작품도 찾아보기로 한다.",
+      "russianSummary": "После «Брата», «Ворошиловского стрелка» и «Левиафана» герою хочется понять, бывают ли русские фильмы другими. Друг советует, что посмотреть дальше.",
+      "title": "영화 《형제(Брат)》·《보로실로프 저격수》·《리바이어던》 — 영화 속 러시아가 전부일까?",
+      "russianTitle": "Фильмы «Брат», «Ворошиловский стрелок», «Левиафан» — вся ли Россия такая, как в кино?",
+      "category": "film-and-video",
+      "subcategory": "",
+      "russian": {
+        "file": "6-ru-b8f06be2dec5.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "6-cover-f6096d49113a.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "6-ko-4d1808e4713a.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "6-cover-ko-d9efa1f0d3a2.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Brother, Voroshilov Sharpshooter and Leviathan — Is Russia Really Like the Movies?",
+      "englishSummary": "Three Russian films leave the narrator with big questions and a friend’s advice to keep watching.",
+      "english": {
+        "file": "6-en-755d780bf8a6.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "6-cover-en-ae39557d0b62.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 7,
+      "koreanSummary": "러시아를 이해하려고 《피터 FM》과 《Кто куда》를 보기 시작했다. 웃고 울며 보다 보니 어느새 다음 영상이 기다려진다.",
+      "russianSummary": "Герой включает «Питер FM» и «Кто куда», чтобы лучше понять Россию, а потом замечает, что смотрит уже ради удовольствия.",
+      "title": "영화 《피터 FM》·프로그램 《Кто куда》 — 어느새 러시아 콘텐츠의 팬",
+      "russianTitle": "Фильм «Питер FM» и программа «Кто куда» — незаметно становлюсь фанатом",
+      "category": "film-and-video",
+      "subcategory": "",
+      "russian": {
+        "file": "7-ru-c50b8ede864c.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "7-cover-13b7905d4448.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "7-ko-da6056ef210f.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "7-cover-ko-723e580f5ebc.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Peter FM and Kto Kuda — How I Became a Fan of Russian Shows and Films",
+      "englishSummary": "The narrator starts watching Russian shows and films to learn about the country and ends up hooked.",
+      "english": {
+        "file": "7-en-b8b32db7c176.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "7-cover-en-fe6bdc79672c.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 8,
+      "koreanSummary": "러시아 영화를 보고 싶어 친구들에게 도움을 청한다. 그러다 모임에서 개인 메시지를 보내면 안 된다는 규칙을 잘못 이해했음을 알게 된다.",
+      "russianSummary": "Герой просит друзей помочь с просмотром русского фильма и неожиданно запутывается в правилах личной переписки в группе.",
+      "title": "영화만 보고 싶었을 뿐인데",
+      "russianTitle": "Мне просто хотелось посмотреть кино",
+      "category": "language-and-culture",
+      "subcategory": "",
+      "russian": {
+        "file": "8-ru-6fdb34b29121.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "8-cover-286865d74dab.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "8-ko-b37081a67a26.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "8-cover-ko-c2a7c0d787f0.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "I Just Wanted to Watch a Movie",
+      "englishSummary": "Looking for help watching a Russian film, the narrator discovers he misunderstood the group’s rules about private messages.",
+      "english": {
+        "file": "8-en-3b04ddd24253.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "8-cover-en-ff7dc5c1ddef.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 9,
+      "koreanSummary": "친구가 어떤 말이 무례하게 들릴 수 있다고 알려 주자 진땀부터 난다. 사과를 거듭하고서야 친구가 왜 그 말을 해 줬는지 이해한다.",
+      "russianSummary": "Подруга говорит, что его слова могут прозвучать невежливо. Герой бросается извиняться и лишь потом понимает, что это был дружеский совет.",
+      "title": "친구의 조언에 혼자 진땀",
+      "russianTitle": "Дружеский совет — а я уже в холодном поту",
+      "category": "language-and-culture",
+      "subcategory": "",
+      "russian": {
+        "file": "9-ru-f8a5efadda50.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "9-cover-eb35758f2eb6.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "9-ko-2ad7a6bfff30.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "9-cover-ko-70ffbca0988e.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "A Friend’s Advice Left Me in a Cold Sweat",
+      "englishSummary": "A friend points out how a remark might sound rude, and a flurry of apologies gives way to understanding.",
+      "english": {
+        "file": "9-en-9d8c26942c3a.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "9-cover-en-4f2bb73736a4.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 10,
+      "koreanSummary": "충청도식으로 말을 돌려 하던 습관은 러시아어로 옮겨도 따라온다. 친구는 결국 무슨 뜻이었는지 한 번 더 묻는다.",
+      "russianSummary": "Привычка говорить намёками, знакомая герою по Чхунчхондо, остаётся и в русском. Другу приходится переспросить, что он имел в виду.",
+      "title": "번역해도 남는 충청도 화법",
+      "russianTitle": "Манера речи Чхунчхондо не теряется в переводе",
+      "category": "language-and-culture",
+      "subcategory": "",
+      "russian": {
+        "file": "10-ru-9cec94d6cd7e.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "10-cover-6bd1cfb1a059.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "10-ko-cd6cdfbee5fa.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "10-cover-ko-43ab34ad1729.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "My Chungcheong Way of Talking Survives Translation",
+      "englishSummary": "Even in Russian, the narrator’s habit of speaking indirectly leaves his friend asking what he means.",
+      "english": {
+        "file": "10-en-1af372b23f34.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "10-cover-en-368da09b1149.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 11,
+      "koreanSummary": "강남스타일 조형물이 썩 마음에 들지 않았던 주인공. 러시아 친구들이 신나게 말춤을 추자 결국 같이 춤을 춘다.",
+      "russianSummary": "Памятник Gangnam Style герою сначала не нравится. Но русские друзья так весело пускаются в пляс, что он присоединяется.",
+      "title": "노래 《강남스타일》 — 친구들과 함께 추는 말춤",
+      "russianTitle": "Песня «Gangnam Style» — «лошадиный танец» с друзьями",
+      "category": "meetings-and-daily-life",
+      "subcategory": "seoul-walks",
+      "russian": {
+        "file": "11-ru-92f67de53618.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "11-cover-5fc5049cf61a.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "11-ko-b69264561aa5.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "11-cover-ko-04f09eec4097.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "“Gangnam Style” — Doing the Horse Dance with Friends",
+      "englishSummary": "A skeptical narrator gives in to his Russian friends’ enthusiasm and joins them in the horse dance.",
+      "english": {
+        "file": "11-en-0c54cd18ab3e.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "11-cover-en-26e895b13fe2.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 12,
+      "koreanSummary": "러시아어 학습 사이트 RussianDose에 커피 한 잔을 후원하고 싶었지만 마음처럼 되지 않았다. 감사 인사를 보낸 뒤 다정한 답장이 온다.",
+      "russianSummary": "Герой хочет угостить создателей RussianDose кофе, но не получается. В ответ на его благодарность ему пишут, что тёплые слова уже подарок.",
+      "title": "RussianDose — 커피보다 따뜻한 감사의 말",
+      "russianTitle": "RussianDose — слова благодарности теплее кофе",
+      "category": "meetings-and-daily-life",
+      "subcategory": "friendship",
+      "russian": {
+        "file": "12-ru-bddac58959b5.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "12-cover-e5c9c35a24f2.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "12-ko-d64934df531f.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "12-cover-ko-07a35eef23fb.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "RussianDose — A Thank-You Warmer Than Coffee",
+      "englishSummary": "A failed attempt to buy the people behind RussianDose a coffee leads to a kind exchange of messages.",
+      "english": {
+        "file": "12-en-159221e764ba.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "12-cover-en-e02625564f6a.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 13,
+      "koreanSummary": "두 번째로 만난 러시아 친구에게 순서대로 별명을 붙였다. 친구의 반응을 보고 그 표현이 전혀 다른 뜻으로 들릴 수 있음을 배운다.",
+      "russianSummary": "Герой придумывает прозвище для второго русского знакомого и по его реакции понимает, как двусмысленно это прозвучало.",
+      "title": "나의 두 번째 러시아인?",
+      "russianTitle": "Моя вторая русская?",
+      "category": "language-and-culture",
+      "subcategory": "",
+      "russian": {
+        "file": "13-ru-a14cf60360b1.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "13-cover-847a47efac4d.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "13-ko-e4c339f388f2.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "13-cover-ko-c186084ee091.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "My Second Russian?",
+      "englishSummary": "A nickname for the second Russian friend the narrator met turns out to carry an unintended meaning.",
+      "english": {
+        "file": "13-en-543cf0ed9438.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "13-cover-en-b5374822c77f.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 14,
+      "koreanSummary": "러시아어 실력이 좀처럼 늘지 않아 힘이 빠진다. 평소 말이 적던 친구가 건넨 한마디에 다시 공부할 힘이 난다.",
+      "russianSummary": "Герою кажется, что его русский стоит на месте. Несколько слов от обычно немногословного друга помогают не бросить учёбу.",
+      "title": "중요한 건 포기하지 않는 마음",
+      "russianTitle": "Главное — не сдаваться",
+      "category": "learning-russian",
+      "subcategory": "motivation",
+      "russian": {
+        "file": "14-ru-51458d5307f1.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "14-cover-e6fddbea4707.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "14-ko-c4104393e448.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "14-cover-ko-7211d93da8d9.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "What Matters Is Not Giving Up",
+      "englishSummary": "A quiet friend offers a few words of encouragement when progress in Russian feels out of reach.",
+      "english": {
+        "file": "14-en-17441662e5ea.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "14-cover-en-0629fa964f69.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 15,
+      "koreanSummary": "러시아어로 화장실에 간다고 말하려던 주인공. 문장 하나가 엉뚱하게 나오는 바람에 친구들 사이에서 새 별명을 얻는다.",
+      "russianSummary": "Герой хочет сказать по-русски, что идёт в туалет. Из-за оговорки друзья ещё долго зовут его «туалетом».",
+      "title": "나는 화장실이야",
+      "russianTitle": "Я — туалет",
+      "category": "learning-russian",
+      "subcategory": "mistakes-and-discoveries",
+      "russian": {
+        "file": "15-ru-591af2455ab8.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "15-cover-b3f785e7143e.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "15-ko-774aa4e142f2.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "15-cover-ko-a66c1740476f.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "I’m a Toilet",
+      "englishSummary": "One wrong Russian sentence turns a trip to the restroom into a new nickname.",
+      "english": {
+        "file": "15-en-0c1544214693.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "15-cover-en-ce85e0c33e02.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 16,
+      "koreanSummary": "러시아어 수업을 놓칠까 봐 친구의 노트를 빌린다. 글씨를 펼쳐 본 순간, 수업보다 먼저 필기체부터 배워야 할 판이다.",
+      "russianSummary": "Герой просит конспект, чтобы наверстать урок русского, но сперва ему предстоит разобрать рукописный русский текст.",
+      "title": "러시아어 필기체의 벽",
+      "russianTitle": "Русский почерк — ещё один барьер",
+      "category": "learning-russian",
+      "subcategory": "lessons-and-practice",
+      "russian": {
+        "file": "16-ru-b3d9711f8134.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "16-cover-68fed8c76bf9.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "16-ko-7391109bf26f.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "16-cover-ko-d67a4c9e6f1e.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Up Against Russian Cursive",
+      "englishSummary": "Borrowing class notes seems like a good idea until the narrator sees them written in Russian cursive.",
+      "english": {
+        "file": "16-en-ff4aece2feba.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "16-cover-en-36843359298f.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 17,
+      "koreanSummary": "질문을 시작할 때마다 죄송하다고 말하던 주인공에게 러시아 친구가 되묻는다. 덕분에 평소 의식하지 않던 말버릇을 돌아본다.",
+      "russianSummary": "Герой начинает каждый вопрос с извинения. Русскому другу это кажется странным, и разговор заходит о привычках в речи.",
+      "title": "왜 자꾸 미안하다고 해요?",
+      "russianTitle": "Почему ты всё время извиняешься?",
+      "category": "language-and-culture",
+      "subcategory": "",
+      "russian": {
+        "file": "17-ru-2b3ae666bb18.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "17-cover-5d387a7274d6.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "17-ko-b4733612cfd8.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "17-cover-ko-d53cf4caf963.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Why Do You Keep Apologizing?",
+      "englishSummary": "A Russian friend asks why every question starts with an apology, prompting the narrator to rethink a habit.",
+      "english": {
+        "file": "17-en-b835c0173d01.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "17-cover-en-2b74757123ee.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 18,
+      "koreanSummary": "재채기할 때마다 친구가 «Будь здоров!»라고 인사해 준다. 고마운 말이 계속 들리는 이유는 에어컨 바로 아래에 있었다.",
+      "russianSummary": "После каждого чиха друг говорит: «Будь здоров!» Герою приятно, хотя в этой истории есть и виновник — кондиционер.",
+      "title": "재채기할 때마다 Будь здоров!",
+      "russianTitle": "На каждый чих — «Будь здоров!»",
+      "category": "meetings-and-daily-life",
+      "subcategory": "friendship",
+      "russian": {
+        "file": "18-ru-c1a6a599442d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "18-cover-21f6e5043646.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "18-ko-03b60d043a2d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "18-cover-ko-3667e8fb7158.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Every Sneeze Gets a “Будь здоров!”",
+      "englishSummary": "A friend has a Russian blessing for every sneeze, and the air conditioner keeps giving her reasons to say it.",
+      "english": {
+        "file": "18-en-58bc4f2cc296.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "18-cover-en-faf4f92d6fe9.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 19,
+      "koreanSummary": "정신없이 일하다 한국인 동료의 질문에 러시아어로 대답해 버린다. 공부한 말이 어느새 먼저 튀어나올 만큼 익숙해졌다.",
+      "russianSummary": "В разгар рабочего дня герой отвечает корейскому коллеге по-русски и удивляется, что ответ пришёл сам собой.",
+      "title": "회사에서 튀어나온 러시아어",
+      "russianTitle": "На работе вдруг вырвалось по-русски",
+      "category": "learning-russian",
+      "subcategory": "mistakes-and-discoveries",
+      "russian": {
+        "file": "19-ru-2a8e4659bc94.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "19-cover-346940d878e8.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "19-ko-9f20b3fac498.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "19-cover-ko-2be6f7f36f3a.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "When Russian Slipped Out at Work",
+      "englishSummary": "A busy day at work catches the narrator replying to a Korean colleague in Russian.",
+      "english": {
+        "file": "19-en-c07f849a63bb.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "19-cover-en-3cb6f61b8e07.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 20,
+      "koreanSummary": "지하철에서 만난 러시아인에게 서툰 말로 인사를 건넨다. 용기를 내기까지는 오래 걸렸지만 돌아온 반응은 생각보다 따뜻하다.",
+      "russianSummary": "Герой долго решается заговорить по-русски с попутчиком в метро. Его неуверенное приветствие встречают с неожиданной теплотой.",
+      "title": "지하철에서 만난 러시아인",
+      "russianTitle": "Встреча с русским в метро",
+      "category": "meetings-and-daily-life",
+      "subcategory": "friendship",
+      "russian": {
+        "file": "20-ru-a1aa1857e73d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "20-cover-c35ff15e4870.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "20-ko-7d0b3278386c.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "20-cover-ko-856c2d7a023e.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Meeting a Russian on the Subway",
+      "englishSummary": "The narrator works up the courage to greet someone in Russian on the subway and receives a warm reply.",
+      "english": {
+        "file": "20-en-837af2b353b8.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "20-cover-en-4b1239ecaf07.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 21,
+      "koreanSummary": "친구에게서 들은 러시아어 속어를 수업에서 신나게 써 본다. 말뜻을 아는 것만큼 어디서 써도 되는지 아는 게 중요하다.",
+      "russianSummary": "Герой приносит на урок русское словечко, которое услышал от друга. Теперь предстоит узнать, когда оно уместно.",
+      "title": "친구가 알려준 러시아어 속어",
+      "russianTitle": "Русский сленг от друга",
+      "category": "learning-russian",
+      "subcategory": "mistakes-and-discoveries",
+      "russian": {
+        "file": "21-ru-f07d86c72e4e.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "21-cover-d934c357a1a1.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "21-ko-e50e889b1a6e.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "21-cover-ko-5f911f3ca26e.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Russian Slang I Learned from a Friend",
+      "englishSummary": "Testing slang in class teaches the narrator that knowing when to use it matters as much as knowing what it means.",
+      "english": {
+        "file": "21-en-9de1db79ea6f.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "21-cover-en-fb1f9acfe3b1.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 22,
+      "koreanSummary": "선생님의 고향 칼미키아가 궁금해져 칼미크어 인사를 배운다. 조심스럽게 건넨 한마디는 선생님의 어머니에게까지 전해진다.",
+      "russianSummary": "Герой узнаёт о родной Калмыкии преподавательницы и здоровается с ней по-калмыцки. Приветствие радует и её маму.",
+      "title": "칼미크어 인사 한마디",
+      "russianTitle": "Приветствие на калмыцком",
+      "category": "discovering-russia",
+      "subcategory": "",
+      "russian": {
+        "file": "22-ru-f96dd0f8a981.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "22-cover-93a6bd0aa6de.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "22-ko-269bf42ac89b.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "22-cover-ko-2d6bd45b76dc.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "A Greeting in Kalmyk",
+      "englishSummary": "Curious about his teacher’s home, the narrator learns a Kalmyk greeting that finds its way to her mother.",
+      "english": {
+        "file": "22-en-25d8656ea99f.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "22-cover-en-fd1c91ccf41c.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 23,
+      "koreanSummary": "수업에서 칼미키아의 자연과 문화를 접한 날, 더 알고 싶어 영상 하나를 찾아본다. 한 편이 두 편이 되더니 어느새 하루가 간다.",
+      "russianSummary": "Урок о природе и культуре Калмыкии увлекает героя так, что после занятий он проводит весь день за видео о республике.",
+      "title": "칼미키아에 빠진 하루",
+      "russianTitle": "Целый день под впечатлением от Калмыкии",
+      "category": "discovering-russia",
+      "subcategory": "",
+      "russian": {
+        "file": "23-ru-c8c91c3a9ca2.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "23-cover-6888f4c89291.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "23-ko-7b5f1c971a12.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "23-cover-ko-b5f65989b199.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "A Day Captivated by Kalmykia",
+      "englishSummary": "A lesson about Kalmykia leads to one video, then another, and an entire day of discovery.",
+      "english": {
+        "file": "23-en-89b4902ff95f.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "23-cover-en-d757496827eb.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 24,
+      "koreanSummary": "여러 언어로 다정한 인사를 써 보다가 ‘달링’과 ‘자기야’에 부딪힌다. 같은 친근함도 말과 상대에 따라 다르게 들린다.",
+      "russianSummary": "Рассылая тёплые приветствия на разных языках, герой замечает, что «darling» и корейское «чагия» звучат для друзей совсем по-разному.",
+      "title": "친구에게 ‘달링’이라고 불러도 될까?",
+      "russianTitle": "Можно ли называть друга «дарлинг»?",
+      "category": "language-and-culture",
+      "subcategory": "",
+      "russian": {
+        "file": "24-ru-c729b0ac1bb8.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "24-cover-fc76dbfefb26.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "24-ko-e0d0bd2f09bf.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "24-cover-ko-f3c1eff12ff3.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Can I Call a Friend “Darling”?",
+      "englishSummary": "Friendly greetings in different languages raise a tricky question about how affectionate a word sounds.",
+      "english": {
+        "file": "24-en-cc0a8cc2cdf3.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "24-cover-en-6ce0f0edb380.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 25,
+      "koreanSummary": "Slow Russian 영상을 듣고 러시아어 문장을 열심히 따라 말한다. 연습을 계속하다 보니 여성형 표현까지 그대로 익히고 있었다.",
+      "russianSummary": "Герой повторяет фразы из Slow Russian и не сразу замечает, что копирует за ведущей даже формы женского рода.",
+      "title": "유튜브 ‘Slow Russian’ — 따라 말하기의 뜻밖의 함정",
+      "russianTitle": "«Slow Russian» на YouTube — неожиданная ловушка повторения",
+      "category": "learning-russian",
+      "subcategory": "mistakes-and-discoveries",
+      "russian": {
+        "file": "25-ru-82bb0b91ce17.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "25-cover-cb13e72062ac.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "25-ko-f87d71d67f6d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "25-cover-ko-7ed4cbb65ab0.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Slow Russian on YouTube — The Unexpected Pitfall of Repeating Along",
+      "englishSummary": "Repeating sentences from Slow Russian helps the narrator practice, until he realizes he has copied the feminine forms too.",
+      "english": {
+        "file": "25-en-5aa3ea483cca.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "25-cover-en-f541896e48db.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 26,
+      "koreanSummary": "칼미크 차 좀바를 직접 끓여 보고 제법 맛있다며 만족한다. 그러고 나니 진짜 좀바는 어떤 맛인지 더 궁금해진다.",
+      "russianSummary": "Герой варит дома калмыцкий чай джомбу. Ему вкусно, но теперь ещё интереснее узнать, какой бывает настоящая джомба.",
+      "title": "직접 만든 칼미키아 차, 좀바",
+      "russianTitle": "Сам сварил джомбу — калмыцкий чай",
+      "category": "food",
+      "subcategory": "",
+      "russian": {
+        "file": "26-ru-0ef9c62acb44.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "26-cover-6894f2ad3b66.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "26-ko-951715995e15.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "26-cover-ko-0749d8bf7576.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Making My Own Jomba, a Kalmyk Tea",
+      "englishSummary": "The narrator brews his own jomba and comes away even more curious about how the tea tastes in Kalmykia.",
+      "english": {
+        "file": "26-en-3776774f071e.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "26-cover-en-95d25ba8001d.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 27,
+      "koreanSummary": "러시아어로 친구를 위로하려고 진심을 담아 댓글을 쓴다. 다른 친구는 그 댓글을 읽고 전혀 다른 분위기를 느낀다.",
+      "russianSummary": "Герой пишет по-русски, чтобы поддержать друга. Другой читатель принимает искреннее утешение за флирт.",
+      "title": "위로와 플러팅",
+      "russianTitle": "Поддержка и флирт",
+      "category": "language-and-culture",
+      "subcategory": "",
+      "russian": {
+        "file": "27-ru-e79861b7608f.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "27-cover-3ad90054a114.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "27-ko-e8d4eaf7eeb8.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "27-cover-ko-5a53c76da48b.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Comforting or Flirting?",
+      "englishSummary": "A heartfelt comment meant to comfort a friend in Russian strikes another reader quite differently.",
+      "english": {
+        "file": "27-en-218f724c7a2c.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "27-cover-en-9218b1571c1e.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 28,
+      "koreanSummary": "러시아 전래동화 《콜로복》을 다시 읽는다. 굴러가는 빵의 모험보다 노부부의 끼니와 흙 묻은 빵이 먼저 걱정된다.",
+      "russianSummary": "Читая «Колобка» взрослым, герой больше думает об обеде стариков и о том, где успел побывать их хлеб, чем о самом побеге.",
+      "title": "러시아 동화 《콜로복》 — 어른의 눈으로 읽기",
+      "russianTitle": "Русская сказка «Колобок» — взгляд взрослого",
+      "category": "poetry-and-folktales",
+      "subcategory": "russian-folktales",
+      "russian": {
+        "file": "28-ru-2ee4ba1604f8.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "28-cover-53ce57085b95.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "28-ko-9cad24cacf94.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "28-cover-ko-9fc7790985f5.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "The Russian Tale of Kolobok Through Adult Eyes",
+      "englishSummary": "Rereading Kolobok as an adult, the narrator worries about the old couple’s supper and where that little bun has been.",
+      "english": {
+        "file": "28-en-4ae49c5a983b.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "28-cover-en-c867554c96b3.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 29,
+      "koreanSummary": "러시아에서 본 샤인머스캣의 가격에 친구들과 눈이 휘둥그레진다. 금 비료를 먹고 비행기 VIP석에 앉아 왔냐는 농담까지 나온다.",
+      "russianSummary": "Цена винограда Shine Muscat в России так удивляет друзей, что они шутят про золотые удобрения и перелёт на VIP-месте.",
+      "title": "VIP석을 탄 샤인머스캣",
+      "russianTitle": "Виноград Shine Muscat на VIP-месте",
+      "category": "food",
+      "subcategory": "",
+      "russian": {
+        "file": "29-ru-c7b4acdd4494.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "29-cover-c2a4c14d651e.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "29-ko-877e4f511c7d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "29-cover-ko-39f10573a2bf.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "A VIP Seat for Shine Muscat Grapes",
+      "englishSummary": "The price of Shine Muscat grapes in Russia starts a joke about gold fertilizer and a first-class flight.",
+      "english": {
+        "file": "29-en-62a3a3456717.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "29-cover-en-58f550a10342.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 30,
+      "koreanSummary": "러시아 친구가 한국에 오자 날씨가 갑자기 추워진다. 친구들은 《겨울왕국》의 엘사처럼 눈을 몰고 왔다며 장난친다.",
+      "russianSummary": "В день приезда русской подруги в Корею холодает, и друзья шутят, будто она привезла снег, как Эльза из «Холодного сердца».",
+      "title": "영화 《겨울왕국》 — 한국에 온 엘사",
+      "russianTitle": "Мультфильм «Холодное сердце» — Эльза в Корее",
+      "category": "meetings-and-daily-life",
+      "subcategory": "friendship",
+      "russian": {
+        "file": "30-ru-4734f3cb6831.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "30-cover-4f3a6bc1cc9c.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "30-ko-f854b5fce0ed.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "30-cover-ko-edaf43750001.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Frozen — Elsa Comes to Korea",
+      "englishSummary": "A Russian friend arrives just as the weather turns cold, so everyone jokes that Elsa brought the snow.",
+      "english": {
+        "file": "30-en-3394d2402143.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "30-cover-en-efd1f2385c49.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 31,
+      "koreanSummary": "러시아 문화를 꽤 알게 됐다고 자신하던 주인공. 빠르게 이어지는 친구들의 설명을 듣자 가장 먼저 떠오른 말은 ‘천천히’였다.",
+      "russianSummary": "Герой уже уверен, что многое знает о России. Но стоит друзьям заговорить быстрее, как он просит: «Пожалуйста, помедленнее!»",
+      "title": "천천히 말해 주세요!",
+      "russianTitle": "Говорите помедленнее, пожалуйста!",
+      "category": "learning-russian",
+      "subcategory": "lessons-and-practice",
+      "russian": {
+        "file": "31-ru-add995096895.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "31-cover-ea792652df61.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "31-ko-db08dc2c158d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "31-cover-ko-ccc04dd44517.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Please Speak Slowly!",
+      "englishSummary": "The narrator feels confident about Russian culture until friends start explaining it at full speed.",
+      "english": {
+        "file": "31-en-7b61d049e5f8.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "31-cover-en-ef04dd6fad95.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 32,
+      "koreanSummary": "러시아 친구들과 서울을 잠깐 걷자고 나섰다. 일곱 시간이 지나고서야 ‘가벼운 산책’의 기준이 서로 다르다는 걸 실감한다.",
+      "russianSummary": "Герой выходит с русскими друзьями немного прогуляться по Сеулу. Семь часов спустя у него уже другое представление о короткой прогулке.",
+      "title": "끝나지 않는 일곱 시간 산책",
+      "russianTitle": "Бесконечная семичасовая прогулка",
+      "category": "meetings-and-daily-life",
+      "subcategory": "seoul-walks",
+      "russian": {
+        "file": "32-ru-7741350be116.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "32-cover-617d834fd876.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "32-ko-04a2e9a9b891.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "32-cover-ko-78b470a1196b.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "The Never-Ending Seven-Hour Walk",
+      "englishSummary": "A short walk around Seoul turns into seven hours and a lesson in what counts as a stroll.",
+      "english": {
+        "file": "32-en-8bb8c130319f.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "32-cover-en-a21a25b9d3bc.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 33,
+      "koreanSummary": "늘 지나치던 동네를 이번에는 혼자 느긋하게 걷는다. 발걸음을 늦추자 눈에 띄지 않던 가게와 먹거리, 전시가 보이기 시작한다.",
+      "russianSummary": "Герой неспешно гуляет по своему району и впервые замечает то, мимо чего обычно спешит: интересные вещи, кафе и выставку.",
+      "title": "천천히 걸으니 보이는 것들",
+      "russianTitle": "Что замечаешь, когда идёшь не спеша",
+      "category": "meetings-and-daily-life",
+      "subcategory": "seoul-walks",
+      "russian": {
+        "file": "33-ru-32ee1ad55a2a.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "33-cover-c0b79e1b8e2f.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "33-ko-b19d5b221fa1.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "33-cover-ko-65bbdc9b029f.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "What You Notice When You Slow Down",
+      "englishSummary": "A slower walk through a familiar neighborhood reveals shops, food, and exhibitions the narrator had been passing by.",
+      "english": {
+        "file": "33-en-d3c0167f7666.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "33-cover-en-585523a5c2fd.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 34,
+      "koreanSummary": "동대문역사문화공원역에서 동대문역으로 갈 환승을 설명한다. 친구는 지하철 한 정거장쯤은 걸어가면 된다며 길을 나선다.",
+      "russianSummary": "Герой объясняет, как доехать до Тондэмуна с пересадкой. Друг слышит «одна остановка» и предлагает просто пройтись.",
+      "title": "한 정거장? 그냥 걸어가자!",
+      "russianTitle": "Одна станция? Пойдём пешком!",
+      "category": "meetings-and-daily-life",
+      "subcategory": "seoul-walks",
+      "russian": {
+        "file": "34-ru-3e34093e1278.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "34-cover-e46db58e3eea.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "34-ko-b0d5247b6a3a.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "34-cover-ko-863e461d0c92.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "One Stop? Let’s Just Walk!",
+      "englishSummary": "A Russian friend skips the subway transfer and suggests walking the single stop between two Dongdaemun stations.",
+      "english": {
+        "file": "34-en-836fa53a80c8.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "34-cover-en-5ac3276d79cf.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 35,
+      "koreanSummary": "요리 사진을 본 러시아 친구가 집에 와서 먹겠다고 한다. 혼자 사는 주인공은 그 말이 농담인지 진심인지 감을 잡지 못한다.",
+      "russianSummary": "Увидев фотографию блюда, русский друг предлагает зайти в гости и попробовать. Герой живёт один и не знает, понимать ли предложение всерьёз.",
+      "title": "우리 집에 온다고?",
+      "russianTitle": "Ты придёшь ко мне домой?",
+      "category": "language-and-culture",
+      "subcategory": "",
+      "russian": {
+        "file": "35-ru-a5d42d09744c.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "35-cover-0440fbece9bf.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "35-ko-3632eea2577c.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "35-cover-ko-974a12f3fc50.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "You’re Coming to My Place?",
+      "englishSummary": "A friend sees a photo of dinner and invites herself over, leaving the narrator wondering whether she means it.",
+      "english": {
+        "file": "35-en-ebaf8cafdb0c.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "35-cover-en-fdc4e12ffcda.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 36,
+      "koreanSummary": "평소 말이 적은 친구와 서울 지하철을 탄다. 열차 도착 멜로디가 울리자 조용하던 친구가 먼저 춤을 춘다.",
+      "russianSummary": "В сеульском метро звучит мелодия прибытия поезда, и обычно тихий друг героя вдруг начинает танцевать.",
+      "title": "과묵한 친구의 지하철 댄스",
+      "russianTitle": "Молчаливый друг танцует в метро",
+      "category": "meetings-and-daily-life",
+      "subcategory": "seoul-walks",
+      "russian": {
+        "file": "36-ru-401ec5206990.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "36-cover-82e36de7079e.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "36-ko-81dee7830560.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "36-cover-ko-e821f5c57235.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "My Quiet Friend’s Subway Dance",
+      "englishSummary": "A quiet friend hears the Seoul subway’s arrival melody and suddenly starts to dance.",
+      "english": {
+        "file": "36-en-72e7596bb0dd.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "36-cover-en-51383d112b14.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 37,
+      "koreanSummary": "나폴레옹 케이크쯤은 거뜬하다고 자신하던 친구가 한입 먹는다. 진한 단맛에 그 친구마저 어지러워하자 모두 웃음이 터진다.",
+      "russianSummary": "Друг уверенно берётся за торт «Наполеон», но его сладость сбивает с толку даже его. За столом остаётся только посмеяться.",
+      "title": "나폴레옹은 강했다",
+      "russianTitle": "«Наполеон» оказался сильнее",
+      "category": "food",
+      "subcategory": "",
+      "russian": {
+        "file": "37-ru-1a407e17471f.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "37-cover-34d2c1f5d521.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "37-ko-6c1021d32c6d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "37-cover-ko-c3ff1ad0e161.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Napoleon Was Too Much for Us",
+      "englishSummary": "A friend confident she can handle Napoleon cake finds its sweetness just as dizzying as everyone else did.",
+      "english": {
+        "file": "37-en-7e6e9b4223de.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "37-cover-en-459a3b70edb0.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 38,
+      "koreanSummary": "러시아어 숙제는 점점 어려워지고 수업은 끝날 기미가 없다. 주인공은 선생님들이 자신을 러시아 시인으로 키우려는 것 같다고 농담한다.",
+      "russianSummary": "Задания по русскому становятся сложнее, а занятия всё не кончаются. Герой шутит, что учителя решили вырастить из него русского поэта.",
+      "title": "선생님들의 러시아 시인 만들기",
+      "russianTitle": "Учителя делают из меня русского поэта",
+      "category": "learning-russian",
+      "subcategory": "lessons-and-practice",
+      "russian": {
+        "file": "38-ru-e047ca8247ba.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "38-cover-ef8eb7329e24.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "38-ko-a3b4d04a52e4.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "38-cover-ko-2570cca76db4.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "My Teachers Are Turning Me into a Russian Poet",
+      "englishSummary": "Russian homework gets harder until the narrator starts joking that his teachers are training him to be a poet.",
+      "english": {
+        "file": "38-en-4e371f1469df.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "38-cover-en-50cf866db924.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 39,
+      "koreanSummary": "친구가 좋아하는 세르게이 예세닌의 〈어머니에게 쓰는 편지〉를 러시아어 원문으로 읽는다. 뜻을 짚어 가던 주인공의 눈에 눈물이 고인다.",
+      "russianSummary": "Друг советует «Письмо матери» Сергея Есенина. Герой читает стихотворение в оригинале и не замечает, как на глаза наворачиваются слёзы.",
+      "title": "예세닌의 시 〈어머니에게 쓰는 편지〉 — 원문이 전한 감동",
+      "russianTitle": "Стихотворение Есенина «Письмо матери» — впечатление от оригинала",
+      "category": "poetry-and-folktales",
+      "subcategory": "poetry",
+      "russian": {
+        "file": "39-ru-e3d82172c51d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "39-cover-48147c310035.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "39-ko-9134aa28db37.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "39-cover-ko-eaa6df52d34b.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Yesenin’s “Letter to Mother” — The Power of the Original",
+      "englishSummary": "Reading Yesenin’s poem in Russian, the narrator slowly works out its meaning and finds himself in tears.",
+      "english": {
+        "file": "39-en-8fe977c9ac85.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "39-cover-en-a9a14e572130.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 40,
+      "koreanSummary": "한국어가 유창한 러시아 친구들을 보며 그 말 뒤에 쌓였을 공부를 떠올린다. 주인공도 자기 러시아어를 조금씩 더 쌓아 가기로 한다.",
+      "russianSummary": "Слушая, как русские друзья говорят по-корейски, герой думает, сколько труда за этим стоит, и снова берётся за свой русский.",
+      "title": "한국어를 배운 친구들의 노력",
+      "russianTitle": "Сколько сил друзья вложили в корейский",
+      "category": "learning-russian",
+      "subcategory": "motivation",
+      "russian": {
+        "file": "40-ru-25999393c3c8.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "40-cover-80fce403b2d6.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "40-ko-7e76e6ced8de.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "40-cover-ko-7c022b60a61f.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "The Work My Friends Put into Learning Korean",
+      "englishSummary": "Hearing his Russian friends speak fluent Korean makes the narrator think about how much work went into it.",
+      "english": {
+        "file": "40-en-7d876adbb5ee.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "40-cover-en-8487abe7c7f0.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 41,
+      "koreanSummary": "러시아 여행에 초대받은 자리에서 바바 야가 이야기가 나온다. 주인공은 여행 일정 대신 친구 집에 화덕부터 있는지 묻는다.",
+      "russianSummary": "Друзья зовут героя в Россию и рассказывают о Бабе-яге. После сказки его больше всего волнует, есть ли у них печь.",
+      "title": "러시아 민담 속 바바 야가 — 너희 집에 화덕 있어?",
+      "russianTitle": "Баба-яга из русских сказок — у тебя дома есть печь?",
+      "category": "poetry-and-folktales",
+      "subcategory": "russian-folktales",
+      "russian": {
+        "file": "41-ru-0e97bfda6a3e.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "41-cover-051b8f475a7e.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "41-ko-e5979de95cd4.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "41-cover-ko-59e1176ee73d.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Baba Yaga of Russian Folklore — Do You Have an Oven at Home?",
+      "englishSummary": "An invitation to visit Russia turns into a question about whether there’s an oven like Baba Yaga’s at home.",
+      "english": {
+        "file": "41-en-a7511bc22d2e.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "41-cover-en-f0b2c649cd6e.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 42,
+      "koreanSummary": "러시아어 숫자를 외우다가 ‘сорок’에 얽힌 모피 이야기가 머리에 쏙 들어온다. 문제는 40 이외의 숫자가 하나도 떠오르지 않는다는 것.",
+      "russianSummary": "История про мех помогает герою запомнить русское «сорок». Остальные числительные почему-то так и не задерживаются в памяти.",
+      "title": "40은 외웠는데",
+      "russianTitle": "«Сорок» я запомнил, но…",
+      "category": "learning-russian",
+      "subcategory": "mistakes-and-discoveries",
+      "russian": {
+        "file": "42-ru-1193be7dee4b.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "42-cover-f6102094ebd3.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "42-ko-10a0d208019f.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "42-cover-ko-ce2eb4e69b51.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "I Remembered “Forty,” But...",
+      "englishSummary": "A memorable story about fur helps the narrator learn the Russian word for forty. The other numbers are another matter.",
+      "english": {
+        "file": "42-en-b9a428702f41.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "42-cover-en-36c85110d789.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 43,
+      "koreanSummary": "칼미크 민담 〈겔륭 이야기〉에서 세 노파가 건넨 채찍이 뜻밖의 도움이 된다. 겔륭으로 변장한 늑대인간의 정체가 드러난다.",
+      "russianSummary": "В калмыцкой «Сказке о гелюнге» три старухи дарят герою плеть. Подарок помогает ему справиться с оборотнем, который выдаёт себя за гелюнга.",
+      "title": "《칼미크인 이야기》 〈겔륭 이야기〉",
+      "russianTitle": "«Калмыцкие сказки»: «Сказка о гелюнге»",
+      "category": "poetry-and-folktales",
+      "subcategory": "kalmyk-folktales",
+      "russian": {
+        "file": "43-ru-a55f1a01b787.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "43-cover-a72fa5da01e7.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "43-ko-9785e9646cdd.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "43-cover-ko-838697ba4934.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Kalmyk Tales — The Tale of the Gelung",
+      "englishSummary": "Three old women and an unexpected whip help unmask a werewolf disguised as a gelung in this Kalmyk tale.",
+      "english": {
+        "file": "43-en-58d3bbb71f02.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "43-cover-en-d678f85ae3b1.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 44,
+      "koreanSummary": "낯선 나라라고 생각했던 러시아를 익숙한 통계학자와 수학자들의 이름에서 다시 만난다. 이미 오래전부터 연결되어 있었다는 걸 깨닫는다.",
+      "russianSummary": "Герой узнаёт, что знакомые ему по учёбе математики и статистики были из России. Оказывается, знакомство с ней началось давно.",
+      "title": "이미 만나고 있던 러시아",
+      "russianTitle": "Оказывается, я давно знаком с Россией",
+      "category": "discovering-russia",
+      "subcategory": "",
+      "russian": {
+        "file": "44-ru-1f9b7d4bce34.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "44-cover-c7698eed7efd.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "44-ko-c2ee1b5ef000.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "44-cover-ko-297550b29acd.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "The Russia I’d Already Met",
+      "englishSummary": "Familiar names from mathematics and statistics help the narrator recognize how long Russia has been part of his life.",
+      "english": {
+        "file": "44-en-b520ed5b3ed9.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "44-cover-en-404cefbd124b.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 45,
+      "koreanSummary": "영화 《하얼빈》에서 안중근이 러시아어로 독립 만세를 외치는 장면을 만화로 옮긴다. 그 순간 들린 «Корея, ура!»가 마음에 남는다.",
+      "russianSummary": "Выпуск передаёт сцену из фильма «Харбин», в которой Ан Чун Гын выкрикивает по-русски: «Корея, ура!»",
+      "title": "영화 《하얼빈》 — «Корея, ура!»",
+      "russianTitle": "Фильм «Харбин» — «Корея, ура!»",
+      "category": "film-and-video",
+      "subcategory": "",
+      "russian": {
+        "file": "45-ru-fd196dd78626.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "45-cover-5aab0d4aa654.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "45-ko-90a320f36dcb.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "45-cover-ko-632c1a375c8f.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Harbin — “Корея, ура!”",
+      "englishSummary": "The comic revisits a scene in Harbin where An Jung-geun calls out for Korean independence in Russian.",
+      "english": {
+        "file": "45-en-dd435ea9a714.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "45-cover-en-a4af62447456.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 46,
+      "koreanSummary": "왜 러시아어를 배우냐는 질문에 친구들과 즐겨 보는 프로그램 《Кто куда》를 떠올린다. 처음 책을 편 이유는 취업이나 유학보다 그쪽에 가까웠다.",
+      "russianSummary": "На вопрос, зачем он учит русский, герой вспоминает друзей и передачу «Кто куда». Именно они увлекли его языком.",
+      "title": "좋아서 시작한 러시아어 — 친구와 프로그램 《Кто куда》",
+      "russianTitle": "Русский для души — друзья и программа «Кто куда»",
+      "category": "learning-russian",
+      "subcategory": "motivation",
+      "russian": {
+        "file": "46-ru-b4ea4eb5cc3b.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "46-cover-4c63c5777da9.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "46-ko-4d6953af66dc.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "46-cover-ko-975174b53ab1.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Russian for the Joy of It — My Friends and the Show Kto Kuda",
+      "englishSummary": "Asked why he studies Russian, the narrator thinks of his friends and the show that made him want to understand them.",
+      "english": {
+        "file": "46-en-438568d8bc2d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "46-cover-en-c6f574b1f48d.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 47,
+      "koreanSummary": "러시아어에 익숙해지자 TOP, HOT, POT 같은 영어 글자도 키릴 문자처럼 읽힌다. 평범한 간판에서 갑자기 토르를 발견한다.",
+      "russianSummary": "Герой так привык к кириллице, что читает английские TOP, HOT и POT по-русски. На обычной вывеске вдруг появляется Тор.",
+      "title": "영화 《어벤져스》의 토르 — 영어가 러시아어로 보이기 시작했다",
+      "russianTitle": "Тор из «Мстителей» — когда английский читается по-русски",
+      "category": "learning-russian",
+      "subcategory": "mistakes-and-discoveries",
+      "russian": {
+        "file": "47-ru-decd39ab366b.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "47-cover-c16fe8f04ee3.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "47-ko-e4d044f18892.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "47-cover-ko-4debe68d1af2.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Thor in The Avengers — When English Started Looking Like Russian",
+      "englishSummary": "After enough practice with Cyrillic, an ordinary English sign starts looking like it says Thor.",
+      "english": {
+        "file": "47-en-add3bab94802.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "47-cover-en-e92e1c7ed296.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 48,
+      "koreanSummary": "푸른 눈의 친구들에게 왜 자주 선글라스를 쓰냐고 묻는다. 이야기를 나누다 멋만큼이나 눈부심도 중요할 수 있음을 알게 된다.",
+      "russianSummary": "Герой спрашивает голубоглазых друзей, почему они носят тёмные очки. Оказывается, дело может быть и в том, что яркий свет слепит глаза.",
+      "title": "선글라스의 이유",
+      "russianTitle": "Зачем нужны тёмные очки?",
+      "category": "discovering-russia",
+      "subcategory": "",
+      "russian": {
+        "file": "48-ru-9a053cef4e64.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "48-cover-05640a9f475e.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "48-ko-8b68b05dc9a4.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "48-cover-ko-7ac1c2220335.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Why the Sunglasses?",
+      "englishSummary": "A question about sunglasses leads to a conversation about glare and why friends wear them.",
+      "english": {
+        "file": "48-en-f6e09bb8f004.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "48-cover-en-09644c04160a.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 49,
+      "koreanSummary": "재미있게 본 영화를 러시아 친구에게 얘기하고 싶다. 그런데 영화에 나온 러시아인 배역을 떠올리자 선뜻 입이 떨어지지 않는다.",
+      "russianSummary": "Герою хочется рассказать другу о фильме, но он смущается: все русские персонажи в нём — мафиози и модели.",
+      "title": "무슨 영화 봤어?",
+      "russianTitle": "Какой фильм ты посмотрел?",
+      "category": "film-and-video",
+      "subcategory": "",
+      "russian": {
+        "file": "49-ru-2be760f8a9fb.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "49-cover-b6446e10f878.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "49-ko-370edeb45230.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "49-cover-ko-4324e0f112c6.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "What Movie Did You Watch?",
+      "englishSummary": "The narrator wants to tell a friend about a film, then hesitates when he remembers how it portrays a Russian character.",
+      "english": {
+        "file": "49-en-bf8d3e21b998.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "49-cover-en-3d0974ef1c06.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 50,
+      "koreanSummary": "러시아 친구에게 웅녀가 나오는 단군 신화를 들려준다. 한국과 러시아 이야기를 나누던 두 사람은 뜻밖에도 곰이라는 공통점을 찾는다.",
+      "russianSummary": "Герой рассказывает русскому другу корейский миф о Тангуне и медведице. Так у двух стран находится неожиданный общий герой — медведь.",
+      "title": "단군 신화 — 곰으로 이어진 친구 사이",
+      "russianTitle": "Миф о Тангуне — медведь, который нас сблизил",
+      "category": "poetry-and-folktales",
+      "subcategory": "korean-myths",
+      "russian": {
+        "file": "50-ru-41c8fa93ccd0.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "50-cover-1922a393bf13.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "50-ko-d3e23ff0ac8c.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "50-cover-ko-5df90c7d2fe0.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "The Myth of Dangun — A Bear Brought Us Closer",
+      "englishSummary": "The story of Ungnyeo in the Dangun myth gives two friends an unexpected connection through bears.",
+      "english": {
+        "file": "50-en-02ca837ab614.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "50-cover-en-966f4c5386d8.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 51,
+      "koreanSummary": "새가 좋은 손님을 알린다는 이야기에 주인공도 누군가 오기를 기대한다. 잠시 뒤 새가 남기고 간 것은 기다리던 소식과 거리가 멀다.",
+      "russianSummary": "Услышав примету о птицах и гостях, герой ждёт приятного визита. От птицы он получает совсем другой сюрприз.",
+      "title": "내가 원했던 손님은 이게 아니었어",
+      "russianTitle": "Я ждал совсем другого гостя!",
+      "category": "discovering-russia",
+      "subcategory": "",
+      "russian": {
+        "file": "51-ru-e44e09b06712.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "51-cover-36a31d639e21.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "51-ko-557e1743c0ec.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "51-cover-ko-b8dabc6c69c2.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "That’s Not the Visitor I Was Hoping For",
+      "englishSummary": "A bird supposedly foretells a welcome visitor, but what it leaves behind is another story.",
+      "english": {
+        "file": "51-en-6aaf45520fa2.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "51-cover-en-1c11e8ef42f2.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 52,
+      "koreanSummary": "매운 음식을 잘 못 먹는 한국인과 추위를 타는 러시아인이 만났다. 두 친구는 서로에게 기대했던 모습이 빗나가자 함께 웃는다.",
+      "russianSummary": "Один кореец не любит острое, а один русский мёрзнет на холоде. Друзья смеются над тем, как легко поверить стереотипам.",
+      "title": "매운맛과 추위",
+      "russianTitle": "Острая еда и холод",
+      "category": "discovering-russia",
+      "subcategory": "",
+      "russian": {
+        "file": "52-ru-2ddfc2a267a0.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "52-cover-0d32d9374cd3.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "52-ko-4f16e95519f4.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "52-cover-ko-0d13799623dc.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Spicy Food and Cold Weather",
+      "englishSummary": "A Korean who struggles with spicy food and a Russian who dislikes the cold have a laugh about expectations.",
+      "english": {
+        "file": "52-en-d2b96642bcf5.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "52-cover-en-4557ec508f89.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 53,
+      "koreanSummary": "칼미크 민담 〈노부부〉의 할아버지는 아내가 알려 준 말을 열심히 기억한다. 문제는 늑대를 만났을 때도 같은 말을 꺼냈다는 것이다.",
+      "russianSummary": "В калмыцкой сказке «Старик и старуха» старик старательно запоминает советы жены и вспоминает о гостеприимстве даже при встрече с волком.",
+      "title": "《칼미크인 이야기》 〈노부부〉 — 말보다 중요한 것",
+      "russianTitle": "«Калмыцкие сказки»: «Старик и старуха» — что важнее слов",
+      "category": "poetry-and-folktales",
+      "subcategory": "kalmyk-folktales",
+      "russian": {
+        "file": "53-ru-62e7c9a334de.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "53-cover-613fe02a1f2e.webp",
+        "width": 520,
+        "height": 520
+      },
+      "korean": {
+        "file": "53-ko-9958695052e6.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "53-cover-ko-e084663d1a34.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishTitle": "Kalmyk Tales — The Old Couple: What Matters More Than Words",
+      "englishSummary": "An old man remembers exactly what his wife told him to say, even after the listener turns out to be a wolf.",
+      "english": {
+        "file": "53-en-cbba0330747f.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "53-cover-en-1d40d4bd8267.webp",
+        "width": 520,
+        "height": 520
+      }
+    },
+    {
+      "number": 54,
+      "koreanSummary": "시베리아 타타르 민담에서 한 처녀가 호수의 물의 정령과 인연을 맺는다. 호숫가에서 부르는 자장가에는 그 자신도 몰랐던 기억이 깃들어 있다.",
+      "russianSummary": "В сказке сибирских татар девушка встречает у озера духа воды и поёт колыбельную матери, которой, казалось бы, никогда не слышала.",
+      "title": "《시베리아 타타르인 이야기》 〈처녀와 물의 요정〉 — 호숫가의 자장가",
+      "russianTitle": "«Сказки сибирских татар»: «Девушка и дух воды» — колыбельная у озера",
+      "category": "poetry-and-folktales",
+      "subcategory": "siberian-tatar-folktales",
+      "russian": {
+        "file": "54-ru-eaf34fda8edc.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "54-cover-f58edfa68f08.webp",
+        "width": 520,
+        "height": 520
+      },
+      "korean": {
+        "file": "54-ko-aba7816d7713.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "54-cover-ko-f115b92bee9f.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishTitle": "Siberian Tatar Tales — The Girl and the Water Spirit: A Lullaby by the Lake",
+      "englishSummary": "A girl befriends a water spirit, and a lullaby by the lake carries memories she never knew she had.",
+      "english": {
+        "file": "54-en-a33ef1fc08e4.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "54-cover-en-dceefcbe193b.webp",
+        "width": 520,
+        "height": 520
+      }
+    },
+    {
+      "number": 55,
+      "koreanSummary": "샤우카트 갈리예프의 〈모어〉를 계기로 타타르 친구와 말과 뿌리에 대해 이야기한다. 대화 끝에 타타르어 감사 인사도 배운다.",
+      "russianSummary": "Стихотворение Шауката Галиева «Туган тел» приводит к разговору с татарским другом о родном языке и корнях, а заодно — к слову «рәхмәт».",
+      "title": "샤우카트 갈리예프의 시 〈모어(Туган тел)〉 — 같은 나라, 서로 다른 뿌리",
+      "russianTitle": "Стихотворение Шауката Галиева «Туган тел» («Родной язык») — одна страна, разные корни",
+      "category": "poetry-and-folktales",
+      "subcategory": "poetry",
+      "russian": {
+        "file": "55-ru-0a7487f0ee8c.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "55-cover-dcd9f062685e.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "55-ko-8c39079080e6.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "55-cover-ko-993d026a1a6e.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Shaukat Galiev’s “Mother Tongue” (Туган тел) — One Country, Different Roots",
+      "englishSummary": "A poem leads to a conversation about language and identity, and a lesson in saying thank you in Tatar.",
+      "english": {
+        "file": "55-en-5e5c327bc456.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "55-cover-en-e0093b9b49a6.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 56,
+      "koreanSummary": "칼미크 민담 〈현자와 겔륭〉에서 소년은 양과 개를 데리고 칸의 시험을 치른다. 이야기를 읽은 주인공은 개에게 밥부터 주고 싶어진다.",
+      "russianSummary": "В сказке «Мудрец и гелюнг» мальчику помогают овца и собака. Прочитав, как он прошёл испытание хана, герой первым делом хочет накормить собаку.",
+      "title": "《칼미크인 이야기》 〈현자와 겔륭〉 — 현자가 된 소년",
+      "russianTitle": "«Калмыцкие сказки»: «Мудрец и гелюнг» — мальчик, ставший мудрецом",
+      "category": "poetry-and-folktales",
+      "subcategory": "kalmyk-folktales",
+      "russian": {
+        "file": "56-ru-8138621d4122.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "56-cover-c4953be0ca5c.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "56-ko-54c6aface6bb.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "56-cover-ko-b63bd99e8823.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Kalmyk Tales — The Sage and the Gelung: The Boy Who Became a Sage",
+      "englishSummary": "A boy brings a sheep and a dog to the khan’s test in a Kalmyk folktale that leaves the narrator wanting to feed the dog.",
+      "english": {
+        "file": "56-en-a1cafb98c346.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "56-cover-en-1dd1451f82cc.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 57,
+      "koreanSummary": "한국에서 지내는 러시아 친구들에게 밥을 대접하고 작은 선물도 건넨다. 낯선 곳에서의 하루가 조금 더 즐겁기를 바라는 마음에서다.",
+      "russianSummary": "Герой угощает русских друзей в Корее и приносит небольшие подарки. Ему хочется добавить немного тепла в их жизнь вдали от дома.",
+      "title": "작은 행복을 선물하는 마음",
+      "russianTitle": "Дарить маленькие радости",
+      "category": "meetings-and-daily-life",
+      "subcategory": "friendship",
+      "russian": {
+        "file": "57-ru-d77b6be2d293.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "57-cover-5c7ba4897702.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "57-ko-817e762254fc.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "57-cover-ko-09226c5bf653.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "The Joy of Giving a Little Happiness",
+      "englishSummary": "The narrator shares a meal and small gifts with Russian friends to make their time in Korea a little brighter.",
+      "english": {
+        "file": "57-en-f74ad87e1500.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "57-cover-en-43431934471d.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 58,
+      "koreanSummary": "한국을 여행하는 친구가 한복 차림으로 궁궐에 도착했다. 마치 자기 궁전에 온 듯 즐거워하는 모습을 보니 주인공도 덩달아 신난다.",
+      "russianSummary": "Подруга гуляет по корейскому дворцу в ханбоке и радуется, будто пришла в собственный дворец. Её радость передаётся герою.",
+      "title": "내 궁전에 왔어",
+      "russianTitle": "Вот я и в своём дворце!",
+      "category": "meetings-and-daily-life",
+      "subcategory": "seoul-walks",
+      "russian": {
+        "file": "58-ru-251df84a34d3.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "58-cover-50e40e8914ae.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "58-ko-96c606d2cfc2.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "58-cover-ko-3b89ff4ae6ac.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Welcome to My Palace",
+      "englishSummary": "A friend visits a Korean palace in hanbok and enjoys the day as if the palace were her own.",
+      "english": {
+        "file": "58-en-dd548344889f.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "58-cover-en-166dd0bb8499.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 59,
+      "koreanSummary": "《암탉 랴바》의 황금알 이야기를 두 가지 시선으로 읽는다. 뜻밖에 찾아온 행운과 쉽게 지나치던 일상의 행복이 한 편의 동화에서 만난다.",
+      "russianSummary": "Герой перечитывает «Курочку Рябу» и смотрит на историю золотого яйца с двух сторон: как на рассказ об удаче и о счастье обычной жизни.",
+      "title": "러시아 동화 《암탉 랴바(Курочка Ряба)》 — 평범한 일상의 행복",
+      "russianTitle": "Русская сказка «Курочка Ряба» — счастье обычной жизни",
+      "category": "poetry-and-folktales",
+      "subcategory": "russian-folktales",
+      "russian": {
+        "file": "59-ru-7f361da4d757.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "59-cover-a67c4001d0d7.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "59-ko-437e76566b51.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "59-cover-ko-42eb02396c9d.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "The Russian Tale of Ryaba the Hen — The Joy of Everyday Life",
+      "englishSummary": "A golden egg invites two readings of a Russian folktale about sudden luck and everyday happiness.",
+      "english": {
+        "file": "59-en-def8e42aa351.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "59-cover-en-d35c789dc33c.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 60,
+      "koreanSummary": "뻐꾸기가 우는 횟수만큼 오래 산다는 러시아 속설을 듣고, 주인공도 새에게 몇 년이나 더 살지 묻는다. 대답은 너무 짧았다.",
+      "russianSummary": "По русской примете кукушка может сказать, сколько лет осталось жить. Герой тоже задаёт ей вопрос, но ответ обрывается слишком рано.",
+      "title": "뻐꾸기야, 잠깐만!",
+      "russianTitle": "Кукушка, подожди!",
+      "category": "discovering-russia",
+      "subcategory": "",
+      "russian": {
+        "file": "60-ru-c509a8149dff.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "60-cover-c30dda7bdfe2.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "60-ko-6d78f4ea6dde.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "60-cover-ko-5666f7c7cdca.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Wait a Minute, Cuckoo!",
+      "englishSummary": "The narrator asks a cuckoo how many years he has left, only to hear a surprisingly short answer.",
+      "english": {
+        "file": "60-en-9cb0d206b40a.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "60-cover-en-b35d6a7ebad5.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 61,
+      "koreanSummary": "가게에서 타타르 과자 착착을 발견한다. 귀여운 이름에 이끌려 사 들고 집으로 가는 내내, 아직 맛도 안 본 과자 이름이 머릿속을 돈다.",
+      "russianSummary": "В магазине герой замечает татарский чак-чак и покупает его из-за забавного названия. На обратном пути название крутится в голове, а вкус пока неизвестен.",
+      "title": "머릿속에서 착착착",
+      "russianTitle": "Чак-чак-чак в голове",
+      "category": "food",
+      "subcategory": "",
+      "russian": {
+        "file": "61-ru-e5ef909f466d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "61-cover-5224fe743fe1.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "61-ko-447c19171400.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "61-cover-ko-57655009e02b.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Chak-Chak-Chak in My Head",
+      "englishSummary": "The name of a Tatar sweet follows the narrator all the way home before he’s even tasted it.",
+      "english": {
+        "file": "61-en-d1cd6e229f95.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "61-cover-en-8e8107ca9b8a.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 62,
+      "koreanSummary": "책을 추천해 달라는 친구에게 러시아어 입문서부터 내밀었다. 결국 친구의 손에는 톨스토이 단편선과 《안나 카레니나》가 들려 있다.",
+      "russianSummary": "На просьбу посоветовать книгу герой сперва предлагает учебник русского. В итоге друг уходит с рассказами Толстого и «Анной Карениной».",
+      "title": "책 추천의 끝은 톨스토이",
+      "russianTitle": "Книжный совет — и в итоге Толстой",
+      "category": "poetry-and-folktales",
+      "subcategory": "korean-myths",
+      "russian": {
+        "file": "62-ru-abb69cd8ab82.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "62-cover-03cf60855106.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "62-ko-43f2c3e37782.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "62-cover-ko-779589bf28b6.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "All Book Recommendations Lead to Tolstoy",
+      "englishSummary": "A request for a book recommendation begins with a Russian primer and ends with Tolstoy and Anna Karenina.",
+      "english": {
+        "file": "62-en-7c7a9020cb17.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "62-cover-en-20839c9a5a44.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 63,
+      "koreanSummary": "단어는 자꾸 잊고 친구들과 말을 섞기도 여전히 어렵다. VK에 하소연을 쓰던 주인공은 그 글을 러시아어로 쓰고 있다는 걸 알아차린다.",
+      "russianSummary": "Герой жалуется во «ВКонтакте», что забывает слова и не может свободно говорить. И вдруг замечает, что пишет об этом по-русски.",
+      "title": "슬럼프도 러시아어로",
+      "russianTitle": "Даже о спаде — по-русски",
+      "category": "learning-russian",
+      "subcategory": "motivation",
+      "russian": {
+        "file": "63-ru-f3342fada262.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "63-cover-1e66644ef0ac.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "63-ko-19e9d715f385.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "63-cover-ko-846eee3dcb25.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Even a Slump, in Russian",
+      "englishSummary": "The narrator complains online about forgetting his Russian, then realizes he’s written the whole post in Russian.",
+      "english": {
+        "file": "63-en-aa4bb183b2bd.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "63-cover-en-37f98d1ab686.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 64,
+      "koreanSummary": "러시아 음식점에서 첫 숟갈을 뜨는 사이 옆자리에서는 벌써 두 번째 건배가 이어진다. 그날 들은 짧은 러시아어 구절은 한 번에 외워졌다.",
+      "russianSummary": "Герой ещё не успел отведать первую ложку, а за соседним столом уже поднимают второй тост. Услышанная русская фраза запоминается сразу.",
+      "title": "첫 잔과 두 번째 잔 사이",
+      "russianTitle": "Между первой и второй",
+      "category": "language-and-culture",
+      "subcategory": "",
+      "russian": {
+        "file": "64-ru-32ca2a547bec.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "64-cover-ae8ec3a23441.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "64-ko-22765752b5ad.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "64-cover-ko-61acc669e05b.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Between the First Toast and the Second",
+      "englishSummary": "Before the narrator has taken more than a bite, the next table is already raising its second toast.",
+      "english": {
+        "file": "64-en-a46d4e98fa17.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "64-cover-en-6936285589e0.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 65,
+      "koreanSummary": "‘좋은 아침’은 ‘착한 오리들’이 되고, ‘좋은 하루’에는 멜론이 등장한다. 한국어로 즐기던 소리 장난을 러시아 친구들과도 해 본다.",
+      "russianSummary": "Из «доброго утра» получаются добрые утки, а в пожелании хорошего дня появляются дыни. Герой играет со звучанием слов вместе с русскими друзьями.",
+      "title": "착한 오리들과 러시아어 말장난",
+      "russianTitle": "Добрые утки и другие шутки",
+      "category": "learning-russian",
+      "subcategory": "mistakes-and-discoveries",
+      "russian": {
+        "file": "65-ru-92d9aa19476e.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "65-cover-21ec809ed54f.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "65-ko-bea4b8b596be.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "65-cover-ko-65d11775020b.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Good Ducks and Other Russian Puns",
+      "englishSummary": "A round of Russian sound-alike jokes turns a morning greeting into good ducks and gives a melon a turn too.",
+      "english": {
+        "file": "65-en-8c5b9eaa32c9.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "65-cover-en-009e1cc7f2d8.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 66,
+      "koreanSummary": "얀덱스 지도에서 러시아 거리를 구경하다 모스크바 친구에게서 영상 메시지를 받는다. 같이 걷자니 무려 15km라 자전거는 안 되냐고 묻는다.",
+      "russianSummary": "Герой рассматривает Россию на Яндекс Картах, когда друг из Москвы предлагает пройтись. Узнав про 15 километров, он осторожно спрашивает о велосипеде.",
+      "title": "랜선 산책도 15km",
+      "russianTitle": "Даже онлайн-прогулка — 15 км",
+      "category": "meetings-and-daily-life",
+      "subcategory": "friendship",
+      "russian": {
+        "file": "66-ru-9b03086d0014.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "66-cover-944f0f476ef5.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "66-ko-842611093544.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "66-cover-ko-21959a44a92c.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Even Our Virtual Walk Was 15 km",
+      "englishSummary": "A friend in Moscow proposes a fifteen-kilometer virtual walk, and the narrator asks whether he can take a bike.",
+      "english": {
+        "file": "66-en-86a7a9c5fb8c.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "66-cover-en-d42db17ecf8b.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 67,
+      "koreanSummary": "칼미크 전통 춤 〈Чичердык〉을 영상으로 구경하기로 했다. 박자를 듣다 보니 어느새 의자에서 일어나 몸을 흔들고 있다.",
+      "russianSummary": "Герой собирается только посмотреть калмыцкий танец «Чичердык», но ритм увлекает его так, что он сам встаёт и начинает двигаться.",
+      "title": "구경만 하려고 했는데 — 칼미크 춤 「Чичердык」",
+      "russianTitle": "Я ведь хотел только посмотреть — калмыцкий танец «Чичердык»",
+      "category": "discovering-russia",
+      "subcategory": "",
+      "russian": {
+        "file": "67-ru-7aeb095f311d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "67-cover-068381f65de3.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "67-ko-fc93c90a9067.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "67-cover-ko-b0b72ccbb3da.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "I Was Just Going to Watch — The Kalmyk Dance Chicherdyk",
+      "englishSummary": "The narrator starts a video about the Kalmyk dance Chicherdyk and is soon on his feet himself.",
+      "english": {
+        "file": "67-en-be17122c213d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "67-cover-en-a86a1ecf4eca.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 68,
+      "koreanSummary": "체부라시카 옆에 거북이 친구를 앉혀 놓고 사진을 올린다. 사진을 본 친구는 악어 게나도 찾아보겠다고 한다.",
+      "russianSummary": "Герой знакомит Чебурашку с черепахой и выкладывает фото. В комментариях друг обещает поискать ещё и крокодила Гену.",
+      "title": "체부라시카에게도 친구를",
+      "russianTitle": "Чебурашке тоже нужен друг",
+      "category": "meetings-and-daily-life",
+      "subcategory": "friendship",
+      "russian": {
+        "file": "68-ru-fac48e893249.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "68-cover-7cd2da84720c.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "68-ko-b907ccf0d551.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "68-cover-ko-fe2dbcfbd243.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Cheburashka Needs a Friend Too",
+      "englishSummary": "A toy turtle keeps Cheburashka company, and a friend offers to look for Gena the Crocodile.",
+      "english": {
+        "file": "68-en-21f258dffb66.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "68-cover-en-a4099e864b4f.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 69,
+      "koreanSummary": "러시아어 필기체를 한 자씩 어렵게 따라 쓰고 있다. 선생님이 같은 글자를 물 흐르듯 이어 쓰자, 방금 전까지 어렵기만 하던 글씨가 멋있어 보인다.",
+      "russianSummary": "Герой учится писать русские буквы от руки. Увидев, как преподавательница соединяет их в слово, он замечает красоту почерка, а не только трудность.",
+      "title": "글씨가 이렇게 멋있었나",
+      "russianTitle": "Не знал, что почерк бывает таким красивым",
+      "category": "learning-russian",
+      "subcategory": "lessons-and-practice",
+      "russian": {
+        "file": "69-ru-32b7049157b1.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "69-cover-7cbddbf20956.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "69-ko-064951060405.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "69-cover-ko-d12074510116.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Who Knew Handwriting Could Be So Beautiful?",
+      "englishSummary": "The narrator struggles through Russian cursive until his teacher shows how gracefully the letters can flow.",
+      "english": {
+        "file": "69-en-b47a1c413ece.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "69-cover-en-81153f821208.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 70,
+      "koreanSummary": "일이 바빠 러시아어 책을 펼칠 기운도 없었다. 한국어 교재를 펴고 응원해 주는 친구를 보니 주인공도 다시 공부하고 싶어진다.",
+      "russianSummary": "После работы у героя нет сил на русский. Но друг показывает свой учебник корейского и подбадривает его, и желание учиться возвращается.",
+      "title": "공부 의욕은 전염된다",
+      "russianTitle": "Желание учиться заразительно",
+      "category": "learning-russian",
+      "subcategory": "motivation",
+      "russian": {
+        "file": "70-ru-8b17924444ee.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "70-cover-00f989359f4a.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "70-ko-eb1b3bc7b87d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "70-cover-ko-b6a350f99caa.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "The Urge to Study Is Contagious",
+      "englishSummary": "A friend’s dedication to studying Korean brings the narrator back to his Russian books after a busy stretch.",
+      "english": {
+        "file": "70-en-e77ee4224cd7.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "70-cover-en-d01d71015f95.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 71,
+      "koreanSummary": "선생님이 러시아어로만 말하겠다고 하자 주인공은 혼나는 줄 알고 긴장한다. 어려운 말을 이해하고 칭찬을 들으니 수업이 다르게 느껴진다.",
+      "russianSummary": "Преподавательница объявляет, что урок пройдёт только на русском. Герой думает, что его ругают, пока не понимает трудную фразу и не слышит похвалу.",
+      "title": "혼나는 줄 알았는데",
+      "russianTitle": "Я думал, меня ругают",
+      "category": "learning-russian",
+      "subcategory": "lessons-and-practice",
+      "russian": {
+        "file": "71-ru-1a2aa8055c26.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "71-cover-1b1c6a3b81b3.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "71-ko-de0242db8fb0.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "71-cover-ko-7751030ffa6e.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "I Thought I Was in Trouble",
+      "englishSummary": "An all-Russian lesson sounds like a reprimand at first, until the narrator follows along and earns praise.",
+      "english": {
+        "file": "71-en-8ac616ae4cff.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "71-cover-en-d7bbdf38d623.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 72,
+      "koreanSummary": "아직 11월인데 러시아 친구들은 벌써 새해 장식을 고른다. 너무 이르다고 생각하던 주인공도 어느새 작은 트리 앞에 서 있다.",
+      "russianSummary": "Друзья готовятся к Новому году уже в ноябре. Герой удивляется, а вскоре и сам засматривается на маленькую ёлку.",
+      "title": "아직 11월인데…",
+      "russianTitle": "Ещё только ноябрь…",
+      "category": "discovering-russia",
+      "subcategory": "",
+      "russian": {
+        "file": "72-ru-6d3ad0707911.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "72-cover-96a2fcc37aa3.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "72-ko-6d0f94201887.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "72-cover-ko-aaf7d15757a7.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "It’s Only November...",
+      "englishSummary": "The narrator thinks it’s too early to shop for New Year decorations, then finds himself looking at a little tree.",
+      "english": {
+        "file": "72-en-2a90dd2805ad.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "72-cover-en-8fe20c63b138.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 73,
+      "koreanSummary": "1722년 표트르 대제와 아유카 칸의 만남을 그린다. 한 사람은 배에서, 다른 사람은 칸의 거처에서 상대를 손님으로 맞는다.",
+      "russianSummary": "Эпизод о встрече Петра Великого и хана Аюки в 1722 году: сначала один принимает другого на корабле, затем сам становится гостем у хана.",
+      "title": "서로의 손님이 된 날 — 표트르 대제와 아유카 칸",
+      "russianTitle": "В гостях друг у друга — Пётр Великий и хан Аюка",
+      "category": "discovering-russia",
+      "subcategory": "",
+      "russian": {
+        "file": "73-ru-ccfb159f52eb.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "73-cover-e2bbbeffc6f8.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "73-ko-d9eb6ece8893.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "73-cover-ko-6dc79f694879.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Each Other’s Guests — Peter the Great and Ayuka Khan",
+      "englishSummary": "The comic portrays the 1722 meeting in which Peter the Great and Ayuka Khan hosted each other.",
+      "english": {
+        "file": "73-en-61904bb73625.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "73-cover-en-4c9581c9efc9.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 74,
+      "koreanSummary": "볼가 타타르 민담 속 할아버지가 집에 새 친구들을 맞이한다. 끝까지 곁에 남은 개와 고양이는 저마다 지킬 곳을 얻게 된다.",
+      "russianSummary": "В волжско-татарской сказке старик зовёт новых друзей в дом. Оставшиеся рядом собака и кошка находят каждая своё место, которое нужно сторожить.",
+      "title": "고양이는 왜 집 안에서 살고 개는 밖에서 살까?",
+      "russianTitle": "Почему кошка живёт в доме, а собака — во дворе?",
+      "category": "poetry-and-folktales",
+      "subcategory": "volga-tatar-folktales",
+      "russian": {
+        "file": "74-ru-e190fa63665a.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "74-cover-16c1118660b3.webp",
+        "width": 520,
+        "height": 520
+      },
+      "korean": {
+        "file": "74-ko-3c11065ac505.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "74-cover-ko-23b521cb60d7.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishTitle": "Why Do Cats Live Indoors and Dogs Outdoors?",
+      "englishSummary": "In a Volga Tatar folktale, a dog and a cat earn different places to guard after staying with an old man.",
+      "english": {
+        "file": "74-en-e52ef97c0b8d.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "74-cover-en-1fa48f89ffea.webp",
+        "width": 520,
+        "height": 520
+      }
+    },
+    {
+      "number": 75,
+      "koreanSummary": "기업 행사에서 만난 러시아인과 자꾸 마주친다. 만날 때마다 악수를 나누다 보니 얼굴보다 악수하는 손이 먼저 익숙해진다.",
+      "russianSummary": "Герой снова и снова встречает одного русского знакомого на деловом мероприятии. После стольких рукопожатий рука едва ли не знакомее лица.",
+      "title": "또 만나서 반갑습니다!",
+      "russianTitle": "Рад снова вас видеть!",
+      "category": "meetings-and-daily-life",
+      "subcategory": "friendship",
+      "russian": {
+        "file": "75-ru-a83d10adfe0a.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "75-cover-0b7812b16c48.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "75-ko-3d730b1b7009.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "75-cover-ko-91dc5eef0fa2.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Nice to Meet You Again!",
+      "englishSummary": "Repeated encounters at a business event turn a handshake into something more familiar than a face.",
+      "english": {
+        "file": "75-en-17d6c48fd286.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "75-cover-en-532ed78281d6.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 76,
+      "koreanSummary": "서울 식당에서, 길에서, 집으로 가는 마을버스에서 러시아어가 들린다. 반가워서 인사를 건네고 싶지만 첫마디가 좀처럼 나오지 않는다.",
+      "russianSummary": "Герой слышит русскую речь в сеульском кафе, на улице и в автобусе домой. Хочется поздороваться, но первое слово так и не даётся.",
+      "title": "우리 동네에도 러시아어가",
+      "russianTitle": "Русская речь даже в моём районе",
+      "category": "meetings-and-daily-life",
+      "subcategory": "seoul-walks",
+      "russian": {
+        "file": "76-ru-281862883fc7.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "76-cover-9a115e823479.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "76-ko-1040d1ea031b.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "76-cover-ko-d6b98db62687.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Russian in My Neighborhood, Too",
+      "englishSummary": "Hearing Russian around his own neighborhood in Seoul, the narrator keeps looking for the courage to say hello.",
+      "english": {
+        "file": "76-en-075cd380d2d6.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "76-cover-en-d49478ab3975.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 77,
+      "koreanSummary": "모스크바 여행 사진을 보여 주며 어디인지 물어본다. 러시아 친구가 이르쿠츠크 출신이라고 하자, 질문한 사람들은 자기 착각을 깨닫는다.",
+      "russianSummary": "Друг показывает фотографии из Москвы и спрашивает, где это снято. Выясняется, что русский знакомый родом из Иркутска а не из Москвы.",
+      "title": "러시아인이니까 알겠지?",
+      "russianTitle": "Ты же из России, значит, знаешь?",
+      "category": "discovering-russia",
+      "subcategory": "",
+      "russian": {
+        "file": "77-ru-57d40e862773.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "77-cover-601eb1e11d39.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "77-ko-92143588c24f.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "77-cover-ko-27c1837dc8ae.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "You’re Russian, So You’d Know, Right?",
+      "englishSummary": "A friend from Irkutsk sets the record straight when she’s expected to recognize a photo taken in Moscow.",
+      "english": {
+        "file": "77-en-34f97dcfc9f4.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "77-cover-en-8410905d6297.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 78,
+      "koreanSummary": "러시아 친구가 소련 해체 뒤 가족이 겪은 일을 들려준다. 어려운 시절 가족을 돌본 여성들의 이야기에 주인공은 자기 어머니를 떠올린다.",
+      "russianSummary": "Друг рассказывает о семье после распада СССР. Слушая о женщинах, которые держались и заботились о близких, герой вспоминает свою маму.",
+      "title": "그 시절을 살아낸 여성들",
+      "russianTitle": "Женщины, пережившие те времена",
+      "category": "discovering-russia",
+      "subcategory": "",
+      "russian": {
+        "file": "78-ru-1b0238dfea66.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "78-cover-387becc48239.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "78-ko-03f613a4af30.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "78-cover-ko-9454a006b8a4.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "The Women Who Lived Through Those Times",
+      "englishSummary": "A friend’s story about the women who sustained her family after the Soviet Union dissolved reminds the narrator of his mother.",
+      "english": {
+        "file": "78-en-59cb3e044997.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "78-cover-en-f726cc8088d2.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 79,
+      "koreanSummary": "어릴 때 크게 아팠던 친구의 이야기를 듣다 주인공도 옛 교통사고를 떠올린다. 그 기억 한가운데에는 자신보다 아들을 먼저 걱정한 엄마가 있다.",
+      "russianSummary": "Рассказ подруги о тяжёлой болезни в детстве напоминает герою об аварии. Тогда мама сразу стала беспокоиться о сыне больше, чем о себе.",
+      "title": "기억 속의 엄마",
+      "russianTitle": "Мама в воспоминаниях",
+      "category": "meetings-and-daily-life",
+      "subcategory": "friendship",
+      "russian": {
+        "file": "79-ru-ec2ef64485d3.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "79-cover-f39fc7d3f206.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "79-ko-f7c8417839bc.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "79-cover-ko-163f6f25266d.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "The Mom I Remember",
+      "englishSummary": "A friend’s childhood story brings back a road accident and the mother who worried about her son before herself.",
+      "english": {
+        "file": "79-en-d2edac40c471.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "79-cover-en-686ed34b853d.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 80,
+      "koreanSummary": "길가에 나온 낡은 자개장을 러시아 친구와 함께 옮긴다. 친구 손에서 오래된 장은 다시 빛을 되찾는다.",
+      "russianSummary": "Герой помогает русскому другу перенести выброшенный шкаф с перламутром. Друг видит красоту старой вещи и возвращает ей блеск.",
+      "title": "오래된 자개장",
+      "russianTitle": "Старый шкаф с перламутром",
+      "category": "meetings-and-daily-life",
+      "subcategory": "seoul-walks",
+      "russian": {
+        "file": "80-ru-5089adf267bc.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "80-cover-f7ad6eadb758.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "80-ko-937b40c9f51e.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "80-cover-ko-03e4e0dcca4b.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "An Old Mother-of-Pearl Cabinet",
+      "englishSummary": "A cabinet left at the roadside gets a new lease on life with help from a Russian friend.",
+      "english": {
+        "file": "80-en-98c9b915db78.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "80-cover-en-2fb3df6a2382.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 81,
+      "koreanSummary": "동대문의 러시아 식품점에서 ‘스파시바’라고 감사 인사를 건넨다. 뜻밖에 타타르어 ‘라흐맛’을 배우고 그 말을 알려 준 사람과 친구가 된다.",
+      "russianSummary": "В магазине русских продуктов на Тондэмуне герой говорит «спасибо». В ответ он узнаёт татарское «рәхмәт» и встречает нового друга.",
+      "title": "스파시바에서 라흐맛까지",
+      "russianTitle": "От «спасибо» до «рәхмәт»",
+      "category": "meetings-and-daily-life",
+      "subcategory": "friendship",
+      "russian": {
+        "file": "81-ru-5adc62892fc5.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "81-cover-f69e56cf66bb.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "81-ko-df25cad2fe89.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "81-cover-ko-b274ec3670c7.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "From Spasibo to Rakhmat",
+      "englishSummary": "A visit to a shop in Dongdaemun turns a Russian thank-you into a new Tatar word and a friendship.",
+      "english": {
+        "file": "81-en-c92e9f8fedfb.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "81-cover-en-7cc1b9bcd1a6.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 82,
+      "koreanSummary": "한국어의 호칭과 관용 표현을 러시아어로 옮겨 본다. 분명 단어는 맞는 것 같은데 친구들이 받아들인 뜻은 매번 조금씩 다르다.",
+      "russianSummary": "Герой переводит корейские обращения и обороты слово в слово. Русские друзья слышат знакомые слова, но понимают их совсем иначе.",
+      "title": "한국어를 그대로 번역했더니",
+      "russianTitle": "Когда переводишь с корейского дословно",
+      "category": "language-and-culture",
+      "subcategory": "",
+      "russian": {
+        "file": "82-ru-4606782671e6.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "82-cover-64ccf9e5829a.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "82-ko-5d83ab8c40e0.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "82-cover-ko-ec21a1c3fc6b.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "When I Translated Korean Word for Word",
+      "englishSummary": "Literal Russian translations of Korean ways of addressing people give friends ideas the narrator never intended.",
+      "english": {
+        "file": "82-en-c2310d099048.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "82-cover-en-5918accfe401.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 83,
+      "koreanSummary": "칼미크 민담 《연꽃》에서 벰베는 가장 아름다운 꽃을 찾아 떠난다. 예를레에게 전하고 싶었던 꽃은 끝내 그녀에게 닿지 않는다.",
+      "russianSummary": "В калмыцкой сказке «Лотос» Бембе отправляется за самым красивым цветком. До девушки, которой он хотел его подарить, цветок так и не доходит.",
+      "title": "칼미키아 민담 《연꽃》 — 끝내 전하지 못한 꽃",
+      "russianTitle": "Калмыцкая сказка «Лотос» — цветок, который он так и не подарил",
+      "category": "poetry-and-folktales",
+      "subcategory": "kalmyk-folktales",
+      "russian": {
+        "file": "83-ru-795521541150.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "83-cover-9d3f4f09074c.webp",
+        "width": 520,
+        "height": 520
+      },
+      "korean": {
+        "file": "83-ko-aa09f66c6929.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "83-cover-ko-1e48d0c1e4d6.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishTitle": "A Kalmyk Folktale, “The Lotus” — The Flower He Never Gave Her",
+      "englishSummary": "Bembe sets out to find the most beautiful flower for Yerlé in a Kalmyk tale of a gift that never reaches her.",
+      "english": {
+        "file": "83-en-d54679b353de.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "83-cover-en-cd84950a1902.webp",
+        "width": 520,
+        "height": 520
+      }
+    },
+    {
+      "number": 84,
+      "koreanSummary": "친구의 컴퓨터를 고쳐 주고 «собаку съел»이라는 말을 듣는다. 뜻을 알 듯 말 듯하던 주인공에게 꼬리가 목에 걸리는 일이 하나 더 생긴다.",
+      "russianSummary": "Починив компьютер друга, герой слышит «собаку съел» и не сразу узнаёт в этих словах похвалу. А дальше появляется ещё и хвост.",
+      "title": "개는 먹었는데, 꼬리가 목에 걸렸네",
+      "russianTitle": "Собаку съел, а хвостом подавился!",
+      "category": "learning-russian",
+      "subcategory": "mistakes-and-discoveries",
+      "russian": {
+        "file": "84-ru-21c6ccee2569.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "84-cover-a40367a25467.webp",
+        "width": 520,
+        "height": 520
+      },
+      "korean": {
+        "file": "84-ko-33620a4ad138.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "84-cover-ko-d29c2828f585.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishTitle": "I Ate the Dog but Choked on the Tail",
+      "englishSummary": "Fixing a friend’s computer earns the narrator a Russian idiom and a second riddle about a dog’s tail.",
+      "english": {
+        "file": "84-en-d576d8181955.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "84-cover-en-39f9cc69d5d6.webp",
+        "width": 520,
+        "height": 520
+      }
+    },
+    {
+      "number": 85,
+      "koreanSummary": "러시아어 수업 숙제로 블리니를 처음 부쳐 본다. 첫 장은 울퉁불퉁하지만, 맛을 본 친구들의 표정은 생각보다 밝다.",
+      "russianSummary": "На уроке русского задали испечь блины. Первый выходит неровным, но вкус и реакция друзей оказываются лучше, чем ожидалось.",
+      "title": "첫 블리니는 울퉁불퉁하다.",
+      "russianTitle": "Первый блин комом",
+      "category": "food",
+      "subcategory": "",
+      "russian": {
+        "file": "85-ru-8901b65eaff7.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "85-cover-4fa04d18a41d.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "85-ko-39f526776ee4.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "85-cover-ko-9f45f47a0e07.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "The First Blin Comes Out Lumpy",
+      "englishSummary": "The narrator makes blini for Russian homework. The first one comes out lumpy, but his friends enjoy the taste.",
+      "english": {
+        "file": "85-en-b195b53c78f5.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "85-cover-en-8b388da5dad9.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 86,
+      "koreanSummary": "푸시킨의 〈겨울 아침〉을 네 컷 만화로 옮겼다. 눈부신 아침 햇살과 잠에서 깨길 바라는 다정한 목소리가 겨울 풍경을 채운다.",
+      "russianSummary": "Четыре кадра по «Зимнему утру» Александра Пушкина: солнечный свет на снегу и ласковый голос, зовущий проснуться.",
+      "title": "알렉산드르 푸시킨 〈겨울 아침〉",
+      "russianTitle": "Александр Пушкин — «Зимнее утро»",
+      "category": "poetry-and-folktales",
+      "subcategory": "poetry",
+      "russian": {
+        "file": "86-ru-135c2efafb28.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "86-cover-c250ca9ce4cd.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "86-ko-f4b9c11a4e18.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "86-cover-ko-2896940ab336.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Alexander Pushkin’s “Winter Morning”",
+      "englishSummary": "Pushkin’s poem becomes a four-panel winter scene filled with bright sunlight and a gentle invitation to wake up.",
+      "english": {
+        "file": "86-en-15cb215d8fcb.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "86-cover-en-137f224eebc0.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 87,
+      "koreanSummary": "러시아 국가를 들으며 노래의 웅장함과 그 안에 담긴 자부심을 느낀 이야기.",
+      "russianSummary": "Рассказ о том, как герой услышал гимн России и почувствовал его величие и заключённую в нём гордость.",
+      "title": "러시아 연방 찬가",
+      "russianTitle": "Гимн Российской Федерации",
+      "category": "discovering-russia",
+      "subcategory": "",
+      "russian": {
+        "file": "87-ru-44169b2656eb.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "87-cover-f0414147dd7f.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "87-ko-ee65958059d4.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "87-cover-ko-d04fa49806da.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "The National Anthem of the Russian Federation",
+      "englishSummary": "Listening to Russia’s national anthem, the narrator reflects on the scale of the music and the pride it conveys.",
+      "english": {
+        "file": "87-en-68bb5fcfa633.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "87-cover-en-c8dd4edfb261.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 88,
+      "koreanSummary": "한국의 지역·세대·사람마다 다른 모습을 떠올리며, 러시아 사람들을 한마디로 묶어 보던 자신의 시선을 돌아본다.",
+      "russianSummary": "Вспоминая, как отличаются регионы, поколения и люди в Корее, герой замечает, что привык судить обо всех россиянах одинаково.",
+      "title": "내 머릿속의 작은 러시아",
+      "russianTitle": "Маленькая Россия в моей голове",
+      "category": "discovering-russia",
+      "subcategory": "",
+      "russian": {
+        "file": "88-ru-b3596c4cb2df.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "88-cover-04f58268fb5e.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "88-ko-3baf9fad1b87.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "88-cover-ko-711c3b32f097.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "A Little Russia in My Mind",
+      "englishSummary": "Thinking about the diversity of people in Korea makes the narrator reconsider his own sweeping assumptions about Russia.",
+      "english": {
+        "file": "88-en-00ca2230b9bf.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "88-cover-en-3f79e30a921e.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 89,
+      "koreanSummary": "러시아어 수업에서 영화 《세바스토폴 전투》를 이야기하며, 류드밀라의 아픔에 공감하고 평범한 행복을 바라게 된 마음을 그린다.",
+      "russianSummary": "На уроке русского языка герой обсуждает фильм «Битва за Севастополь», сопереживает Людмиле и задумывается о простом человеческом счастье.",
+      "title": "《세바스토폴 전투》",
+      "russianTitle": "«Битва за Севастополь»",
+      "category": "film-and-video",
+      "subcategory": "",
+      "russian": {
+        "file": "89-ru-0c18a4c432cb.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "89-cover-ac77b66eb817.webp",
+        "width": 520,
+        "height": 520
+      },
+      "korean": {
+        "file": "89-ko-a2d430db4f95.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "89-cover-ko-3d599d5d0b98.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishTitle": "Battle for Sevastopol",
+      "englishSummary": "A Russian lesson about Battle for Sevastopol leads the narrator to reflect on Lyudmila’s longing for an ordinary life.",
+      "english": {
+        "file": "89-en-2a346e49f094.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "89-cover-en-d450ddd0ad2e.webp",
+        "width": 520,
+        "height": 520
+      }
+    },
+    {
+      "number": 90,
+      "koreanSummary": "잠깐 편의점에 다녀오려고 겨울에도 반바지와 슬리퍼를 고르는 이유를 러시아 친구들에게 설명하지만, 납득까지 이르지는 못한 이야기.",
+      "russianSummary": "Герой объясняет русским друзьям, почему даже зимой ходит в магазин в шортах и тапочках. Объяснить получилось, а убедить — нет.",
+      "title": "추위보다 귀찮은 것",
+      "russianTitle": "Когда лень сильнее холода",
+      "category": "language-and-culture",
+      "subcategory": "",
+      "russian": {
+        "file": "90-ru-6bbe2b403631.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "90-cover-7530a507fea1.webp",
+        "width": 520,
+        "height": 520
+      },
+      "korean": {
+        "file": "90-ko-72c2bcdbea42.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "90-cover-ko-2ef835c27505.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishTitle": "More Trouble Than the Cold",
+      "englishSummary": "Russian friends want to know why the narrator wears shorts and slippers on a winter trip to the convenience store.",
+      "english": {
+        "file": "90-en-6f50277db248.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "90-cover-en-70b136b03cc9.webp",
+        "width": 520,
+        "height": 520
+      }
+    },
+    {
+      "number": 91,
+      "koreanSummary": "싸우고 싶지 않다는 마음을 힘센 친구들과 칼에 빗대어 설명하다가, 오히려 친구를 놀라게 한 이야기.",
+      "russianSummary": "Герой пытается объяснить другу, почему не хочет драться, и приводит пример с друзьями-силачами. Сравнение пугает собеседника сильнее, чем он ожидал.",
+      "title": "내 주변이 전부 힘센 친구들이라면",
+      "russianTitle": "Если все мои друзья сильнее меня",
+      "category": "language-and-culture",
+      "subcategory": "",
+      "russian": {
+        "file": "91-ru-261f0f65ffd0.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "91-cover-adab4749dd41.webp",
+        "width": 520,
+        "height": 520
+      },
+      "korean": {
+        "file": "91-ko-2e70470230a3.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "91-cover-ko-347f5306f5e6.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishTitle": "What If All My Friends Are Stronger Than Me?",
+      "englishSummary": "The narrator uses an unlikely analogy about strong friends to explain why he doesn’t want to fight.",
+      "english": {
+        "file": "91-en-0ec3ff3d29bb.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "91-cover-en-8ef31f78b1ce.webp",
+        "width": 520,
+        "height": 520
+      }
+    },
+    {
+      "number": 92,
+      "koreanSummary": "지지 정당을 밝히기 조심스러운 이유를 설명하던 대화가, 함께 야구를 응원하자는 권유로 이어진다.",
+      "russianSummary": "Героя спрашивают, какую партию он поддерживает. Разговор о политике неожиданно заканчивается приглашением поболеть за корейскую бейсбольную команду.",
+      "title": "어느 편이냐고요?",
+      "russianTitle": "На чьей я стороне?",
+      "category": "language-and-culture",
+      "subcategory": "",
+      "russian": {
+        "file": "92-ru-815112ab72b9.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "92-cover-bf82d1c40457.webp",
+        "width": 520,
+        "height": 520
+      },
+      "korean": {
+        "file": "92-ko-b4bd0f796ede.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "92-cover-ko-c25736e07749.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishTitle": "Whose Side Am I On?",
+      "englishSummary": "A conversation about keeping political loyalties private ends with an invitation to cheer for a baseball team together.",
+      "english": {
+        "file": "92-en-661da13e4000.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "92-cover-en-ebfecd525c17.webp",
+        "width": 520,
+        "height": 520
+      }
+    },
+    {
+      "number": 93,
+      "koreanSummary": "반죽에서 태어난 카므르가 저마다 특별한 재주를 지닌 다섯 동료를 만나, 힘을 합쳐 칸의 시험을 이겨 내는 타타르 민담.",
+      "russianSummary": "Камыр, мальчик из теста, встречает пятерых необычных спутников. Вместе они справляются с испытаниями хана.",
+      "title": "《카므르 바트르》 — 반죽에서 시작된 모험",
+      "russianTitle": "«Камыр-батыр» — приключение началось с теста",
+      "category": "poetry-and-folktales",
+      "subcategory": "volga-tatar-folktales",
+      "russian": {
+        "file": "93-ru-b81d2d116113.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "93-cover-1a88693990c7.webp",
+        "width": 520,
+        "height": 520
+      },
+      "korean": {
+        "file": "93-ko-6065bbd7c998.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "93-cover-ko-fe3889d0e339.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishTitle": "Kamyr-Batyr (Камыр-батыр) — An Adventure That Began with Dough",
+      "englishSummary": "A hero made from dough and five companions with unusual talents face the khan’s trials in this Tatar folktale.",
+      "english": {
+        "file": "93-en-22dd5c19de59.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "93-cover-en-b820bc04318a.webp",
+        "width": 520,
+        "height": 520
+      }
+    },
+    {
+      "number": 94,
+      "koreanSummary": "러시아 친구들의 줄인 이름을 배운 주인공은 마리야와 이반을 다르게 부르며, 각자가 원하는 호칭을 존중하는 법을 배운다.",
+      "russianSummary": "Герой пробует обращаться к друзьям сокращёнными именами и узнаёт, почему у Марии и Ивана разные предпочтения.",
+      "title": "이름을 줄여 부를 때",
+      "russianTitle": "Когда сокращают имя",
+      "category": "language-and-culture",
+      "subcategory": "",
+      "russian": {
+        "file": "94-ru-c54e33484011.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "94-cover-c6608b814bfe.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "94-ko-6a869b3c49f4.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "94-cover-ko-c9f4240d2c92.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Can I Use a Short Form of Your Name?",
+      "englishSummary": "Learning Russian nicknames means listening to how friends like Mariya and Ivan prefer to be addressed.",
+      "english": {
+        "file": "94-en-bb7ea575c11b.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "94-cover-en-45d82360900d.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 95,
+      "koreanSummary": "현자들의 황금을 노린 이가 세 가지 질문을 던지자, 한 현자가 ‘계절의 변화’가 무엇인지 재치 있게 보여 주는 칼미크 민담.",
+      "russianSummary": "В калмыцкой сказке всадник хочет забрать золото мудрецов и задаёт им три вопроса. На вопрос о смене времени старик отвечает с хитростью.",
+      "title": "계절의 변화",
+      "russianTitle": "Смена времени",
+      "category": "poetry-and-folktales",
+      "subcategory": "kalmyk-folktales",
+      "russian": {
+        "file": "95-ru-c2ddb2432f68.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "95-cover-9fe5674c5c10.webp",
+        "width": 520,
+        "height": 520
+      },
+      "korean": {
+        "file": "95-ko-8e6b60aa1eb7.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "95-cover-ko-b917344b9c80.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishTitle": "A Kalmyk Folktale, “The Changing Seasons”",
+      "englishSummary": "A clever sage answers three questions from someone after his gold with a demonstration of the changing seasons.",
+      "english": {
+        "file": "95-en-a6b105fcb846.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "95-cover-en-bb110d312b3c.webp",
+        "width": 520,
+        "height": 520
+      }
+    },
+    {
+      "number": 96,
+      "koreanSummary": "첫눈이 올 때까지 봉숭아물이 남으면 첫사랑이 이루어진다는 이야기를 들은 러시아 친구. 12월에도 눈 대신 비가 내리자 손톱의 빛깔부터 걱정된다.",
+      "russianSummary": "Подруга из России красит ногти соком бальзамина: по корейскому поверью, если цвет сохранится до первого снега, сбудется первая любовь. Но в декабре идёт дождь.",
+      "title": "봉숭아물과 첫눈",
+      "russianTitle": "Бальзамин и первый снег",
+      "category": "poetry-and-folktales",
+      "subcategory": "korean-myths",
+      "russian": {
+        "file": "96-ru-ac80a758bb5b.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "96-cover-c9d0c6574da1.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "96-ko-88738c8e9e26.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "96-cover-ko-2eea05f17bee.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "Balsam-Stained Nails and the First Snow",
+      "englishSummary": "A friend hopes her balsam nail dye will last until the first snow, but December brings rain.",
+      "english": {
+        "file": "96-en-8821531f98b4.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "96-cover-en-22cf028a249c.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 97,
+      "koreanSummary": "러시아어로 대화하다 단어가 부족해 하고 싶은 말 대신 “흥미롭네요”라고 답한다. 자신의 생각과 감정을 러시아어로도 전하고 싶어 오늘도 공부한다.",
+      "russianSummary": "Герою не хватает русских слов, чтобы поделиться мыслями и чувствами, и он говорит лишь «Это интересно!». Чтобы выразить больше, он продолжает учиться.",
+      "title": "생각은 어른인데, 말은 아직 아기입니다",
+      "russianTitle": "Мысли уже взрослые, а слова всё ещё как у младенца",
+      "category": "learning-russian",
+      "subcategory": "motivation",
+      "russian": {
+        "file": "97-ru-6151a807f2d8.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "97-cover-a8f08257ad05.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "97-ko-3065ff99bd88.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "97-cover-ko-15ef54fdc6a5.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "When I Speak Russian, I Turn into a Baby",
+      "englishSummary": "Stuck saying “interesting” when he has much more to say, the narrator keeps studying to express himself in Russian.",
+      "english": {
+        "file": "97-en-5b32b82de66b.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "97-cover-en-f5906f740bd2.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 98,
+      "koreanSummary": "자신보다 일곱 살쯤 어린 러시아인 친구가 스스로를 ‘할매’라고 부르자, ‘늙었다’는 기준에 혼자 당황하는 이야기.",
+      "russianSummary": "Подруга из России, которая лет на семь младше героя, называет себя бабулей. Он невольно задумывается, кого тогда считать старым.",
+      "title": "할매야, 할매",
+      "russianTitle": "Бабуля я, бабуля",
+      "category": "language-and-culture",
+      "russian": {
+        "file": "98-ru-39d9bd8b6003.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "98-cover-d2b79349b5e9.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "98-ko-bedff6eabc8d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "98-cover-ko-c94eef7511b8.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "I’m a Granny, a Granny!",
+      "englishSummary": "A friend seven years younger calls herself a granny and leaves the narrator wondering what that makes him.",
+      "english": {
+        "file": "98-en-01cb44f6e042.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "98-cover-en-7721065bb850.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 99,
+      "koreanSummary": "모로스코에게 선물을 받고 돌아온 소녀와 더 많은 선물을 바라던 계모의 이야기를 통해, 곁에 있는 소중한 것을 돌아보는 러시아 민담.",
+      "russianSummary": "Русская народная сказка о Машеньке, которую одарил Морозко, и о мачехе, пожелавшей ещё больше подарков. В погоне за большим легко забыть о дорогом, что рядом.",
+      "title": "러시아 민담 《모로스코(Морозко)》",
+      "russianTitle": "Русская народная сказка «Морозко»",
+      "category": "poetry-and-folktales",
+      "subcategory": "russian-folktales",
+      "russian": {
+        "file": "99-ru-425f470e768f.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "99-cover-2f023877cf24.webp",
+        "width": 520,
+        "height": 520
+      },
+      "korean": {
+        "file": "99-ko-5b8477d3b0c8.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "99-cover-ko-4ea34fac5e2d.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishTitle": "A Russian Folktale, “Morozko” (Морозко)",
+      "englishSummary": "A girl returns with gifts from Morozko, while her stepmother’s desire for more prompts a different outcome.",
+      "english": {
+        "file": "99-en-a951d08dd628.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "99-cover-en-874aaa77de66.webp",
+        "width": 520,
+        "height": 520
+      }
+    },
+    {
+      "number": 100,
+      "koreanSummary": "조용히 가는 포도주 통과 요란하게 달리는 빈 통을 비교한 이반 크릴로프의 우화를 읽으며, 한국 속담 ‘빈 수레가 요란하다’를 떠올리는 이야기.",
+      "russianSummary": "Тихая бочка с вином и грохочущая пустая бочка из басни Ивана Крылова напоминают герою корейскую пословицу: «Пустая телега громче гремит».",
+      "title": "이반 크릴로프 《두 개의 통》",
+      "russianTitle": "Иван Крылов — «Две бочки»",
+      "category": "poetry-and-folktales",
+      "subcategory": "russian-literature",
+      "russian": {
+        "file": "100-ru-ae54e35f523f.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "100-cover-4e93a47fdaaf.webp",
+        "width": 520,
+        "height": 520
+      },
+      "korean": {
+        "file": "100-ko-7517002f1e3d.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "100-cover-ko-90c696d2701c.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishTitle": "Ivan Krylov’s “The Two Barrels”",
+      "englishSummary": "Krylov’s noisy empty barrel and quiet barrel of wine remind the narrator of a Korean proverb.",
+      "english": {
+        "file": "100-en-06bff391139d.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "100-cover-en-8996fd279758.webp",
+        "width": 520,
+        "height": 520
+      }
+    },
+    {
+      "number": 101,
+      "koreanSummary": "러시아어 필기체를 연습하던 중 글자에 얼굴을 그려 넣다가 귀여운 캐릭터를 발견하고, 혼자 웃음을 터뜨리는 이야기.",
+      "russianSummary": "Герой тренируется писать по-русски прописью, рисует на буквах смешные мордашки и сам смеётся над тем, какие милые персонажи получились.",
+      "title": "자주 보다 보면... 귀엽다",
+      "russianTitle": "Чем чаще смотришь... тем милее.",
+      "category": "learning-russian",
+      "subcategory": "lessons-and-practice",
+      "russian": {
+        "file": "101-ru-85387623b7d7.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "101-cover-8ef3efd6d0c9.webp",
+        "width": 520,
+        "height": 416
+      },
+      "korean": {
+        "file": "101-ko-ae5dbb273bf9.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "101-cover-ko-dc87a8293ee4.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishTitle": "The More I See It... the Cuter It Gets",
+      "englishSummary": "A doodle in a Russian cursive exercise turns a letter into an unexpectedly endearing character.",
+      "english": {
+        "file": "101-en-9c546baa8a42.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "101-cover-en-100586ef3d2d.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 102,
+      "koreanSummary": "한국 사람들이 왜 그렇게 열심히 일하느냐는 친구의 질문에 결과 뒤에 쌓인 시간을 이야기한다. 정작 본인은 집에 빨리 가고 싶다는 말에 러시아 속담이 떠오른다.",
+      "russianSummary": "Друг спрашивает, почему корейцы так много работают. Герой говорит о труде за красивым результатом, а сам мечтает поскорее вернуться домой. Работа не волк, в лес не убежит.",
+      "title": "일은 늑대가 아니니",
+      "russianTitle": "Работа не волк",
+      "category": "language-and-culture",
+      "russian": {
+        "file": "102-ru-4efe98a34497.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "102-cover-f2021fe513a4.webp",
+        "width": 520,
+        "height": 520
+      },
+      "korean": {
+        "file": "102-ko-df07b3e27120.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "102-cover-ko-ae64be1ed9f7.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishTitle": "Work Isn’t a Wolf. It Won’t Run Off into the Woods",
+      "englishSummary": "A discussion about hard work takes a turn when the narrator remembers a Russian proverb and wants to head home.",
+      "english": {
+        "file": "102-en-a29449240831.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "102-cover-en-b6e5920c7159.webp",
+        "width": 520,
+        "height": 520
+      }
+    },
+    {
+      "number": 103,
+      "title": "붉은 볼과 연지곤지",
+      "russianTitle": "Румяные щёки и ёнчигончи",
+      "koreanSummary": "영화 《모로스코》에서 볼을 빨갛게 물들이는 장면을 보다가 한국의 연지곤지가 떠올랐다. 나도 해 봤다는 말에 친구가 되물었다. “……네가?” 고등학교 연극 무대에서 연지곤지를 찍은 내 모습이 사진으로 남아 있다.",
+      "category": "language-and-culture",
+      "englishTitle": "Rosy Cheeks and Yeonjigonji",
+      "russianSummary": "Глядя на румяные щёки в «Морозко», герой вспоминает корейские ёнчигончи и школьный спектакль, где сам примерил такой грим.",
+      "korean": {
+        "file": "103-ko-f98724fb444c.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "103-cover-ko-8d1dda325cb1.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "103-ru-b4a5f7a1febc.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "103-cover-d14fdfd0c36f.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "Rosy cheeks in Morozko remind the narrator of Korean yeonjigonji and a photo from his high-school play.",
+      "english": {
+        "file": "103-en-0c1112f5a1ef.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "103-cover-en-8f77e3b1df01.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 104,
+      "title": "신분을 숨기고 조선소에 간 표트르 1세",
+      "russianTitle": "Пётр I инкогнито на верфи",
+      "koreanSummary": "1697년, 러시아의 차르 표트르 1세가 신분을 숨기고 배 만드는 법을 배우러 조선소로 향했다. 그런데 일에 한창 열중하던 그를 누군가 “전하!” 하고 부른다. 과연 조선소에서 그의 정체를 모르는 사람이 한 명이라도 있었을까?",
+      "category": "discovering-russia",
+      "englishTitle": "Peter I Goes Undercover at a Shipyard",
+      "russianSummary": "В 1697 году Пётр I отправляется учиться корабельному делу под чужим именем. На верфи, похоже, и без того все знают, кто он.",
+      "korean": {
+        "file": "104-ko-81fbf4b5ad28.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "104-cover-ko-bd827c5ee584.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "104-ru-565638f9c860.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "104-cover-7654d69a0e39.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "Peter I tries to learn shipbuilding incognito, but his fellow workers seem to know exactly who he is.",
+      "english": {
+        "file": "104-en-ea88211c472b.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "104-cover-en-da3f4a582cfa.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 105,
+      "title": "스팸에는 국경이 없다",
+      "russianTitle": "У спама нет границ",
+      "koreanSummary": "한국에서 스팸 문자에 시달리던 나는 러시아 SNS인 VK에서는 좀 다를 거라 기대했다. 그런데 익숙한 부업 광고에 이어 이번엔 “아내가 필요하니?”라니. 초면에 벌써 결혼 얘기까지 나왔다.",
+      "category": "discovering-russia",
+      "englishTitle": "Spam Knows No Borders",
+      "russianSummary": "Герой надеется, что во «ВКонтакте» будет меньше спама, но сталкивается с привычной рекламой и неожиданным предложением жениться.",
+      "korean": {
+        "file": "105-ko-618225e4d56a.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "105-cover-ko-af87a7c7ef04.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "105-ru-9c3e50347eb3.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "105-cover-8e7260f751d3.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "After plenty of spam in Korea, the narrator discovers a familiar kind of message and an unfamiliar offer on VK.",
+      "english": {
+        "file": "105-en-eb5e2b62b0d8.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "105-cover-en-2c4de1189634.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 106,
+      "title": "세르게이 예세닌 〈여인에게 보내는 편지〉",
+      "russianTitle": "Сергей Есенин — «Письмо к женщине»",
+      "koreanSummary": "‘시가 그렇게 좋은가…?’ 궁금해하던 내게 친구가 예세닌의 〈여인에게 보내는 편지〉를 낭독하는 영상을 보여 줬다. 러시아어를 다 알아듣기엔 아직 한참 멀었는데, 옆에서 친구가 “감동받았어?” 하고 물었을 땐 이미 눈물을 훔치고 있었다.",
+      "category": "poetry-and-folktales",
+      "subcategory": "poetry",
+      "englishTitle": "Sergei Yesenin’s “Letter to a Woman”",
+      "russianSummary": "Друг показывает герою, как актёр читает «Письмо к женщине» Есенина. Он понимает не все слова, но стихи всё равно трогают его.",
+      "korean": {
+        "file": "106-ko-807de63e79fd.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "106-cover-ko-463568ca2184.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "106-ru-522ae107a12c.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "106-cover-738b81926b3f.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "A friend plays a reading of Yesenin’s poem, and the narrator is moved before he can understand every word.",
+      "english": {
+        "file": "106-en-2d89b0331c7b.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "106-cover-en-9f231e11a476.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 107,
+      "title": "샴페인 대신 사이다는 안 될까?",
+      "russianTitle": "А можно вместо шампанского газировку?",
+      "koreanSummary": "러시아 영화 《Ёлки》에서 새해 소원을 비는 풍습을 알게 된 주인공. 술을 마시지 않는 그는 샴페인 대신 사이다로도 소원을 빌 수 있는지 묻는다.",
+      "category": "film-and-video",
+      "englishTitle": "Could I Use Lemon-Lime Soda Instead of Champagne?",
+      "russianSummary": "В фильме «Ёлки» герой видит, как загадывают новогоднее желание, и спрашивает, можно ли заменить шампанское газировкой.",
+      "korean": {
+        "file": "107-ko-f6e1c4f7647f.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "107-cover-ko-94837a2ec1b4.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "107-ru-5f45bcc25d27.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "107-cover-8d10f8889126.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "A New Year custom in the film Yolki makes the narrator wonder if soda will work for his wish.",
+      "english": {
+        "file": "107-en-e1d86ad8e367.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "107-cover-en-e8dcfc12ec08.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 108,
+      "title": "어? 나 이거 읽을 수 있는데?",
+      "russianTitle": "Ой, я же могу это прочитать!",
+      "koreanSummary": "러시아어 공부로 키릴 문자에 익숙해진 주인공은 몽골어를 비롯한 여러 언어에서도 키릴 문자가 쓰인다는 사실을 발견한다. 글자를 읽는 것과 뜻을 이해하는 것은 또 다른 이야기다.",
+      "category": "learning-russian",
+      "subcategory": "mistakes-and-discoveries",
+      "englishTitle": "Wait, I Can Read This!",
+      "russianSummary": "Привыкнув к кириллице на уроках русского, герой узнаёт её и в монгольском. Прочитать слово и понять его — разные вещи.",
+      "korean": {
+        "file": "108-ko-5ac79a195910.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "108-cover-ko-bf070339c2dc.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "108-ru-29b0d916b2fc.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "108-cover-6a1b9a9123ff.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "Recognizing Cyrillic in Mongolian and other languages teaches the narrator how much can still be lost between reading and understanding.",
+      "english": {
+        "file": "108-en-5337dafd8c30.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "108-cover-en-e24e7997a34b.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 109,
+      "title": "우리 집에서 가장은 나야!",
+      "russianTitle": "У нас в семье главный я!",
+      "koreanSummary": "한국에서 만난 러시아인 부부. 당당하게 집안의 가장이라고 말하던 남편은 아내가 반죽을 부탁하자 웃으며 달려간다. ‘남편은 머리이고, 아내는 목이다’라는 속담을 떠올리게 하는 유쾌한 일상.",
+      "category": "language-and-culture",
+      "englishTitle": "I’m the Head of This Household!",
+      "russianSummary": "Муж с улыбкой называет себя главой семьи, а затем сразу идёт замешивать тесто по просьбе жены. Вспоминается пословица про голову и шею.",
+      "korean": {
+        "file": "109-ko-11abd2dd1450.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "109-cover-ko-8f13719dea1e.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "109-ru-e5e0268c8f34.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "109-cover-73ce0caac2dd.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "A husband proudly declares himself head of the household and happily rushes off to knead dough when his wife calls.",
+      "english": {
+        "file": "109-en-8a733834c6d4.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "109-cover-en-de6078347820.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 110,
+      "title": "《칼미크인 이야기》 〈용감한 사자〉",
+      "russianTitle": "«Калмыцкие сказки»: «Храбрый лев»",
+      "koreanSummary": "우물에 비친 자신의 모습을 괴물로 착각한 토끼와 사자. 토끼는 달아났지만 자존심이 상한 사자는 우물에 뛰어든다. 용기와 무모함의 차이를 돌아보게 하는 칼미크 민담.",
+      "category": "poetry-and-folktales",
+      "subcategory": "kalmyk-folktales",
+      "englishTitle": "Kalmyk Tales — The Brave Lion",
+      "russianSummary": "В калмыцкой сказке заяц и лев принимают своё отражение в колодце за чудовище. Их разные реакции помогают задуматься о смелости и безрассудстве.",
+      "korean": {
+        "file": "110-ko-18f649b1e38c.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "110-cover-ko-cb1831959c8a.webp",
+        "width": 520,
+        "height": 520
+      },
+      "russian": {
+        "file": "110-ru-a92528227e71.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "110-cover-a23fd3154fec.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishSummary": "A rabbit and a lion both mistake their reflections for monsters, with different outcomes in this Kalmyk folktale.",
+      "english": {
+        "file": "110-en-3c889514de8d.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "110-cover-en-9fb4c5fe7190.webp",
+        "width": 520,
+        "height": 520
+      }
+    },
+    {
+      "number": 111,
+      "title": "붉은 광장에서 소피야를 부르면",
+      "russianTitle": "Если позвать Софию на Красной площади",
+      "koreanSummary": "모스크바 붉은 광장에서 친구 소피야를 부르자 여러 사람이 한꺼번에 돌아본다. 정작 찾던 친구는 바로 옆에 있었다.",
+      "category": "language-and-culture",
+      "englishTitle": "Why Are There So Many Sofias?",
+      "russianSummary": "На Красной площади в Москве герой зовёт подругу Софию, и на её имя оборачиваются сразу несколько человек. А сама София оказывается совсем рядом.",
+      "korean": {
+        "file": "111-ko-738b27caeef4.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "111-cover-ko-89efd890cea9.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "111-ru-51755d6dcff8.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "111-cover-1ae5b2256302.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "Calling for Sofia in Red Square gets a surprising number of replies, while the right Sofia is already nearby.",
+      "english": {
+        "file": "111-en-1974028afe81.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "111-cover-en-84c2a6e1fc78.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 112,
+      "title": "용기 내어 러시아어로 인사했다",
+      "russianTitle": "Я набрался смелости и заговорил по-русски",
+      "englishTitle": "Today I Found the Courage!",
+      "koreanSummary": "토요일 퇴근길, 불빛 축제를 보던 주인공은 러시아어를 듣고 용기를 내어 말을 건다. 함께 연습해도 된다는 대답을 듣고 ‘아주 춥다’를 러시아어로 어떻게 말하는지도 배운다.",
+      "russianSummary": "По дороге с работы герой слышит русскую речь среди праздничных огней и решается поздороваться. Новые знакомые соглашаются помочь ему с практикой и подсказывают, как сказать «очень холодно».",
+      "category": "learning-russian",
+      "subcategory": "lessons-and-practice",
+      "korean": {
+        "file": "112-ko-e80a8e6c9937.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "112-cover-ko-ae7e865f39d7.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "112-ru-626605b03753.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "112-cover-052fa697bd97.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "The narrator approaches Russian speakers on the way home from work, practices a little, and learns how to say it’s very cold.",
+      "english": {
+        "file": "112-en-204ef502a9ad.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "112-cover-en-cfdbc1608dbe.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 113,
+      "title": "내 러시아 이름은 안드레이",
+      "russianTitle": "Моё русское имя — Андрей",
+      "englishTitle": "My Name Is Andrei!",
+      "koreanSummary": "친구가 자기 한국 이름은 혜리라고 소개한다. 러시아 이름을 생각해 본 적 없던 주인공은 친구들의 제안으로 안드레이라는 이름을 얻는다.",
+      "russianSummary": "Подруга представляется своим корейским именем Хери. Герой ещё не думал о русском имени, и друзья предлагают ему имя Андрей.",
+      "category": "language-and-culture",
+      "korean": {
+        "file": "113-ko-56ba39e2f97b.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "113-cover-ko-c99766c84477.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "113-ru-43ad106165b2.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "113-cover-c88f852dde60.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "After a friend shares her Korean name, the narrator’s friends decide what Russian name would suit him.",
+      "english": {
+        "file": "113-en-4a6245b48776.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "113-cover-en-32fb1485a6e4.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 114,
+      "title": "시베리아 타타르 민담 〈지주와 일꾼〉",
+      "russianTitle": "Сказка сибирских татар «Помещик и батрак»",
+      "englishTitle": "A Siberian Tatar Folktale, “The Landowner and the Farmhand”",
+      "koreanSummary": "약속한 백 루블이 아까운 지주는 일꾼에게 곤란한 일을 차례로 시킨다. 일꾼이 곰과 숲의 요괴 슈랄레를 데려오고 곡식 창고의 고양이까지 찾아내자, 지주는 결국 품삯을 내준다.",
+      "russianSummary": "Скупой помещик не хочет платить обещанные сто рублей и даёт батраку одно трудное поручение за другим. Тот приводит медведя, ловит лесного духа Шурале и находит в амбаре кота. В конце концов помещик платит.",
+      "category": "poetry-and-folktales",
+      "subcategory": "siberian-tatar-folktales",
+      "korean": {
+        "file": "114-ko-1eb4c1a5e55e.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "koreanCover": {
+        "file": "114-cover-ko-4d249ef00c1a.webp",
+        "width": 520,
+        "height": 520
+      },
+      "russian": {
+        "file": "114-ru-8d68f2169719.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "114-cover-3356d343a19d.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishSummary": "A miserly landowner tries to avoid paying his worker, only to find that a bear, a forest spirit, and a cat change his mind.",
+      "english": {
+        "file": "114-en-db6b2c277dbd.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "englishCover": {
+        "file": "114-cover-en-c737a55bba80.webp",
+        "width": 520,
+        "height": 520
+      }
+    },
+    {
+      "number": 115,
+      "title": "고려대에서 울려 퍼진 네크라소프의 시",
+      "russianTitle": "Стихи Некрасова в Университете Корё",
+      "englishTitle": "Nekrasov’s Verse Rings Out at Korea University",
+      "koreanSummary": "만화 속 고려대 학생총회에서 한 학생이 시의 두 구절을 낭송한다. 주인공은 그 구절이 19세기 러시아 시인 니콜라이 네크라소프의 작품에서 나왔다는 사실을 알아차린다.",
+      "russianSummary": "На студенческом собрании в Университете Корё звучат две строки стихотворения. Герой узнаёт в них стихи Николая Некрасова, русского поэта XIX века.",
+      "category": "poetry-and-folktales",
+      "subcategory": "poetry",
+      "korean": {
+        "file": "115-ko-6da4205c7011.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "115-cover-ko-ebb58626477d.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "115-ru-c7b2bc74022b.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "115-cover-4fff48c92c1c.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "A familiar verse recited at a student assembly in the comic leads the narrator to the Russian poet Nikolai Nekrasov.",
+      "english": {
+        "file": "115-en-a7c2efa283a7.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "115-cover-en-90605b714f98.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 116,
+      "title": "이반 4세와 영조, 두 왕과 두 아들",
+      "russianTitle": "Иван Грозный и Ёнджо: два правителя и два сына",
+      "englishTitle": "Two Countries, Two Rulers, Two Fathers",
+      "koreanSummary": "이반 4세와 아들의 죽음을 둘러싼 이야기를 들은 주인공은 조선의 영조와 사도세자를 떠올린다. 두 왕의 개혁과 비극적인 가족사를 나란히 살펴본다.",
+      "russianSummary": "История об Иване Грозном и спорных обстоятельствах смерти его сына напоминает герою о короле Чосона Ёнджо и наследном принце Садо. Комикс сопоставляет реформы двух правителей и трагедии в их семьях.",
+      "category": "discovering-russia",
+      "korean": {
+        "file": "116-ko-1d13ea7a4710.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "116-cover-ko-a1facdf97629.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "116-ru-38fd14ad7353.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "116-cover-d9be89956dac.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "The narrator compares the stories of Ivan IV and his son with King Yeongjo and Crown Prince Sado of Joseon.",
+      "english": {
+        "file": "116-en-e25c93697757.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "116-cover-en-325c6869dea5.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 117,
+      "title": "칼미키아의 알치기, 공기놀이를 닮았다",
+      "russianTitle": "Калмыцкие альчики и корейская игра конги",
+      "englishTitle": "I’ve Never Seen These Games. Why Do They Remind Me of My Childhood?",
+      "koreanSummary": "칼미키아의 알치기를 본 주인공은 뼈를 던졌다 받는 모습에서 공기놀이를, 줄지어 놓은 뼈를 맞히는 모습에서 비석치기를 떠올린다.",
+      "russianSummary": "Герой смотрит, как в Калмыкии подбрасывают и сбивают альчики, и вспоминает корейские игры конги и писокчхиги.",
+      "category": "language-and-culture",
+      "korean": {
+        "file": "117-ko-a0c45ca4530b.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "117-cover-ko-db0c18ad3cb6.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "117-ru-19f0fa0288e0.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "117-cover-39ec1ce28f24.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "Kalmyk games played with sheep knucklebones bring back childhood memories of Korean gonggi and biseokchigi.",
+      "english": {
+        "file": "117-en-f95fa0f9ec83.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "117-cover-en-ba741f681307.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 118,
+      "title": "한글과 키릴 문자, 저마다의 역사",
+      "russianTitle": "Хангыль и кириллица: у каждой азбуки своя история",
+      "englishTitle": "So It’s Not Just Hangul...",
+      "koreanSummary": "어릴 적 한글의 창제 이야기를 들었던 주인공이 러시아어 수업에서 글라골 문자와 키릴 문자의 유래를 배우며 다른 문자의 역사에도 눈을 돌린다.",
+      "russianSummary": "В детстве герой узнаёт историю хангыля, а спустя годы на уроке русского языка открывает для себя историю глаголицы и кириллицы.",
+      "category": "language-and-culture",
+      "korean": {
+        "file": "118-ko-52f52eaee97d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "118-cover-ko-1656eb259c37.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "118-ru-64265b6ba2d7.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "118-cover-45c7ac75a50d.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "A Russian lesson on Glagolitic and Cyrillic takes the narrator back to his first lessons about the origins of Hangul.",
+      "english": {
+        "file": "118-en-f149f909dcd2.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "118-cover-en-35620d6522bb.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 119,
+      "title": "정말 부끄러운건",
+      "russianTitle": "По-настоящему стыдно",
+      "englishTitle": "What I’m Really Ashamed Of",
+      "koreanSummary": "예약 날짜를 바꾸고 싶은 친구와 말이 통하지 않자, 주인공은 음성 번역으로 부탁을 알아듣고 대신 전화해도 될지 묻는다. 상대가 원하는 바를 모른 채 자기 판단대로 행동하는 게 정말 부끄러운 일임을 돌아본다.",
+      "russianSummary": "Герой не сразу понимает, что подруга хочет перенести бронирование. Голосовой перевод помогает ему понять просьбу и спросить, можно ли позвонить за неё. Он задумывается о том, как неловко поступить по-своему, не поняв, чего хочет другой человек.",
+      "category": "language-and-culture",
+      "korean": {
+        "file": "119-ko-dcc62e902cf4.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "119-cover-ko-ce6b1e8a25cd.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "119-ru-4ff1d9b13e3d.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "119-cover-b07ff6ea7741.webp",
+        "width": 520,
+        "height": 416
+      },
+      "englishSummary": "Voice translation helps a friend explain her reservation problem, and the narrator asks before offering to make the call.",
+      "english": {
+        "file": "119-en-3ec46eff3820.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "119-cover-en-d7ad62a183f8.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 120,
+      "category": "language-and-culture",
+      "title": "잘 먹는다고 칭찬했을 뿐인데…",
+      "russianTitle": "А я ведь просто хотел сделать комплимент...",
+      "koreanSummary": "잘 먹는 모습을 보고 칭찬을 건넸는데, 러시아 친구들에게는 많이 먹는다는 지적으로 들렸다. 서로 다른 문화에서 식사와 안부를 묻는 말이 어떻게 받아들여지는지 돌아본다.",
+      "russianSummary": "Герой хотел похвалить друзей из России за хороший аппетит, но его слова прозвучали как замечание. Он задумывается о том, как по-разному звучат вопросы о еде в разных культурах.",
+      "englishTitle": "I Was Just Complimenting Your Appetite...",
+      "englishSummary": "A Korean expression meant as praise for someone’s appetite lands differently with the narrator’s Russian friends.",
+      "korean": {
+        "file": "120-ko-d72d8d08eef0.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "koreanCover": {
+        "file": "120-cover-ko-584e4434947d.webp",
+        "width": 520,
+        "height": 416
+      },
+      "english": {
+        "file": "120-en-33cde5bf4054.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "englishCover": {
+        "file": "120-cover-en-f4559e9547ce.webp",
+        "width": 520,
+        "height": 416
+      },
+      "russian": {
+        "file": "120-ru-51b1aa429e51.webp",
+        "width": 1402,
+        "height": 1122
+      },
+      "cover": {
+        "file": "120-cover-9c641dfa6192.webp",
+        "width": 520,
+        "height": 416
+      }
+    },
+    {
+      "number": 121,
+      "title": "그냥, 보고 싶어서.",
+      "russianTitle": "Просто я соскучился.",
+      "englishTitle": "I Just Missed You.",
+      "koreanSummary": "친구를 공항에서 배웅한 뒤 평소처럼 일하고 러시아어를 공부한다. 좋아하는 러시아 영화를 보다가 문득 그 친구가 보고 싶어 눈물이 난다.",
+      "russianSummary": "Проводив подругу в аэропорту, герой проводит день как обычно. За любимым русским фильмом он вдруг понимает, как сильно по ней скучает.",
+      "englishSummary": "After seeing a friend off at the airport, the narrator goes about his usual day. Watching a favorite Russian film, he suddenly realizes how much he misses her.",
+      "category": "meetings-and-daily-life",
+      "subcategory": "friendship",
+      "korean": {
+        "file": "121-ko-25bc97ac3376.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "english": {
+        "file": "121-en-81148c6bc98a.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "russian": {
+        "file": "121-ru-ada48ac96c06.webp",
+        "width": 1254,
+        "height": 1254
+      },
+      "cover": {
+        "file": "121-cover-3767664d4ad6.webp",
+        "width": 520,
+        "height": 520
+      },
+      "koreanCover": {
+        "file": "121-cover-ko-1e7869b282e4.webp",
+        "width": 520,
+        "height": 520
+      },
+      "englishCover": {
+        "file": "121-cover-en-48fb5e94e46c.webp",
+        "width": 520,
+        "height": 520
+      }
+    }
+  ],
+  "englishTitle": "A Shy Korean Meets Russia",
+  "schema": "mirtype.comics-cdn.v2"
+}
