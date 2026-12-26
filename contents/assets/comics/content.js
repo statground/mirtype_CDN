@@ -12,7 +12,6 @@
     page: ["회차 목록 페이지", "Episode list pages", "Страницы списка выпусков"],
     location: ["현재 위치", "Current location", "Текущий раздел"],
     language: ["만화 언어", "Comic language", "Язык комикса"],
-    image: ["이미지 크게 보기", "Open full-size image", "Открыть изображение целиком"],
     move: ["회차 이동", "Episode navigation", "Навигация по выпускам"],
     prev: ["이전 화", "Previous episode", "Предыдущий выпуск"],
     next: ["다음 화", "Next episode", "Следующий выпуск"],
@@ -26,18 +25,21 @@
   function translate() {
     const mode = root.lang.split("-")[0].toLowerCase();
     const locale = ["ko", "en", "ru"].includes(mode) ? mode : "ko";
-    const index = ["ko", "en", "ru"].indexOf(locale);
+    const localeIndex = node => {
+      const language = node.closest(".comic-reader")?.lang || locale;
+      return ["ko", "en", "ru"].indexOf(language);
+    };
 
     document.querySelectorAll("[data-content-copy]").forEach(node => {
       const label = copy[node.dataset.contentCopy];
-      if (label) node.textContent = label[index].replace("{n}", node.dataset.episode || "");
+      if (label) node.textContent = label[localeIndex(node)].replace("{n}", node.dataset.episode || "");
     });
     document.querySelectorAll("[data-content-aria]").forEach(node => {
       const label = copy[node.dataset.contentAria];
-      if (label) node.setAttribute("aria-label", label[index]);
+      if (label) node.setAttribute("aria-label", label[localeIndex(node)]);
     });
     document.querySelectorAll("[data-content-ko]").forEach(node => {
-      const text = node.getAttribute("data-content-" + locale) || node.dataset.contentKo;
+      const text = node.getAttribute("data-content-" + (node.closest(".comic-reader")?.lang || locale)) || node.dataset.contentKo;
       if (node.tagName === "TITLE") {
         document.title = text + " | MirType";
       } else {
@@ -56,22 +58,24 @@
     } catch {
       // Artwork still follows the practice settings when storage is disabled.
     }
-    if (language !== "ko" && language !== "ru") {
+    if (!["ko", "en", "ru"].includes(language)) {
       const preferences = window.MirtypeLearningStore?.currentPreferenceState();
       if (!preferences) return;
       language = preferences.practiceLanguage;
-      if (language !== "ko" && language !== "ru") {
-        language = preferences.uiLanguage === "ru" ? "ru" : "ko";
+      if (!["ko", "en", "ru"].includes(language)) {
+        language = ["en", "ru"].includes(preferences.uiLanguage) ? preferences.uiLanguage : "ko";
       }
     }
 
     // Preserve the displayed language even if preferences are still syncing on navigation.
     document.querySelectorAll("[data-comic-read-link]").forEach(link => {
-      link.setAttribute("href", link.dataset.comicReadLink + language + "/" + link.search);
+      const edition = language === "en" && !link.hasAttribute("data-comic-english") ? "ru" : language;
+      link.setAttribute("href", link.dataset.comicReadLink + edition + "/" + link.search);
     });
 
     document.querySelectorAll("img[data-comic-ru]").forEach(image => {
-      const [src, width, height] = image.getAttribute("data-comic-" + language).split(" ");
+      const edition = image.hasAttribute("data-comic-" + language) ? language : "ru";
+      const [src, width, height] = image.getAttribute("data-comic-" + edition).split(" ");
       if (image.getAttribute("src") !== src) {
         image.width = width;
         image.height = height;
@@ -81,19 +85,20 @@
       const reader = image.closest(".comic-reader");
       if (!reader) return;
 
-      image.lang = language;
-      image.alt = image.getAttribute("data-comic-" + language + "-alt");
-      reader.lang = language;
+      image.lang = edition;
+      image.alt = image.getAttribute("data-comic-" + edition + "-alt");
+      const changedLanguage = reader.lang !== edition;
+      reader.lang = edition;
       const title = reader.querySelector("[data-comic-title-ko]");
-      title.textContent = title.getAttribute("data-comic-title-" + language);
+      title.textContent = title.getAttribute("data-comic-title-" + edition);
       const summary = reader.querySelector("[data-comic-summary-ko]");
       if (summary) {
-        summary.textContent = summary.getAttribute("data-comic-summary-" + language);
+        summary.textContent = summary.getAttribute("data-comic-summary-" + edition);
         summary.hidden = summary.textContent === "";
       }
-      reader.querySelector(".comic-open-image").href = src;
+      if (changedLanguage) translate();
       reader.querySelectorAll(".comic-options a").forEach(choice => {
-        if (choice.pathname.endsWith("/" + language + "/")) {
+        if (choice.pathname.endsWith("/" + edition + "/")) {
           choice.setAttribute("aria-current", "page");
         } else {
           choice.removeAttribute("aria-current");
@@ -174,7 +179,7 @@
   document.querySelectorAll(".comic-reader-tools .comic-options a").forEach(choice => {
     choice.addEventListener("click", () => {
       const language = choice.pathname.split("/").at(-2);
-      if (language !== "ko" && language !== "ru") return;
+      if (!["ko", "en", "ru"].includes(language)) return;
       try {
         localStorage.setItem(readingLanguageKey, language);
       } catch {

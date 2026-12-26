@@ -2352,13 +2352,13 @@
       "bundle": "comics-3"
     },
     "assets/comics/comics.css": {
-      "bytes": 7397,
-      "sha256": "5677b6046e31a6925f87d765a618784cd1e27596442ecc3691d85f935c53d857",
+      "bytes": 7353,
+      "sha256": "cf421ccdcd7c488bc2428f400f40b5ddd555b4acfdafbb15682a964d09eab065",
       "bundle": "library"
     },
     "assets/comics/content.js": {
-      "bytes": 8536,
-      "sha256": "7e715c3f6674406711ec91ce7ad277fd17197a6d47e1920e4b93e339b05cd912",
+      "bytes": 8837,
+      "sha256": "4333d9000d91c7be0b9351aaa96d577f9b3ccf92a43de3a2e6f594cf93af8485",
       "bundle": "library"
     },
     "assets/library/bukhara-1911.jpg": {
