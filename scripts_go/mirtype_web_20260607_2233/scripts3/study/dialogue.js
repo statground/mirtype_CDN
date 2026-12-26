@@ -11,6 +11,7 @@
   const error = controls.querySelector('[role="status"]');
   const audio = new Audio();
   const language = () => page.dataset.dialogueLanguage || root.dataset.activityLanguage || "ko";
+  let playbackLanguage = language();
   let active, sequence = 0, deadline;
 
   function stop() {
@@ -65,7 +66,8 @@
     if (wasPlaying) return;
     active = button;
     button.setAttribute("aria-pressed", "true");
-    playLine(index, language());
+    playbackLanguage = language();
+    playLine(index, playbackLanguage);
   }
 
   listen.addEventListener("click", () => toggle(listen, 0));
@@ -74,7 +76,13 @@
     button.hidden = false;
   });
   speed.addEventListener("change", () => { audio.playbackRate = Number(speed.value); });
-  const observer = new MutationObserver(stop);
+  // Navigation can reapply the preference while the first clip is loading.
+  const observer = new MutationObserver(() => {
+    const next = language();
+    if (next === playbackLanguage) return;
+    playbackLanguage = next;
+    stop();
+  });
   observer.observe(page, {attributes: true, attributeFilter: ["data-dialogue-language"]});
   observer.observe(root, {attributes: true, attributeFilter: ["data-activity-language"]});
   window.addEventListener("pagehide", stop);
