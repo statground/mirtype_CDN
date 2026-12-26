@@ -3064,7 +3064,7 @@
     "data/comics/catalog.json": {
       "bundle": "library",
       "bytes": 202472,
-      "sha256": "9bba943d897b259a00a1b1c4f69d3a9f63af9ef73d5b501cf0b578f781eb3ff0"
+      "sha256": "aca752fd6118a3cae4462a51c83b5a4bfe260d9abc0a66864b119caee0d079f6"
     },
     "data/library/01-russian.json": {
       "bytes": 336624,
@@ -6765,6 +6765,546 @@
       "bytes": 107408,
       "sha256": "48fb5e94e46c1d5772652b5512fc0d20b9ace167cc4d02837649ce9626fa3a00",
       "bundle": "comics-three-editions-7"
+    },
+    "assets/comics/53-en-07f0f2d496e9.webp": {
+      "bytes": 510470,
+      "sha256": "07f0f2d496e9a4a3ea79271ad349949cf5eb7252a8e6d0c3a5a4d7239706dd00",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/53-cover-en-f13c99c71d96.webp": {
+      "bytes": 92714,
+      "sha256": "f13c99c71d961cb3e0dca96fdf65211ce65c28db66d1c4c40be641b0e634c2a3",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/53-ru-6c2ded9581f9.webp": {
+      "bytes": 494842,
+      "sha256": "6c2ded9581f91e082224ae05e1f229c6d3c806adeea5b671cf85c96a8e1a30db",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/53-cover-a61b2980e934.webp": {
+      "bytes": 90394,
+      "sha256": "a61b2980e934532ee474adcbb507468908f062b15001c4a4b6664f81c26b1608",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/53-ko-f3699b97f295.webp": {
+      "bytes": 497504,
+      "sha256": "f3699b97f295a1c12b7692479e70a53728ede1a83726ddb93a55483008cc6aad",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/53-cover-ko-37896d8cf47d.webp": {
+      "bytes": 91282,
+      "sha256": "37896d8cf47df2b19451f372c7445d23b1c228415e8b989afcb6d38ea54f949d",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/54-en-859652144613.webp": {
+      "bytes": 517358,
+      "sha256": "85965214461338eb51e6e0c6e0ccd4de3682ccdd9be3123bc490ecc3de761af9",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/54-cover-en-4186bfd2f1a6.webp": {
+      "bytes": 90632,
+      "sha256": "4186bfd2f1a6f6f3c9fe08a00f85c316a40ad5c3dd3c7a9c8ef943bc73f8cc7a",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/54-ru-5f862c84e889.webp": {
+      "bytes": 520440,
+      "sha256": "5f862c84e88972de0f7cda9e3cf7bd859132f4cf9534781f924ebb32e33e8e2b",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/54-cover-f9bc17fe3515.webp": {
+      "bytes": 88488,
+      "sha256": "f9bc17fe35156f66618685ba6011ca4af32cccb195b669a8383476cb6888571c",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/54-ko-df1955df3265.webp": {
+      "bytes": 518706,
+      "sha256": "df1955df3265d2dca24ba3f2a05bb4e54705132b868c2a0967d9ad91c33c447f",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/54-cover-ko-e77620d07a7e.webp": {
+      "bytes": 88518,
+      "sha256": "e77620d07a7ea867a7bf600d6d3563b4d1c35da863b4ee11d7503c1ed3f5100d",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/74-en-af484807dabb.webp": {
+      "bytes": 507700,
+      "sha256": "af484807dabb7c82adf691cd50ee40589b47e27fb514b21abac7f5f915087b74",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/74-cover-en-75b4723cc5a3.webp": {
+      "bytes": 89272,
+      "sha256": "75b4723cc5a3106fdec2c8e570cb9b74d3a5a0466a49fcbc43e1a06851364c2a",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/74-ru-5d087f416157.webp": {
+      "bytes": 504340,
+      "sha256": "5d087f416157a5ba86d62d2d1c554b930b81edb034541095fb05f3a4d16021e2",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/74-cover-00637663a41f.webp": {
+      "bytes": 89564,
+      "sha256": "00637663a41f61ff1b9383b2aa51af7f35cca73b478028f6c333ae1afbbe0a0e",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/74-ko-bfdea3c30c16.webp": {
+      "bytes": 513358,
+      "sha256": "bfdea3c30c16958f84e6d963dda18a2b41739aa00e28f9d7bd6234627b1972b4",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/74-cover-ko-428f3e60007d.webp": {
+      "bytes": 91424,
+      "sha256": "428f3e60007d52f01a4d7f06280d26bcc931aa9ce58cbb8076b7326714ce63bb",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/83-en-96eaf55564ec.webp": {
+      "bytes": 524006,
+      "sha256": "96eaf55564ec672154d13714f35629270820547eed54618b699b9b1062d09b97",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/83-cover-en-704c1d45946a.webp": {
+      "bytes": 88954,
+      "sha256": "704c1d45946a3e347fcd53b318e36edfa0ce112fe0cc17afae743d0383f257ed",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/83-ru-59d3b6d46396.webp": {
+      "bytes": 523800,
+      "sha256": "59d3b6d463963ddf3c46da6ec6ead05df4aaaa3791b0c8353b46f652304c3a29",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/83-cover-dc129e2174d4.webp": {
+      "bytes": 87710,
+      "sha256": "dc129e2174d483de15c61b47f0b63400f31eac9b4f2e1a47173266a87489cee4",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/83-ko-d681cb38b3d0.webp": {
+      "bytes": 541174,
+      "sha256": "d681cb38b3d02f3024776a34e1ce72f90a32f03c7e830ce7317e430b458b0721",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/83-cover-ko-727a93365143.webp": {
+      "bytes": 86674,
+      "sha256": "727a9336514395056942ccb01807c602f4eb3dda22d587d036d3792d950044cc",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/84-en-5bfc0e058af5.webp": {
+      "bytes": 450916,
+      "sha256": "5bfc0e058af5c6beb8b17851af877bee5a2a271e63fc7f0f3aa6777b0d67981f",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/84-cover-en-0a7b08614289.webp": {
+      "bytes": 89360,
+      "sha256": "0a7b08614289df8dc4ecbb54a49ca1176fa753c3eeed278e1b85dc2ef3b265ab",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/84-ru-861f7f98b2c4.webp": {
+      "bytes": 455340,
+      "sha256": "861f7f98b2c4cc6335ef90eb8d8ee8547d0d8f4d26cf7b11f5bca3488dd7a25a",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/84-cover-1f0995e68d51.webp": {
+      "bytes": 89046,
+      "sha256": "1f0995e68d5140991a18b7507a1ce93fb5b89df0a21d288d657a87433fecd9bb",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/84-ko-1e4deee39d9c.webp": {
+      "bytes": 443522,
+      "sha256": "1e4deee39d9c5f4fde7186f9f9d1e3dc44ef5620f2391f7d1c57b2c7588557a4",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/84-cover-ko-2f97ed37fca6.webp": {
+      "bytes": 88530,
+      "sha256": "2f97ed37fca67863579e9aa30648876fcadfb5d57f62d7ffe3e0f43e8b168adc",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/86-en-75ee31f46648.webp": {
+      "bytes": 407044,
+      "sha256": "75ee31f466484ce6bb58d1fd15df0e3c0d6c7dbf02290169664d41062cd1f3a2",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/86-cover-en-b0222852c604.webp": {
+      "bytes": 90904,
+      "sha256": "b0222852c604650f58d7a5a0f8d53e4c182e754a79a7c80aeacb3acd76eb7cff",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/86-ru-c04f2b264dd8.webp": {
+      "bytes": 411940,
+      "sha256": "c04f2b264dd8f41348c461f5b491011cdb4769841f08c7ce708aaf86f86a9e58",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/86-cover-2a6c614e38d0.webp": {
+      "bytes": 88248,
+      "sha256": "2a6c614e38d07d67addf2888cb083ffa556337aa6e69aee2369284702b5ccbac",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/86-ko-e81b91d80e16.webp": {
+      "bytes": 414794,
+      "sha256": "e81b91d80e1676a17ce9824c5b308e9fd4cb93beb50660a59e8be59adc6834ae",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/86-cover-ko-c65332261d09.webp": {
+      "bytes": 90788,
+      "sha256": "c65332261d090f5429b39afe03326bff815e3396c09f48147f8f9a33d7249f35",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/89-en-191d5d37675f.webp": {
+      "bytes": 451204,
+      "sha256": "191d5d37675f6d67bfb1904749ed1cf369e33831e4642ed1980af647bb2cef8a",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/89-cover-en-5d4049c416e0.webp": {
+      "bytes": 86406,
+      "sha256": "5d4049c416e09894c4687fa60e0e1d4d2f522fd8c2f13a230e9687bda7bbb7bb",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/89-ru-a4685dcb4c76.webp": {
+      "bytes": 456740,
+      "sha256": "a4685dcb4c761d8499fcda0021d9fb4d0620c246aca1bc3e4ffd53f85c8590d3",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/89-cover-7ccbe325715b.webp": {
+      "bytes": 86598,
+      "sha256": "7ccbe325715b456ab39bb8394b16ee37c0fca43d859900de1369ab6f351278cc",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/89-ko-16c5a9678e52.webp": {
+      "bytes": 441970,
+      "sha256": "16c5a9678e523b41d555fe9f43792ecd3dc92b20e15e498eaade058eeade2a4f",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/89-cover-ko-c4b73dc57394.webp": {
+      "bytes": 86116,
+      "sha256": "c4b73dc57394dffb7f331f46036cc04879fd5533dd76be39f99cb6b6e448a0a8",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/90-en-7661118c0f75.webp": {
+      "bytes": 462800,
+      "sha256": "7661118c0f75f84e7326560ac0ab1943d13c839840e01f015e92ec9ba87758ac",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/90-cover-en-56a213ba39dd.webp": {
+      "bytes": 88612,
+      "sha256": "56a213ba39dd17d69e2cb7ef07ef0f9724fe4838fde802903301daceea69df22",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/90-ru-65f27a7d94f6.webp": {
+      "bytes": 447312,
+      "sha256": "65f27a7d94f6a6fcd9ab25ce0eac5e67de62ccfe5a224ff98cea9d7de4179e05",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/90-cover-a22cae6e1b40.webp": {
+      "bytes": 88436,
+      "sha256": "a22cae6e1b40ded4b4704be6949e41d35abd7627f28a3a397084f801b5420c86",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/90-ko-b45e2e225864.webp": {
+      "bytes": 451200,
+      "sha256": "b45e2e225864e6b50d9e9928a53fa21b8e1e0401cd589450867833c45a5123f3",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/90-cover-ko-7bfc89ebc927.webp": {
+      "bytes": 87218,
+      "sha256": "7bfc89ebc927a67c29e28879e46717917d5701822f33f3753f68be8ab90445db",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/91-en-46af2eeebad0.webp": {
+      "bytes": 489154,
+      "sha256": "46af2eeebad065a8db9b6a40dd8c7fde057f13ad55bd26dfd3445a8c27fbc515",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/91-cover-en-8499d8ba9e36.webp": {
+      "bytes": 91562,
+      "sha256": "8499d8ba9e365ddaf007d196acc1ffb6af34e821efa31d05c406c4658027f26f",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/91-ru-80e75cb334bd.webp": {
+      "bytes": 475966,
+      "sha256": "80e75cb334bd5f6a85a666d6ac87764fe5592078f2ebd151235af9a147406d2d",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/91-cover-527f724bdf34.webp": {
+      "bytes": 91054,
+      "sha256": "527f724bdf3461e2395d6741f59351818a6e08750f620347e03173fb8f700833",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/91-ko-3566f75043f9.webp": {
+      "bytes": 473824,
+      "sha256": "3566f75043f97dae4d9787253f84ae3133feb6f1e40522a33c94aca0ac785523",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/91-cover-ko-855b13d77552.webp": {
+      "bytes": 90962,
+      "sha256": "855b13d7755246f2149dcba2c27345287f8863189d4fb6589bdf00d55e9a67b6",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/92-en-e602fa419b73.webp": {
+      "bytes": 474764,
+      "sha256": "e602fa419b733ffee44807982c5d885dd57b8a3b2abdce641586ef5876cdcb3b",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/92-cover-en-1751fd93951f.webp": {
+      "bytes": 90554,
+      "sha256": "1751fd93951f48eb73544ff77354f9e49aad6e06cbda41ca7512c9e93edd0d39",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/92-ru-74c2c5235df8.webp": {
+      "bytes": 472022,
+      "sha256": "74c2c5235df8856a6effc684aefc19c8c91ed937e10f4fde33be999d22f63b42",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/92-cover-d7b4ee30dfb0.webp": {
+      "bytes": 89446,
+      "sha256": "d7b4ee30dfb07dd11b49d17b3d29ab6e11c0af996a04bc4b10f1d89c745b335c",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/92-ko-c813e488c51d.webp": {
+      "bytes": 467056,
+      "sha256": "c813e488c51dd5666cb95b6601d4c30d794a553db30b9ed864d8dfae63573793",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/92-cover-ko-a119c750c6f7.webp": {
+      "bytes": 91196,
+      "sha256": "a119c750c6f7abe4ec18d7db5b359bc8e2c64d0c6499f73920a4637cceec3e45",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/93-en-869f45f34402.webp": {
+      "bytes": 586944,
+      "sha256": "869f45f3440289458072d8f77cc8d934c819443f4f8c0858687df1afae560ff1",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/93-cover-en-d8cca602a857.webp": {
+      "bytes": 100672,
+      "sha256": "d8cca602a857693c4b8dba9dc0a005c7a2b68aeca23438a4ad4d51bc058a467c",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/93-ru-6415754ea4b5.webp": {
+      "bytes": 569962,
+      "sha256": "6415754ea4b5e748df681fa53aee5fbca7801f18aee084afa759086923b48c46",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/93-cover-d3ff78586201.webp": {
+      "bytes": 98624,
+      "sha256": "d3ff78586201a30602792746afbf05178b41ca8b350dee6af941b41d05165298",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/93-ko-95fee7d2b531.webp": {
+      "bytes": 586426,
+      "sha256": "95fee7d2b53156af434b3a9add90b8a721e067e2172ac3ab47b5401a1d9df79c",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/93-cover-ko-b28cd8fe8a10.webp": {
+      "bytes": 98830,
+      "sha256": "b28cd8fe8a10baec8d16c711d782e1007db298dd11c95e84a9f2bffbee1a5dc2",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/95-en-86c74352df8f.webp": {
+      "bytes": 470548,
+      "sha256": "86c74352df8f3c80a94a6672ef462de0370859e3b77056d614f580b6960f8fa1",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/95-cover-en-88aead284a01.webp": {
+      "bytes": 89428,
+      "sha256": "88aead284a018f215e5677a43c6d6d95511366214709bda1f7ae008af0ef7fb0",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/95-ru-b0d1db1158e2.webp": {
+      "bytes": 480370,
+      "sha256": "b0d1db1158e2e73cdff2a40158d2432fe28ea2674d476c4463638141a1f9e57c",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/95-cover-a0424792e731.webp": {
+      "bytes": 88928,
+      "sha256": "a0424792e7317d2c4fe6e831dc1555ebe89f5b88718cd1900894bb36d073f29d",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/95-ko-bad6dc3a439a.webp": {
+      "bytes": 457886,
+      "sha256": "bad6dc3a439a1350fc6b33a47b970f72765109286826914d12ca19deeae69ba9",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/95-cover-ko-9c6b74408fdd.webp": {
+      "bytes": 86338,
+      "sha256": "9c6b74408fdd0176220fa1bc61a38435a3a4299757fe58928c8e9eb5f2b01a28",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/99-en-1e33de3a3fbb.webp": {
+      "bytes": 544938,
+      "sha256": "1e33de3a3fbb1750973aff1fe20d7797f3bc069b9affed26ee02f33d333a8dca",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/99-cover-en-7ccbe5a4359b.webp": {
+      "bytes": 97766,
+      "sha256": "7ccbe5a4359b431f15e4bd9ccfd49784c89f11d1eb669c969b70022c650f710f",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/99-ru-6b8f05b1c0f1.webp": {
+      "bytes": 543040,
+      "sha256": "6b8f05b1c0f1bf559883e7be339463e6006ea492433e4fd0c1fb1841f36a130c",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/99-cover-1b0b3ac197a2.webp": {
+      "bytes": 97662,
+      "sha256": "1b0b3ac197a282fca4a57ee936d09fbb6dd0c4e80a45386e968682992a8a3ae8",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/99-ko-6161f1c757d0.webp": {
+      "bytes": 549352,
+      "sha256": "6161f1c757d08b542cab9773c88bc4deeb3d822345cbc8fbf92dbe5dd91da227",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/99-cover-ko-c150436dd6df.webp": {
+      "bytes": 97142,
+      "sha256": "c150436dd6dfe8da5d5d80c1b431d111fe711d91aec4a342050d79554412fcea",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/100-en-db0fcaef2a2f.webp": {
+      "bytes": 493710,
+      "sha256": "db0fcaef2a2f8f59caa7d103c4912de8d0d0fdf25460538d999627786ef6dc44",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/100-cover-en-b10d6aa9ed12.webp": {
+      "bytes": 93774,
+      "sha256": "b10d6aa9ed12a7775609743cd6a6a2ca69f32c3ff2e1e238a2127c6c82a740cb",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/100-ru-371bd33efac5.webp": {
+      "bytes": 499022,
+      "sha256": "371bd33efac5702da06a117581f0cadeb21ab7fb987edbd631036129300549c9",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/100-cover-b0085739fa1d.webp": {
+      "bytes": 91940,
+      "sha256": "b0085739fa1d94203e5f79dc9c324f0a85ed7806561fba6dee1f4245f43218b6",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/100-ko-53720276a0df.webp": {
+      "bytes": 498472,
+      "sha256": "53720276a0df1d6cefc3b00a12334f2dc4f3246e4d03434ce65074cf5640bd1a",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/100-cover-ko-35858c9bd428.webp": {
+      "bytes": 93224,
+      "sha256": "35858c9bd428f74373614f6c799d4f82998b0f57a63c5e4f5cc08fdaed609228",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/102-en-7bd2eacd115f.webp": {
+      "bytes": 475342,
+      "sha256": "7bd2eacd115f4cd7a731a71b64a0c40a48823b97a84c1d47782b2b055fa6ae17",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/102-cover-en-3dd344f5c932.webp": {
+      "bytes": 92062,
+      "sha256": "3dd344f5c932e6f08d01a16befd8f454e3d7331ae58e8e4cc5158b9442c82b1f",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/102-ru-f2a1088ac847.webp": {
+      "bytes": 473754,
+      "sha256": "f2a1088ac8475d3550f36c4f7c01702cc83841eb88c33fe07f4f8eb9e1c77972",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/102-cover-aeb3ac39b130.webp": {
+      "bytes": 92242,
+      "sha256": "aeb3ac39b130665a739bc8a49131b1271b0243f65ed62815246c00d9d58a3d91",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/102-ko-899676b861c4.webp": {
+      "bytes": 470990,
+      "sha256": "899676b861c4bc565d35ac4b34466f4d531b88024b4b9b31093912d48ac26d3e",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/102-cover-ko-1d86a9c61349.webp": {
+      "bytes": 92610,
+      "sha256": "1d86a9c6134919dd5ce06c5517b8a6465942c939df9c4ea89a68e61cb07e981e",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/110-en-ec25c17e44d1.webp": {
+      "bytes": 497690,
+      "sha256": "ec25c17e44d1af262069405363dbf833fcffc214b0ab5044699592abf95a71c8",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/110-cover-en-0c5506cc154a.webp": {
+      "bytes": 93580,
+      "sha256": "0c5506cc154af256bee9bfa9b376a5710694e9fe59067b436e0e263e4fa7d78b",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/110-ru-64a66a586b21.webp": {
+      "bytes": 504812,
+      "sha256": "64a66a586b21364feba8d3f931b7042e7c8e5c483c07f6bf4622e1e4cf61a9db",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/110-cover-b4d0d0ba3f05.webp": {
+      "bytes": 92142,
+      "sha256": "b4d0d0ba3f05ad7c46f1751395e3e56a209a930bc6eb91d559a756817a3a90b4",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/110-ko-e58d4db34bbb.webp": {
+      "bytes": 512694,
+      "sha256": "e58d4db34bbb44faebb8a7c42883601929f8437a502fedbe6b6e8c5c605cb06d",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/110-cover-ko-11ead8a136aa.webp": {
+      "bytes": 93696,
+      "sha256": "11ead8a136aa98454d7c0726cb9182f52ee859da4099767693e9f48c0af58511",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/114-en-ebe60e92e58a.webp": {
+      "bytes": 539620,
+      "sha256": "ebe60e92e58aa3b5c6f4facabca1e131e4653160e31b8565eba58ab285ee0c7e",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/114-cover-en-86936922f231.webp": {
+      "bytes": 98724,
+      "sha256": "86936922f2314f6f9eaf70757c9250d64b1da20f74b70d7876c24be5782b0752",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/114-ru-3f074169ad8c.webp": {
+      "bytes": 539034,
+      "sha256": "3f074169ad8cbd9414b0ffdcf070f1ebed81e0470a299e66b0c65e58e63bc8ef",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/114-cover-8e7eb1314e8b.webp": {
+      "bytes": 95908,
+      "sha256": "8e7eb1314e8b42df485b724a085c709684ace4599f15d1e1b11eb3f01ab671cc",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/114-ko-1d4dbd468989.webp": {
+      "bytes": 516382,
+      "sha256": "1d4dbd46898958448dbc913a442f8a07143c3b8c0ab0443fc63055be9922595f",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/114-cover-ko-50be3d023350.webp": {
+      "bytes": 95740,
+      "sha256": "50be3d023350f5b07f7db4c6376733257fd621370deab99b38a5d42fabed84a9",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/121-en-89f97e447de3.webp": {
+      "bytes": 435134,
+      "sha256": "89f97e447de3d49336fb8ef018d7b06d857816cf8cac0de9b140198461a3e371",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/121-cover-en-32547cd47977.webp": {
+      "bytes": 83386,
+      "sha256": "32547cd479776c6560b5e7d84d3d5cc1a217363d2bfc3444988fc96f99bf0d21",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/121-ru-dfac8da55b76.webp": {
+      "bytes": 438564,
+      "sha256": "dfac8da55b7634013450986b1efeafc1e5c53b415d6a229d48baf31529e3453e",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/121-cover-882670718060.webp": {
+      "bytes": 84032,
+      "sha256": "882670718060cd6fcad14606a03a4ee3a77ea23498e4b89b22a6703609af3194",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/121-ko-f3f20a5e8123.webp": {
+      "bytes": 447556,
+      "sha256": "f3f20a5e8123e6505272e2ccc9f41578ebb915b5c480b5c96b893865dee9e47b",
+      "bundle": "comics-three-editions-8"
+    },
+    "assets/comics/121-cover-ko-5e943227aac9.webp": {
+      "bytes": 85652,
+      "sha256": "5e943227aac94b6bff262d102900dcbd7eda4424622f4ac9a6d405717135d5a1",
+      "bundle": "comics-three-editions-8"
     }
   },
   "credits": {
@@ -6792,6 +7332,7 @@
     "comics-three-editions-4": "093a45cbbf3f89c9c0a993283ba4f57cfbb6989a",
     "comics-three-editions-5": "c3674e9dd3a7a0e1d03edaa1182aaf513854b6e2",
     "comics-three-editions-6": "872fa342d593084ebecb8dc46de80b2d7797dfc2",
-    "comics-three-editions-7": "9b7e17ffbdb7a6208d21c6021a31576effcaf8b0"
+    "comics-three-editions-7": "9b7e17ffbdb7a6208d21c6021a31576effcaf8b0",
+    "comics-three-editions-8": "137e5c41e455f76773569c9ac06c48fc99f31681"
   }
 }
