@@ -137,8 +137,9 @@
   border: 1px solid var(--catalog-border);
   border-radius: 12px;
   background: var(--catalog-paper);
-  font-size: 1.6rem;
 }
+
+.books-catalog-title-flag .books-catalog-flag { width: 26px; height: 19px; }
 
 .books-filter-design .books-hero .books-catalog-count-line,
 .books-catalog-count-line {
@@ -233,6 +234,7 @@
     gap: 3px;
   }
   [data-books-shell] .book-filter-chip .books-catalog-count { font-size: .69rem; }
+  .books-catalog-language-grid .books-catalog-flag { width: 17px; height: 13px; }
   [data-books-shell] .books-catalog-toggle { min-height: 44px; }
   .books-catalog-options--year .books-catalog-count { min-width: 3ch; }
   .books-catalog-row { grid-template-columns: minmax(0, 1fr); gap: 4px; }
@@ -240,7 +242,7 @@
   .books-catalog-row-head h3 { margin: 0; }
   .books-filter-design .books-hero { grid-template-columns: minmax(0, 1fr); gap: 8px; margin-block: 10px 7px; }
   .books-filter-design .books-hero .books-search { width: 100%; }
-  .books-catalog-title-flag { width: 42px; height: 43px; font-size: 1.3rem; }
+  .books-catalog-title-flag { width: 42px; height: 43px; }
   .books-catalog-remove, .books-catalog-reset { min-height: 44px; }
   [data-books-criteria].has-criteria { position: sticky; top: 0; }
   :root:has([data-books-criteria].has-criteria) { scroll-padding-top: 8.5rem; }

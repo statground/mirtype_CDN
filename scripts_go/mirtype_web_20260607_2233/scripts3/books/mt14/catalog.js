@@ -8,6 +8,8 @@
   var defaultTitle = shell.querySelector("[data-books-intro-default]");
   var listTitle = shell.querySelector("[data-books-list-title]");
   var nativeLanguages = shell.querySelector("[data-books-native-languages]");
+  var flagData = shell.querySelector("[data-books-language-flags]");
+  var flagURLs = flagData ? JSON.parse(flagData.textContent) : {};
   var mobile = matchMedia("(max-width: 760px)");
   var expanded = { language: false, purpose: false, year: false, older: false };
   var root = document.querySelector("[data-books-root]");
@@ -35,10 +37,10 @@
     "pronunciation", "beginner", "business", "teaching", "culture", "general"];
   var languageCodes = ["all", "en", "ko", "ja", "zh", "ru", "es", "fr", "de", "it", "pt", "vi", "th", "ar", "hi", "id", "la", "multi", "other"];
   var nativeLabels = {
-    en: ["🇺🇸", "English"], ko: ["🇰🇷", "한국어"], ja: ["🇯🇵", "日本語"], zh: ["🇨🇳", "中文"],
-    ru: ["🇷🇺", "Русский"], es: ["🇪🇸", "Español"], fr: ["🇫🇷", "Français"], de: ["🇩🇪", "Deutsch"],
-    it: ["🇮🇹", "Italiano"], pt: ["🇵🇹", "Português"], vi: ["🇻🇳", "Tiếng Việt"], th: ["🇹🇭", "ไทย"],
-    ar: ["🇸🇦", "العربية"], hi: ["🇮🇳", "हिन्दी"], id: ["🇮🇩", "Bahasa Indonesia"], la: ["🇻🇦", "Latina"]
+    en: "English", ko: "한국어", ja: "日本語", zh: "中文",
+    ru: "Русский", es: "Español", fr: "Français", de: "Deutsch",
+    it: "Italiano", pt: "Português", vi: "Tiếng Việt", th: "ไทย",
+    ar: "العربية", hi: "हिन्दी", id: "Bahasa Indonesia", la: "Latina"
   };
 
   var locales = {
@@ -603,7 +605,19 @@
     return section;
   }
 
-  function catalogChip(id, label, path, selected, amount, unverified, native) {
+  function catalogFlag(languageCode) {
+    var src = flagURLs[languageCode];
+    if (!src) return null;
+    var flag = el("img", "collection-language-flag books-catalog-flag");
+    flag.alt = "";
+    flag.width = 20;
+    flag.height = 15;
+    flag.decoding = "async";
+    flag.src = src;
+    return flag;
+  }
+
+  function catalogChip(id, label, path, selected, amount, unverified, languageCode) {
     var locked = !selected && amount === 0;
     var chip = locked ? el("button", "book-filter-chip") : link("book-filter-chip", path, "");
     chip.id = "books-chip-" + id;
@@ -613,13 +627,10 @@
     }
     chip.classList.toggle("is-active", selected);
     if (selected) chip.setAttribute("aria-current", "true");
-    if (native) {
-      var flag = el("span", "books-catalog-flag", native.flag);
-      flag.setAttribute("aria-hidden", "true");
-      chip.appendChild(flag);
-    }
+    var flag = catalogFlag(languageCode);
+    if (flag) chip.appendChild(flag);
     var caption = el("bdi", "books-catalog-label", label);
-    if (native) caption.lang = native.code;
+    if (nativeLabels[languageCode]) caption.lang = languageCode;
     chip.appendChild(caption);
     if (unverified || typeof amount === "number") {
       var count = el("small", "books-catalog-count", unverified ? "—" : formatCount(amount));
@@ -658,11 +669,9 @@
     grid.id = "books-catalog-language-grid";
     var limit = mobile.matches ? 6 : 13;
     languageCodes.forEach(function (code, index) {
-      var native = nativeLabels[code];
       var path = buildPath(copyState({ language: code, page: 1 }));
-      var chip = catalogChip("language-" + code, native ? native[1] : languageName(code),
-        path, state.mode === "list" && code === state.language, undefined, false,
-        native ? { flag: native[0], code: code } : null);
+      var chip = catalogChip("language-" + code, nativeLabels[code] || languageName(code), path,
+        state.mode === "list" && code === state.language, undefined, false, code);
       chip.hidden = index >= limit && !expanded.language;
       grid.appendChild(chip);
     });
@@ -738,11 +747,11 @@
     if (state.mode !== "detail") languagesSlot.appendChild(renderLanguageChooser());
     if (!list) return;
     clear(listTitle);
-    var native = nativeLabels[state.language];
-    if (native) {
-      var flag = el("span", "books-catalog-title-flag", native[0]);
-      flag.setAttribute("aria-hidden", "true");
-      listTitle.appendChild(flag);
+    var flag = catalogFlag(state.language);
+    if (flag) {
+      var badge = el("span", "books-catalog-title-flag");
+      badge.appendChild(flag);
+      listTitle.appendChild(badge);
     }
     var title = el("div", "");
     title.appendChild(el("h1", "", copy().listTitle.replace("{language}", languageName(state.language, copy().genericLanguage))));
