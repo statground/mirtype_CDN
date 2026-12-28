@@ -330,6 +330,7 @@
       chartReady = true;
       draw(activeMode);
     } else if (attempt < 40) {
+      if (attempt === 0) draw(activeMode);
       window.setTimeout(() => waitForChart(attempt + 1), 75);
     }
   }
@@ -341,12 +342,11 @@
     document.querySelectorAll(TAB_SELECTOR).forEach((button) => {
       button.addEventListener("click", () => draw(button.getAttribute("data-admin-chart-tab") || "daily"));
     });
-    waitForChart(0);
     if (isReady(dashboardData)) {
       updateMetrics(dashboardData);
       setStatus("hidden", "");
-      draw(activeMode);
     }
+    waitForChart(0);
     fetchDashboard();
   }
 
