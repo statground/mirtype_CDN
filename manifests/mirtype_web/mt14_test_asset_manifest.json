@@ -2,15 +2,15 @@
   "schema": "statground.cdn.asset-manifest.v1",
   "schema_version": 1,
   "source_repository": "statground/mirtype_CDN",
-  "source_commit": "f4a79802079d2f4d44b95d5a02910ba507986417",
+  "source_commit": "f8a6a7379e005d04522e9cfa7ba38aae00f2cf20",
   "assets": [
     {
       "logical_path": "scripts_go/mirtype_web_20260607_2233/scripts3/books/mt14/catalog.css",
       "source_path": "scripts_go/mirtype_web_20260607_2233/scripts3/books/mt14/catalog.css",
-      "source_commit": "f4a79802079d2f4d44b95d5a02910ba507986417",
-      "sha256": "216b18d6384a77630c329ed84f8029d5e6a7bba871797ed1eff4ba6ba9670d59",
-      "integrity": "sha256-IWsY1jhKd2MMMp7YT4Ap1eanu6hxeX7R7/S6a6lnDVk=",
-      "bytes": 7515,
+      "source_commit": "f8a6a7379e005d04522e9cfa7ba38aae00f2cf20",
+      "sha256": "57a2f18fc8b5bea6ab8495dcaca63587c306048ae61c71fc2c5c05f88451f177",
+      "integrity": "sha256-V6Lxj8i1vqarhJXcrKY1h8MGBIrmHHH8LFwF+IRR8Xc=",
+      "bytes": 11406,
       "mime_type": "text/css",
       "order": 0,
       "fault_domain": "book_catalog_test",
@@ -22,10 +22,10 @@
     {
       "logical_path": "scripts_go/mirtype_web_20260607_2233/scripts3/books/mt14/catalog.js",
       "source_path": "scripts_go/mirtype_web_20260607_2233/scripts3/books/mt14/catalog.js",
-      "source_commit": "f4a79802079d2f4d44b95d5a02910ba507986417",
-      "sha256": "7fe5175b95c86d0b5b9324083906d709d576c83d986bae1ce7449ffda7bbed36",
-      "integrity": "sha256-f+UXW5XIbQtbkyQIOQbXCdV2yD2Ya64c50Sf/ae77TY=",
-      "bytes": 48004,
+      "source_commit": "f8a6a7379e005d04522e9cfa7ba38aae00f2cf20",
+      "sha256": "223f2c74d55cfd8a62c3dc9ea98ec40479505425e619b65553dd1d8cbe10a4a0",
+      "integrity": "sha256-Ij8sdNVc/Ypiw9yeqY7EBHlQVCXmGbZVU90djL4QpKA=",
+      "bytes": 52442,
       "mime_type": "application/javascript",
       "order": 1,
       "fault_domain": "book_catalog_test",
@@ -36,5 +36,5 @@
     }
   ],
   "asset_count": 2,
-  "total_bytes": 55519
+  "total_bytes": 63848
 }
