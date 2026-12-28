@@ -1,0 +1,40 @@
+{
+  "schema": "statground.cdn.asset-manifest.v1",
+  "schema_version": 1,
+  "source_repository": "statground/mirtype_CDN",
+  "source_commit": "9e1a4ad1b7f6a545825977afa88025f2f19e5b75",
+  "assets": [
+    {
+      "logical_path": "scripts_go/mirtype_web_20260607_2233/scripts3/books/mt14/catalog.css",
+      "source_path": "scripts_go/mirtype_web_20260607_2233/scripts3/books/mt14/catalog.css",
+      "source_commit": "9e1a4ad1b7f6a545825977afa88025f2f19e5b75",
+      "sha256": "cd0d477e6c8915444a6466ed62781faaf6896a439925acce6db00c231fc4ad36",
+      "integrity": "sha256-zQ1HfmyJFURKZGbtYngfqvaJakOZJazObbAMIx/ErTY=",
+      "bytes": 7395,
+      "mime_type": "text/css",
+      "order": 0,
+      "fault_domain": "book_catalog_test",
+      "consuming_routes": [
+        "/books/"
+      ],
+      "dependencies": []
+    },
+    {
+      "logical_path": "scripts_go/mirtype_web_20260607_2233/scripts3/books/mt14/catalog.js",
+      "source_path": "scripts_go/mirtype_web_20260607_2233/scripts3/books/mt14/catalog.js",
+      "source_commit": "9e1a4ad1b7f6a545825977afa88025f2f19e5b75",
+      "sha256": "dce3db5ba8c13c377a20431884d6c1ac865e0d2bc52f72706245e8e516c1cce2",
+      "integrity": "sha256-3OPbW6jBPDd6IEMYhNbBrIZeDSvFL3JwYkXo5RbBzOI=",
+      "bytes": 47961,
+      "mime_type": "application/javascript",
+      "order": 1,
+      "fault_domain": "book_catalog_test",
+      "consuming_routes": [
+        "/books/"
+      ],
+      "dependencies": []
+    }
+  ],
+  "asset_count": 2,
+  "total_bytes": 55356
+}
