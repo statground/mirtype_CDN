@@ -511,3 +511,31 @@
     align-self: start;
   }
 }
+
+.mirtype-admin-review:not(:has(.mirtype-admin-context)) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.mirtype-admin-context .study-section {
+  margin-block: 0;
+}
+
+[data-mirtype-layout="read"] .dialogue-lines dd:has(:target) {
+  background: var(--mt-design-tint);
+  border-radius: 10px;
+}
+
+[data-mirtype-layout="read"] .dialogue-listen {
+  color: var(--mt-design-teal);
+}
+
+[data-mirtype-layout="catalog"] .lectures-page .books-filter-panel {
+  border-color: var(--mt-design-line);
+  border-radius: var(--mt-design-radius);
+}
+
+[data-mirtype-layout="catalog"] .lectures-page .books-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
