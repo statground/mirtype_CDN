@@ -11,7 +11,7 @@
   var flagData = shell.querySelector("[data-books-language-flags]");
   var flagURLs = flagData ? JSON.parse(flagData.textContent) : {};
   var mobile = matchMedia("(max-width: 760px)");
-  var expanded = { language: false, purpose: false, year: false, older: false };
+  var expanded = { language: false, purpose: false };
   var root = document.querySelector("[data-books-root]");
   var status = document.querySelector("[data-books-status]");
   var form = document.querySelector("[data-books-search-form]");
@@ -64,8 +64,9 @@
       empty: "조건에 맞는 교재를 아직 찾지 못했습니다.",
       textbookLanguage: "교재 언어 필터", languageTotal: "언어 전체", resultCount: "결과", filteredCount: "선택 조건",
       calculating: "조회 중", unknownCount: "집계 미확인", unknownYear: "연도 미상",
-      languageToggle: ["언어 더보기", "언어 접기"], purposeToggle: ["목적 더보기", "목적 접기"], yearToggle: ["연도 더보기", "연도 접기"],
-      olderToggle: ["이전 연도·미상", "이전 연도 접기"], applied: "적용 조건", remove: "해제",
+      languageToggle: ["언어 더보기", "언어 접기"], purposeToggle: ["목적 더보기", "목적 접기"],
+      yearFrom: "시작 연도", yearTo: "끝 연도", applyYear: "적용", invalidYearRange: "시작 연도와 끝 연도를 올바른 순서로 입력해 주세요.",
+      applied: "적용 조건", remove: "해제",
       stale: "이전 확인", retry: "다시 시도", blockedChip: "선택 불가", unsupported: "지원하지 않는 교재 언어입니다.",
       reset: "필터 초기화", resultHeading: "교재 목록", filtersAria: "교재 필터",
       purpose: "목적",
@@ -75,7 +76,7 @@
       paginationAria: "교재 목록 페이지",
       previous: "이전",
       next: "다음",
-      back: "교재 목록",
+      back: "교재 목록으로",
       coverFallback: "Book",
       sourceFallback: "도서 정보",
       detailFallback: "언어 학습 교재",
@@ -111,8 +112,9 @@
       empty: "No books match these filters yet.",
       textbookLanguage: "Textbook language", languageTotal: "Language total", resultCount: "Results", filteredCount: "Filtered results",
       calculating: "Loading", unknownCount: "Count unavailable", unknownYear: "Unknown year",
-      languageToggle: ["More languages", "Fewer languages"], purposeToggle: ["More purposes", "Fewer purposes"], yearToggle: ["More years", "Fewer years"],
-      olderToggle: ["Earlier / unknown", "Hide earlier years"], applied: "Applied filters", remove: "Remove",
+      languageToggle: ["More languages", "Fewer languages"], purposeToggle: ["More purposes", "Fewer purposes"],
+      yearFrom: "Start year", yearTo: "End year", applyYear: "Apply", invalidYearRange: "Enter a valid start and end year in order.",
+      applied: "Applied filters", remove: "Remove",
       stale: "Previously verified", retry: "Try again", blockedChip: "Unavailable", unsupported: "This textbook language is unsupported.",
       reset: "Clear filters", resultHeading: "Textbook results", filtersAria: "Book filters",
       purpose: "Purpose",
@@ -122,7 +124,7 @@
       paginationAria: "Book list pages",
       previous: "Previous",
       next: "Next",
-      back: "Book List",
+      back: "Back to textbooks",
       coverFallback: "Book",
       sourceFallback: "Book information",
       detailFallback: "Language Learning Book",
@@ -158,8 +160,9 @@
       empty: "Пока нет книг под выбранные фильтры.",
       textbookLanguage: "Язык учебников", languageTotal: "Всего на языке", resultCount: "Результаты", filteredCount: "По условиям",
       calculating: "Загрузка", unknownCount: "Количество неизвестно", unknownYear: "Год неизвестен",
-      languageToggle: ["Ещё языки", "Свернуть языки"], purposeToggle: ["Ещё цели", "Свернуть цели"], yearToggle: ["Ещё годы", "Свернуть годы"],
-      olderToggle: ["Ранние / неизвестные", "Свернуть ранние годы"], applied: "Выбранные условия", remove: "Снять",
+      languageToggle: ["Ещё языки", "Свернуть языки"], purposeToggle: ["Ещё цели", "Свернуть цели"],
+      yearFrom: "Начальный год", yearTo: "Конечный год", applyYear: "Применить", invalidYearRange: "Введите начальный и конечный год по порядку.",
+      applied: "Выбранные условия", remove: "Снять",
       stale: "Проверено ранее", retry: "Повторить", blockedChip: "Недоступно", unsupported: "Этот язык учебников не поддерживается.",
       reset: "Сбросить фильтры", resultHeading: "Список учебников", filtersAria: "Фильтры книг",
       purpose: "Цель",
@@ -169,7 +172,7 @@
       paginationAria: "Страницы списка книг",
       previous: "Назад",
       next: "Далее",
-      back: "Список книг",
+      back: "К списку учебников",
       coverFallback: "Book",
       sourceFallback: "Информация о книге",
       detailFallback: "Книга для изучения языка",
@@ -297,6 +300,7 @@
 
   function localizedYear(value) {
     if (value === "unknown") return copy().unknownYear;
+    value = value.replace("-", "–");
     return currentUILanguage() === "ko" ? value + "년" : value;
   }
 
@@ -792,62 +796,175 @@
   function renderFilters(books) {
     var panel = el("section", "books-filter-panel books-catalog-filter");
     panel.setAttribute("aria-label", copy().filtersAria);
-    var currentYear = new Date().getUTCFullYear();
-    var recentYears = Array.from({ length: 12 }, function (_, i) { return String(currentYear - i); });
     panel.appendChild(renderFilterRow("purpose", copy().purpose, ["", ...purposeCodes], books.PurposeFilters, Array.isArray(books.PurposeFilters), 4));
-    panel.appendChild(renderFilterRow("year", copy().year, ["", ...recentYears], books.YearFilters, books.YearCountsKnown === true, 6, currentYear));
+    panel.appendChild(renderYearFilter(books));
     panel.appendChild(renderFilterRow("sort", copy().sort, ["featured", "recent", "title"]));
     return panel;
   }
 
-  function renderFilterRow(axis, label, codes, filters, complete, limit, currentYear) {
+  function filterRow(label) {
     var row = el("div", "books-catalog-row");
     var head = el("div", "books-catalog-row-head");
     head.appendChild(el("h3", "", label));
     var body = el("div", "books-catalog-row-body");
+    row.append(head, body);
+    return { row: row, head: head, body: body };
+  }
+
+  function renderFilterRow(axis, label, codes, filters, complete, limit) {
+    var layout = filterRow(label);
     var grid = el("div", "books-catalog-options books-catalog-options--" + axis);
     grid.id = "books-axis-" + axis;
     if (mobile.matches && limit) {
-      head.appendChild(disclosure(axis, grid.id, axis === "purpose" ? copy().purposeToggle : copy().yearToggle));
+      layout.head.appendChild(disclosure(axis, grid.id, copy().purposeToggle));
     }
-    row.appendChild(head);
-    row.appendChild(body);
-    body.appendChild(grid);
+    layout.body.appendChild(grid);
     var observed = new Map((filters || []).map(function (filter) { return [filter.Code, filter.Count]; }));
-    var addChip = function (code, target) {
+    codes.forEach(function (code, index) {
       var changes = { page: 1 };
       changes[axis] = code;
-      var name = axis === "sort" ? sortName(code) :
-        !code ? copy().all : axis === "purpose" ? purposeName(code) : localizedYear(code);
+      var name = axis === "sort" ? sortName(code) : code ? purposeName(code) : copy().all;
       var counted = Boolean(code && axis !== "sort");
-      var available = counted && (observed.has(code) || complete && code !== "0000");
-      target.appendChild(catalogChip(axis + "-" + (code || "all"), name, buildPath(copyState(changes)),
-        state[axis] === code, available ? observed.get(code) || 0 : undefined, counted && !available));
-      return target.lastChild;
-    };
-    codes.forEach(function (code, index) {
-      var chip = addChip(code, grid);
+      var available = counted && (observed.has(code) || complete);
+      var chip = catalogChip(axis + "-" + (code || "all"), name, buildPath(copyState(changes)),
+        state[axis] === code, available ? observed.get(code) || 0 : undefined, counted && !available);
       chip.hidden = mobile.matches && limit > 0 && index >= limit && !expanded[axis];
+      grid.appendChild(chip);
     });
-    if (axis === "year") {
-      var older = el("div", "books-catalog-options books-catalog-options--year");
-      older.id = "books-older-year-options";
-      older.hidden = !expanded.older;
-      body.appendChild(disclosure("older", older.id, copy().olderToggle));
-      body.appendChild(older);
-      if (expanded.older) {
-        var olderYears = Array.from({ length: Math.max(0, currentYear - 1911) }, function (_, i) {
-          return String(currentYear - 12 - i);
-        });
-        observed.forEach(function (_, code) {
-          if (/^\d{4}$/.test(code) && !codes.includes(code) && !olderYears.includes(code)) olderYears.push(code);
-        });
-        if (/^\d{4}$/.test(state.year) && !codes.includes(state.year) && !olderYears.includes(state.year)) olderYears.push(state.year);
-        olderYears.sort(function (a, b) { return Number(b) - Number(a); });
-        olderYears.concat("unknown").forEach(function (code) { addChip(code, older); });
+    return layout.row;
+  }
+
+  function renderYearFilter(books) {
+    var layout = filterRow(copy().year);
+    layout.head.firstElementChild.id = "books-year-heading";
+    var group = el("form", "books-year-filter");
+    group.noValidate = true;
+    group.setAttribute("aria-labelledby", "books-year-heading");
+
+    var filters = books.YearFilters || [];
+    var years = filters.map(function (filter) { return Number(filter.Code); })
+      .filter(function (value) { return Number.isInteger(value) && value > 0; });
+    var now = new Date().getUTCFullYear();
+    var min = years.length ? Math.min(...years) : now - 11;
+    var max = years.length ? Math.max(...years) : now;
+    var selected = /^(\d{4})(?:-(\d{4}))?$/.exec(state.year);
+    var low = selected && Number(selected[1]) || min;
+    var high = selected && Number(selected[2] || selected[1]) || max;
+
+    var timeline = el("div", "books-year-timeline");
+    var slider = el("div", "books-year-slider");
+    var lower = el("input", "books-year-range");
+    var upper = el("input", "books-year-range");
+    [lower, upper].forEach(function (input, index) {
+      input.type = "range";
+      input.id = index ? "books-year-to-slider" : "books-year-from-slider";
+      input.setAttribute("aria-label", index ? copy().yearTo : copy().yearFrom);
+    });
+    slider.append(lower, upper);
+    var endpoints = el("div", "books-year-endpoints");
+    var left = el("span", "");
+    var right = el("span", "");
+    endpoints.setAttribute("aria-hidden", "true");
+    endpoints.append(left, right);
+    timeline.append(slider, endpoints);
+
+    var fields = el("div", "books-year-fields");
+    var numbers = [copy().yearFrom, copy().yearTo].map(function (name, index) {
+      var field = el("label", "books-year-field", name);
+      var number = el("input", "");
+      number.type = "number";
+      number.min = "1";
+      number.max = "9999";
+      number.step = "1";
+      number.inputMode = "numeric";
+      number.id = index ? "books-year-to" : "books-year-from";
+      field.appendChild(number);
+      fields.appendChild(field);
+      return number;
+    });
+    var apply = el("button", "books-year-apply", copy().applyYear);
+    apply.id = "books-year-apply";
+    apply.type = "submit";
+    fields.appendChild(apply);
+    var error = el("p", "books-year-error");
+    error.setAttribute("role", "status");
+    error.id = "books-year-error";
+    numbers.forEach(function (input) { input.setAttribute("aria-describedby", error.id); });
+
+    function updateSlider() {
+      var leftEnd = Math.min(min, low);
+      var rightEnd = Math.max(max, high);
+      if (leftEnd === rightEnd) {
+        if (leftEnd > 1) leftEnd--;
+        else rightEnd++;
       }
+      [lower, upper].forEach(function (input) {
+        input.min = leftEnd;
+        input.max = rightEnd;
+      });
+      lower.value = low;
+      upper.value = high;
+      lower.style.zIndex = low === rightEnd ? "2" : "";
+      slider.style.setProperty("--year-from", (low - leftEnd) / (rightEnd - leftEnd) * 100 + "%");
+      slider.style.setProperty("--year-to", (high - leftEnd) / (rightEnd - leftEnd) * 100 + "%");
+      left.textContent = leftEnd;
+      right.textContent = rightEnd;
     }
-    return row;
+
+    function updateNumbers() {
+      numbers[0].value = low;
+      numbers[1].value = high;
+      numbers.forEach(function (input) { input.removeAttribute("aria-invalid"); });
+      error.textContent = "";
+    }
+
+    function readNumbers() {
+      var from = numbers[0].valueAsNumber;
+      var to = numbers[1].valueAsNumber;
+      if (!Number.isInteger(from) || !Number.isInteger(to) || from < 1 || to > 9999 || from > to) return false;
+      low = from;
+      high = to;
+      updateSlider();
+      numbers.forEach(function (input) { input.removeAttribute("aria-invalid"); });
+      error.textContent = "";
+      return true;
+    }
+
+    lower.addEventListener("input", function () {
+      low = Math.min(lower.valueAsNumber, high);
+      updateSlider();
+      updateNumbers();
+    });
+    upper.addEventListener("input", function () {
+      high = Math.max(upper.valueAsNumber, low);
+      updateSlider();
+      updateNumbers();
+    });
+    numbers.forEach(function (input) { input.addEventListener("input", readNumbers); });
+    group.addEventListener("submit", function (event) {
+      event.preventDefault();
+      if (!readNumbers()) {
+        error.textContent = copy().invalidYearRange;
+        numbers.forEach(function (input) { input.setAttribute("aria-invalid", "true"); });
+        return;
+      }
+      var year = String(low).padStart(4, "0");
+      if (low !== high) year += "-" + String(high).padStart(4, "0");
+      navigate(buildPath(copyState({ year: year, page: 1 })), apply.id);
+    });
+    updateSlider();
+    updateNumbers();
+    group.append(timeline, fields, error);
+    layout.body.appendChild(group);
+
+    var options = el("div", "books-catalog-options books-year-options");
+    options.appendChild(catalogChip("year-all", copy().all, buildPath(copyState({ year: "", page: 1 })), !state.year));
+    var unknown = filters.find(function (item) { return item.Code === "unknown"; });
+    var count = books.YearCountsKnown ? (unknown ? unknown.Count : 0) : undefined;
+    options.appendChild(catalogChip("year-unknown", copy().unknownYear, buildPath(copyState({ year: "unknown", page: 1 })),
+      state.year === "unknown", count, !books.YearCountsKnown));
+    layout.body.appendChild(options);
+    return layout.row;
   }
 
   function renderPagination(books, page) {
@@ -864,7 +981,10 @@
     clear(root);
     var item = payload.book || {};
     var article = el("article", "book-detail");
-    var back = link("books-back-link", returnPath || (item.TargetLanguageCode ? "/books/" + encodeSegment(item.TargetLanguageCode) + "/" : "/books/"), copy().back);
+    var back = link("books-back-link books-catalog-back", returnPath || (item.TargetLanguageCode ? "/books/" + encodeSegment(item.TargetLanguageCode) + "/" : "/books/"), "");
+    var backIcon = el("span", "books-catalog-back-icon", "←");
+    backIcon.setAttribute("aria-hidden", "true");
+    back.append(backIcon, el("span", "", copy().back));
     back.dataset.booksBack = "";
     article.appendChild(back);
     var grid = el("div", "book-detail-grid");
