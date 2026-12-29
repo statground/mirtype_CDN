@@ -160,6 +160,10 @@
       if (!cached && !response.ok) throw new Error("publication unavailable");
       const cards = cached ? previous.cards : await response.json();
       if (controller.signal.aborted || storiesRequest !== controller) return;
+      if (cached && displayed === key) {
+        empty.hidden = !!results.firstElementChild;
+        return;
+      }
       const list = storyCards(cards);
       const tag = response.headers.get("ETag");
       if (tag) storyCache.set(key, {generation, tag, cards});
