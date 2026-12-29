@@ -108,7 +108,7 @@
       const anchor = locationToCheck.hash && decodeURIComponent(locationToCheck.hash.slice(1));
       if (!heading?.textContent.trim() || (anchor && !detail.getElementById(anchor))) return;
       const topic = resumeTopic(destination.pathname, detail);
-      const edition = detail.querySelector(".comic-reader[lang], [data-study-item][data-study-lang]");
+      const edition = detail.querySelector(".comic-reader[lang], .reading-edition[lang], [data-study-item][data-study-lang]");
       const actual = edition?.getAttribute("lang") || edition?.dataset.studyLang;
       if (actual && actual !== lang) return;
       const art = detail.querySelector(".library-work-illustration img, .collection-hero img");
