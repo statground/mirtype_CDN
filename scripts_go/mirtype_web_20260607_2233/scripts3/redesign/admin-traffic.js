@@ -6,6 +6,44 @@
   const ROOT_SELECTOR = "[data-admin-dashboard-root]";
   const STATUS_SELECTOR = "[data-admin-dashboard-status]";
   const TAB_SELECTOR = "[data-admin-chart-tab]";
+  const COPY = {
+    ko: {
+      locale: "ko-KR", heading: "방문 추이", day: "일", month: "월", year: "년",
+      daily: "일별 방문 추이", monthly: "월별 방문 추이", yearly: "연도별 방문 추이",
+      period: "기간", visitors: "방문자 수", pageviews: "페이지 뷰", table: "추이 데이터 표",
+      show: "표시", hide: "숨기기", axes: "방문자 수는 왼쪽 축, 페이지뷰는 오른쪽 축을 사용합니다.",
+      zoom: "영역 확대", back: "확대 이전", reset: "처음으로", export: "이미지 저장",
+      rangeStart: "시작 범위", rangeEnd: "끝 범위", range: "표시 범위", controls: "차트 도구",
+      empty: "이 기간의 기록이 없습니다.", updated: "마지막 집계",
+      loading: "집계 데이터를 불러오는 중입니다.",
+      stale: "최신 집계가 지연되어 마지막 정상 집계를 표시합니다.",
+      error: "집계 데이터를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요."
+    },
+    en: {
+      locale: "en-US", heading: "Visitor trends", day: "Day", month: "Month", year: "Year",
+      daily: "Daily visitor trends", monthly: "Monthly visitor trends", yearly: "Yearly visitor trends",
+      period: "Period", visitors: "Visitors", pageviews: "Page views", table: "Trend data table",
+      show: "Show", hide: "Hide", axes: "Visitors use the left axis and page views use the right axis.",
+      zoom: "Area zoom", back: "Previous zoom", reset: "Reset zoom", export: "Save image",
+      rangeStart: "Range start", rangeEnd: "Range end", range: "Visible range", controls: "Chart tools",
+      empty: "No records in this period.", updated: "Last updated",
+      loading: "Loading traffic figures.",
+      stale: "The latest figures are delayed. Showing the last available figures.",
+      error: "Could not load traffic figures. Try again shortly."
+    },
+    ru: {
+      locale: "ru-RU", heading: "Динамика посещений", day: "День", month: "Месяц", year: "Год",
+      daily: "Посещения по дням", monthly: "Посещения по месяцам", yearly: "Посещения по годам",
+      period: "Период", visitors: "Посетители", pageviews: "Просмотры страниц", table: "Таблица посещений",
+      show: "Показать", hide: "Скрыть", axes: "Посетители показаны по левой оси, просмотры страниц — по правой.",
+      zoom: "Увеличить область", back: "Предыдущий масштаб", reset: "Сбросить масштаб", export: "Сохранить изображение",
+      rangeStart: "Начало диапазона", rangeEnd: "Конец диапазона", range: "Видимый диапазон", controls: "Инструменты графика",
+      empty: "За этот период записей нет.", updated: "Последнее обновление",
+      loading: "Загрузка статистики посещений.",
+      stale: "Обновление задерживается. Показаны последние доступные данные.",
+      error: "Не удалось загрузить статистику. Повторите попытку позже."
+    }
+  };
   const ACTIVE_CLASS = "site-menu-action is-active";
   const INACTIVE_CLASS = "site-menu-action";
   const METRIC_KEYS = [
@@ -27,6 +65,18 @@
   let resizeBound = false;
   let resizeObserver = null;
   let chartReady = false;
+  let dashboardState = "loading";
+  let labels = COPY.ko;
+
+  function currentLabels() {
+    return COPY[document.documentElement?.lang.split("-")[0]] || COPY.ko;
+  }
+
+  function updateLabels() {
+    document.querySelectorAll("[data-admin-chart-label]").forEach(node => {
+      node.textContent = labels[node.getAttribute("data-admin-chart-label")];
+    });
+  }
 
   function lowerCamel(key) {
     return key ? key.charAt(0).toLowerCase() + key.slice(1) : key;
@@ -70,26 +120,25 @@
   }
 
   function formatNumber(value) {
-    return new Intl.NumberFormat("ko-KR").format(numberValue(value));
+    return new Intl.NumberFormat(labels.locale).format(numberValue(value));
   }
 
-  function setStatus(kind, message) {
+  function setDashboardState(state) {
+    dashboardState = state;
+    const root = document.querySelector(ROOT_SELECTOR);
+    if (root) root.setAttribute("data-admin-dashboard-state", state);
     const status = document.querySelector(STATUS_SELECTOR);
     if (!status) return;
-    if (kind === "hidden") {
-      status.hidden = true;
-      return;
-    }
-    status.hidden = false;
-    status.textContent = message;
-    status.className = kind === "error"
+    status.hidden = state === "ready";
+    if (status.hidden) return;
+    status.textContent = labels[state];
+    status.className = state === "error" || state === "stale"
       ? "mt-5 rounded-2xl bg-amber-50 px-4 py-3 text-sm font-black text-amber-700"
       : "mt-5 rounded-2xl bg-indigo-50 px-4 py-3 text-sm font-black text-app-primary";
   }
 
-  function setRootState(state) {
-    const root = document.querySelector(ROOT_SELECTOR);
-    if (root) root.setAttribute("data-admin-dashboard-state", state);
+  function setReadyState(data) {
+    setDashboardState(valueFor(data, "CacheStatus") === "stale" ? "stale" : "ready");
   }
 
   function updateMetrics(data) {
@@ -109,7 +158,7 @@
   }
 
   function chartSpec(rows, mode) {
-    const title = mode === "yearly" ? "연도별 방문 추이" : mode === "monthly" ? "월별 방문 추이" : "일별 방문 추이";
+    const title = labels[mode];
     const data = rows.map((row) => ({
       label: String(valueFor(row, "Date") || ""),
       visitors: numberValue(valueFor(row, "Visitors")),
@@ -123,7 +172,7 @@
       data,
       title: { text: title, align: "center" },
       padding: { left: 91, right: 114, top: 6, bottom: 92 },
-      locale: "ko-KR",
+      locale: labels.locale,
       theme: {
         colors: { text: "#4B5563", mutedText: "#6B7280", palette: ["#6366F1", "#B8DE29"] },
         typography: { titleSize: 22, titleWeight: 900, legendLabelWeight: 700 },
@@ -131,38 +180,38 @@
       },
       axes: {
         x: { title: false, grid: false, labels: { color: "#6B7280" } },
-        y: { title: "방문자 수", position: "left", format: numberFormat, grid: true },
-        y2: { title: { text: "페이지 뷰", padding: 72 }, position: "right", format: numberFormat, grid: false }
+        y: { title: labels.visitors, position: "left", format: numberFormat, grid: true },
+        y2: { title: { text: labels.pageviews, padding: 72 }, position: "right", format: numberFormat, grid: false }
       },
       layers: [
         {
           id: "visitors",
           mark: { type: "bar", position: "group", maxThickness: 28, cornerRadius: 0, fill: "#6366F1" },
           x: { field: "label", type: "ordinal" },
-          y: { field: "visitors", type: "quantitative", axisId: "y", title: "방문자 수", scale: valueScale }
+          y: { field: "visitors", type: "quantitative", axisId: "y", title: labels.visitors, scale: valueScale }
         },
         {
           id: "pageviews",
           mark: { type: "bar", position: "group", maxThickness: 28, cornerRadius: 0, fill: "#B8DE29" },
           x: { field: "label", type: "ordinal" },
-          y: { field: "pageviews", type: "quantitative", axisId: "y2", title: "페이지 뷰", scale: valueScale }
+          y: { field: "pageviews", type: "quantitative", axisId: "y2", title: labels.pageviews, scale: valueScale }
         }
       ],
       legend: {
         mode: "layers", position: "top", align: "center", orientation: "horizontal", interactive: true,
         items: [
-          { id: "visitors", label: "방문자 수", color: "#6366F1", layerId: "visitors" },
-          { id: "pageviews", label: "페이지 뷰", color: "#B8DE29", layerId: "pageviews" }
+          { id: "visitors", label: labels.visitors, color: "#6366F1", layerId: "visitors" },
+          { id: "pageviews", label: labels.pageviews, color: "#B8DE29", layerId: "pageviews" }
         ],
-        labels: { show: "표시", hide: "숨기기" }
+        labels: { show: labels.show, hide: labels.hide }
       },
       interaction: {
         hover: true,
         tooltip: {
           trigger: "axis", axis: "x", shared: true, titleField: "label", pointer: "shadow",
           fields: [
-            { field: "visitors", label: "방문자 수", format: "number" },
-            { field: "pageviews", label: "페이지 뷰", format: "number" }
+            { field: "visitors", label: labels.visitors, format: "number" },
+            { field: "pageviews", label: labels.pageviews, format: "number" }
           ]
         },
         domainNavigation: { axes: ["x"], wheel: "always", drag: true, keyboard: true },
@@ -170,7 +219,7 @@
       },
       accessibility: {
         label: title,
-        description: "방문자 수는 왼쪽 축, 페이지 뷰는 오른쪽 축을 사용합니다.",
+        description: labels.axes,
         table: true,
         navigation: true
       }
@@ -215,7 +264,7 @@
       const tr = document.createElement("tr");
       const cell = document.createElement("td");
       cell.colSpan = 3;
-      cell.textContent = "이 기간의 기록이 없습니다.";
+      cell.textContent = labels.empty;
       tr.append(cell);
       fragment.append(tr);
     }
@@ -226,11 +275,11 @@
     const generated = valueFor(dashboardData, "CacheGeneratedAt");
     if (timestamp) {
       timestamp.hidden = !generated;
-      timestamp.textContent = generated ? "마지막 집계 · " + generated : "";
+      timestamp.textContent = generated ? labels.updated + " · " + generated : "";
     }
   }
 
-  function draw(mode) {
+  function draw(mode, previous = {}) {
     activeMode = mode;
     setTabs(mode);
     const el = document.getElementById(CHART_ID);
@@ -255,15 +304,18 @@
     domainNavigator = graflume.attachDomainNavigator(currentChart, {
       target: el,
       axis: "x",
-      initialWindow: { start: initialStart, end: 1 },
+      initialWindow: previous.range || { start: initialStart, end: 1 },
       slider: true,
       controls: { boxZoom: true, back: true, reset: true, export: true },
       labels: {
-        boxZoom: "영역 확대", back: "확대 이전", reset: "처음으로", exportPng: "이미지 저장",
-        rangeStart: "시작 범위", rangeEnd: "끝 범위", range: "표시 범위", controls: "차트 도구"
+        boxZoom: labels.zoom, back: labels.back, reset: labels.reset, exportPng: labels.export,
+        rangeStart: labels.rangeStart, rangeEnd: labels.rangeEnd, range: labels.range, controls: labels.controls
       },
-      filename: (mode === "yearly" ? "연도별 방문 추이" : mode === "monthly" ? "월별 방문 추이" : "일별 방문 추이") + ".png"
+      filename: labels[mode] + ".png"
     });
+    for (const item of previous.legend || []) {
+      if (item.toggleable && !item.visible) currentChart.setLegendItemVisible(item.id, false);
+    }
 
     requestAnimationFrame(() => {
       if (chart === currentChart) currentChart.resize();
@@ -310,12 +362,10 @@
       }
       dashboardData = next;
       updateMetrics(dashboardData);
-      setRootState("ready");
-      setStatus("hidden", "");
+      setReadyState(dashboardData);
       draw(activeMode);
     } catch (_) {
-      setRootState("error");
-      setStatus("error", "집계 데이터를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.");
+      setDashboardState("error");
       if (isReady(dashboardData)) {
         updateMetrics(dashboardData);
         draw(activeMode);
@@ -338,14 +388,30 @@
   function boot() {
     if (!document.getElementById(CHART_ID)) return;
     dashboardData = parseSeedData();
+    labels = currentLabels();
+    updateLabels();
     setTabs(activeMode);
     document.querySelectorAll(TAB_SELECTOR).forEach((button) => {
       button.addEventListener("click", () => draw(button.getAttribute("data-admin-chart-tab") || "daily"));
     });
     if (isReady(dashboardData)) {
       updateMetrics(dashboardData);
-      setStatus("hidden", "");
+      setReadyState(dashboardData);
+    } else {
+      setDashboardState("loading");
     }
+    window.addEventListener("mirtype:languagechange", () => {
+      const next = currentLabels();
+      if (next === labels) return;
+      const view = {range: chart?.getDomainViewState()?.axes?.x, legend: chart?.getLegendState()?.items};
+      labels = next;
+      updateLabels();
+      setDashboardState(dashboardState);
+      if (isReady(dashboardData)) {
+        updateMetrics(dashboardData);
+        draw(activeMode, view);
+      }
+    });
     waitForChart(0);
     fetchDashboard();
   }
