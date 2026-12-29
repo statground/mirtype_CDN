@@ -123,7 +123,7 @@
     try {
       const saved = JSON.parse(sessionStorage.getItem(returnKey) || "null");
       if (saved?.url === location.pathname + location.search && saved.language === activity()) {
-        window.scrollTo(0, saved.y);
+        window.scrollTo({top:saved.y, behavior:"instant"});
         sessionStorage.removeItem(returnKey);
       }
     } catch (_) {}
@@ -166,7 +166,6 @@
       results.replaceChildren(...(list.childElementCount ? [list] : []));
       displayed = key;
       empty.hidden = list.childElementCount > 0;
-      restoreStoryPosition();
     } catch (_) {
       if (controller.signal.aborted || storiesRequest !== controller) return;
       storyCache.delete(key);
@@ -179,6 +178,7 @@
         skeleton.hidden = true;
         loading.hidden = true;
         storiesRequest = null;
+        if (displayed === key) restoreStoryPosition();
         if (!document.hidden) storiesTimer = setTimeout(loadStories, displayed ? 60000 : 15000);
       }
     }
@@ -280,7 +280,10 @@
     }
   });
   addEventListener("pageshow", event => {
-    if (event.persisted && panel) selectTopic(topicFromURL(), false);
+    if (event.persisted && panel) {
+      restoreScroll = true;
+      selectTopic(topicFromURL(), false);
+    }
     if (event.persisted) loadResumeAsset();
   });
   labels();
