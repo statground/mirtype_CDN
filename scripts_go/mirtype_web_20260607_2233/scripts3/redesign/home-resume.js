@@ -71,7 +71,7 @@
         // Older readers recorded a preference-following URL. Validate the
         // saved edition itself so its default language cannot replace it.
         if (/^\/contents\/comics\/\d+\/$/.test(url.pathname)) url.pathname += savedLanguage + "/";
-        return url;
+        return {url, dialogueVersion:item.dialogueVersion};
       }
     } catch (_) {}
     return null;
@@ -89,8 +89,9 @@
   async function loadResume() {
     resumeRequest?.abort();
     showStart();
-    const locationToCheck = savedStudy();
-    if (!locationToCheck) return;
+    const saved = savedStudy();
+    if (!saved) return;
+    const {url:locationToCheck, dialogueVersion} = saved;
     const controller = new AbortController();
     resumeRequest = controller;
     const lang = activity();
@@ -109,12 +110,18 @@
       const parsed = document.createElement("template");
       parsed.innerHTML = html;
       const detail = parsed.content;
-      const heading = detail.querySelector("#comic-episode-title, #library-title, [data-study-item] h1, .collection article h1, main h1");
       const anchor = locationToCheck.hash && decodeURIComponent(locationToCheck.hash.slice(1));
+      const dialoguePage = detail.querySelector("[data-travel-dialogues]");
+      const dialogue = dialoguePage?.querySelector("[data-dialogue-id]");
+      if (dialogue && (!anchor || !dialogueVersion || dialoguePage.dataset.dialogueLanguage !== lang ||
+          dialogue.getAttribute("data-dialogue-version-" + lang) !== dialogueVersion)) return;
+      const heading = dialogue
+        ? dialoguePage.querySelector('.dialogue-heading h1 [lang="' + lang + '"]')
+        : detail.querySelector("#comic-episode-title, #library-title, [data-study-item] h1, .collection article h1, main h1");
       if (!heading?.textContent.trim() || (anchor && !detail.getElementById(anchor))) return;
       const topic = resumeTopic(destination.pathname, detail);
       const edition = detail.querySelector(".comic-reader[lang], .reading-edition[lang], [data-study-item][data-study-lang]");
-      const actual = edition?.getAttribute("lang") || edition?.dataset.studyLang;
+      const actual = edition?.getAttribute("lang") || edition?.dataset.studyLang || dialoguePage?.dataset.dialogueLanguage;
       if (actual && actual !== lang) return;
       const art = detail.querySelector(".library-work-illustration img, .collection-hero img");
       const comicCover = topic === "comics" && detail.querySelector('meta[property="og:image"]')?.content;

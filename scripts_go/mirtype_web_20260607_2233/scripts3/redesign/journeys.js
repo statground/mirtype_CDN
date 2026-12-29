@@ -22,7 +22,7 @@
     if (typeof raw !== "string" || !raw.startsWith("/") || raw.startsWith("//")) return false;
     try {
       const url = new URL(raw, location.origin);
-      return url.origin === location.origin && /^\/(?:contents|study|culture\/(?:literature|activities))\//.test(url.pathname);
+      return url.origin === location.origin && /^\/(?:contents|study|culture\/(?:literature|activities)|travel\/dialogues\/[^/]+)\//.test(url.pathname);
     } catch (_) {return false;}
   }
   const storageKey = "mirtype.study.journal.v1";
@@ -85,6 +85,21 @@
     const entry=node?.querySelector("[data-content-ko]");
     return entry ? Object.fromEntries(locales.map(lang=>[lang,entry.getAttribute("data-content-"+lang)])) : undefined;
   }
+  const dialoguePage = document.querySelector("[data-travel-dialogues]");
+  const dialogue = dialoguePage?.querySelector("[data-dialogue-id]");
+  if (dialogue) dialoguePage.addEventListener("mirtype:dialogueplaying", ({detail}) => {
+    const {language, anchor} = detail;
+    const version = dialogue.getAttribute("data-dialogue-version-" + language);
+    if (!locales.includes(language) || !version || !dialogue.contains(document.getElementById(anchor))) return;
+    const title = dialoguePage.querySelector('.dialogue-heading h1 [lang="' + language + '"]')?.textContent.trim();
+    if (!title) return;
+    const url = new URL(location.href);
+    url.searchParams.set("lang", language);
+    url.hash = anchor;
+    remember("recent", {language, key:url.pathname+"?lang="+language, title, dialogueVersion:version,
+      path:url.pathname+url.search+url.hash});
+  });
+
   const exercise=document.querySelector("[data-study-item]");
   const reading=document.querySelector("#library-title, #comic-episode-title");
   const here=location.pathname+location.search;
