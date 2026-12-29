@@ -38,8 +38,9 @@
   }
   function remember(key, item) {
     const record = journal();
-    const previous=record[key].find(i=>i.key===item.key);
-    record[key] = [{...previous,...item},...record[key].filter(i => i.key !== item.key)].slice(0, key === "recent" ? 30 : 150);
+    const sameItem = entry => entry.key === item.key && (key !== "recent" || entry.language === item.language);
+    const previous = record[key].find(sameItem);
+    record[key] = [{...previous,...item},...record[key].filter(entry => !sameItem(entry))].slice(0, key === "recent" ? 30 : 150);
     return save(record);
   }
   function textOf(item) {return item.names?.[language()] || item.title;}
