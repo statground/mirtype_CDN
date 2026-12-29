@@ -66,7 +66,12 @@
         const url = readingPath(item?.path);
         if (!url) continue;
         const comic = url.pathname.match(/^\/contents\/comics\/\d+\/(ko|en|ru)\/$/);
-        if ((item.language || comic?.[1]) === activity()) return url;
+        const savedLanguage = item.language || comic?.[1];
+        if (savedLanguage !== activity()) continue;
+        // Older readers recorded a preference-following URL. Validate the
+        // saved edition itself so its default language cannot replace it.
+        if (/^\/contents\/comics\/\d+\/$/.test(url.pathname)) url.pathname += savedLanguage + "/";
+        return url;
       }
     } catch (_) {}
     return null;

@@ -123,29 +123,36 @@
   } else if (reading && validPath(here) && (document.querySelector(".library-step") || reading.id==="comic-episode-title")) {
     const edition = document.querySelector(".reading-edition");
     const comic = document.querySelector(".comic-reader[lang]");
-    const contentLanguage = comic?.lang || edition?.lang || edition?.dataset.original ||
-      location.pathname.match(/^\/contents\/(ko|en|ru)\//)?.[1] || location.pathname.match(/\/(ko|en|ru)\/$/)?.[1];
-    const item={language:contentLanguage,key:location.pathname,title:reading.textContent.trim(),names:namesOf(reading)};
-    function position() {
-      const hash = location.hash;
+    function readingItem(hash = location.hash) {
+      const contentLanguage = comic?.lang || edition?.lang || edition?.dataset.original ||
+        location.pathname.match(/^\/contents\/(ko|en|ru)\//)?.[1] || location.pathname.match(/\/(ko|en|ru)\/$/)?.[1];
+      // Preference-following comic pages can switch the visible edition
+      // without navigating. The reader already links to that exact edition.
+      const pathname = comic?.querySelector('.comic-options a[aria-current="page"]')?.pathname || location.pathname;
+      let path = pathname + location.search;
       try {
-        if (hash && document.getElementById(decodeURIComponent(hash.slice(1)))) return here + hash;
+        if (hash && document.getElementById(decodeURIComponent(hash.slice(1)))) path += hash;
       } catch (_) {}
-      return here;
+      return {language:contentLanguage,key:pathname,title:reading.textContent.trim(),names:namesOf(reading),path};
     }
-    const recordReading = () => remember("recent",{...item,path:position()});
+    let recorded;
+    const recordReading = () => {
+      const item = readingItem();
+      if (recorded !== item.path && remember("recent",item)) recorded = item.path;
+    };
     recordReading();
     window.addEventListener("hashchange",recordReading);
+    if (comic) new MutationObserver(recordReading).observe(comic, {attributes:true, attributeFilter:["lang"]});
     const bookmark=document.querySelector("[data-study-bookmark]");
     const note=document.querySelector("[data-study-bookmark-status]");
     if (bookmark) bookmark.addEventListener("click",()=>{
-      const ok=remember("books",{...item,path:position()});
+      const ok=remember("books",readingItem());
       if (note) note.textContent=ok ? ({ko:"저장한 자료에 담았습니다.",en:"Added to saved reading.",ru:"Добавлено в сохранённые материалы."})[language()] : label("unsaved");
     });
     if (bookmark) bookmark.disabled=false;
     document.querySelectorAll(".study-passage-link").forEach(link=>link.addEventListener("click",()=>{
       const anchor=link.closest(".reading-pair")?.id;
-      if (anchor) remember("recent",{...item,path:here+"#"+anchor});
+      if (anchor) remember("recent",readingItem("#"+anchor));
     }));
   }
   const passageLinks = document.querySelectorAll("[data-passage-languages]");
